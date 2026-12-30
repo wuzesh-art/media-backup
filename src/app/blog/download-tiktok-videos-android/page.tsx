@@ -3,6 +3,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://short.videodownloaderai.com/blog/download-tiktok-videos-android" },
   title: "How to Download TikTok Videos on Android Without Watermark (2026)",
   description: "Step-by-step guide to download TikTok videos on Android without watermark. Samsung, Pixel, Xiaomi, Oppo. No app install, free, HD MP4.",
   keywords: [
@@ -69,6 +70,12 @@ export default function BlogPost() {
               <strong>Short answer:</strong> Copy the TikTok link → open Chrome → paste into <a href="/" className="text-red-500 underline">VideoDownloaderAI</a> → download MP4 → find it in <strong>Downloads</strong> or <strong>Files</strong> app. Works on Samsung, Pixel, Xiaomi, Oppo, OnePlus.
             </p>
           </div>
+
+          <section className="mb-12 space-y-4 text-gray-300">
+            <h2 className="text-2xl font-bold text-red-500">Choose the right downloadxAI APK</h2>
+            <p>On Android 8.0 or later, <a className="underline" href="/download">choose your APK</a>. Use arm64-v8a for a 64-bit ARM system or armeabi-v7a for 32-bit ARM. Compare the SHA-256 before installing. If your phone blocks installation, use the browser method below.</p>
+            <p>Paste or type a public TikTok link, choose an available quality and start downloading. Track progress in the queue and retry failed tasks. Check Library for saved clips and History for previous tasks. For regular backups, use a filename template and author folders.</p>
+          </section>
 
           <section className="mb-12">
             <h2 className="text-2xl font-bold mb-4 text-red-500">Why Android Is Easier Than iPhone</h2>

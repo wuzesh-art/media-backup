@@ -3,6 +3,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://short.videodownloaderai.com/how-to-download-tiktok-videos" },
   title: "How to Download TikTok Videos Without Watermark (2026 Guide)",
   description: "Step-by-step guide to download TikTok videos without watermark in HD quality. Free, no signup required. Works on mobile and desktop.",
   keywords: [
@@ -23,7 +24,7 @@ export default function HowToPage() {
     "description": "Step-by-step guide to download TikTok videos without watermark in HD quality. Free, no signup required. Works on iPhone, Android, Windows, and Mac.",
     "totalTime": "PT2M",
     "supply": ["TikTok video link", "Web browser"],
-    "tool": ["VideoDownloderAI.com"],
+    "tool": ["VideoDownloaderAI"],
     "step": [
       {
         "@type": "HowToStep",
@@ -36,7 +37,7 @@ export default function HowToPage() {
         "@type": "HowToStep",
         "position": 2,
         "name": "Paste Link and Analyze",
-        "text": "Go to VideoDownloderAI.com, paste the copied link in the input box, and click Analyze & Backup.",
+        "text": "Go to VideoDownloaderAI, paste the copied link in the input box, and click Analyze & Backup.",
         "url": "https://tiktok.gurubox.ai/how-to-download-tiktok-videos#step2"
       },
       {
@@ -57,7 +58,7 @@ export default function HowToPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema) }}
       />
 
-      <div className="container mx-auto px-4 py-16 max-w-4xl">
+      <div className="container mx-auto px-4 py-16 [overflow-wrap:anywhere] max-w-4xl">
         {/* Breadcrumb */}
         <nav className="text-sm text-gray-500 mb-8">
           <a href="/" className="hover:text-white">Home</a>
@@ -70,8 +71,13 @@ export default function HowToPage() {
         </h1>
         
         <p className="text-xl text-gray-400 mb-12">
-          The easiest way to save TikTok videos in HD quality, without watermark, on any device. No app installation, no signup.
+          Save your own public TikTok posts online without installing an app, or use a client for regular backups. Quality depends on the source.
         </p>
+
+          <section className="mb-12 space-y-4 text-gray-300">
+            <h2 className="text-2xl font-bold text-red-500">When to use downloadxAI</h2>
+            <p>For one public post, follow the browser steps below. For a series, <a href="/download" className="underline">choose a downloadxAI installer</a> for your system. On desktop use Paste Link or Batch Add. On Android paste a link and watch the queue. Select an available quality and check the saved files before clearing your backup list. On iPhone use the online tool.</p>
+          </section>
 
         {/* Method 1: Desktop */}
         <div className="mb-16">
@@ -94,7 +100,7 @@ export default function HowToPage() {
                 <div className="w-10 h-10 bg-red-600 rounded-full flex items-center justify-center font-bold shrink-0">2</div>
                 <div>
                   <h3 className="font-semibold text-lg mb-2">Paste Link & Analyze</h3>
-                  <p className="text-gray-400 mb-3">Go to <a href="/" className="text-red-500 underline">VideoDownloderAI.com</a>, paste the copied link in the input box, and click <strong>Analyze & Backup</strong>.</p>
+                  <p className="text-gray-400 mb-3">Go to <a href="/" className="text-red-500 underline">VideoDownloaderAI</a>, paste the copied link in the input box, and click <strong>Analyze & Backup</strong>.</p>
                   <p className="text-gray-500 text-sm">Our server will fetch the video info in 2-3 seconds.</p>
                 </div>
               </div>
@@ -133,7 +139,7 @@ export default function HowToPage() {
                 <div className="w-10 h-10 bg-red-600 rounded-full flex items-center justify-center font-bold shrink-0">2</div>
                 <div>
                   <h3 className="font-semibold text-lg mb-2">Open Browser & Paste</h3>
-                  <p className="text-gray-400">Open Safari (iPhone) or Chrome (Android), go to <a href="/" className="text-red-500 underline">VideoDownloderAI.com</a>, paste the link, tap <strong>Analyze</strong>.</p>
+                  <p className="text-gray-400">Open Safari (iPhone) or Chrome (Android), go to <a href="/" className="text-red-500 underline">VideoDownloaderAI</a>, paste the link, tap <strong>Analyze</strong>.</p>
                 </div>
               </div>
             </div>

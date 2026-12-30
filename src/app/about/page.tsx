@@ -3,6 +3,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://short.videodownloaderai.com/about" },
   title: "About VideoDownloaderAI - Creator Content Backup Tool",
   description: "Learn about VideoDownloaderAI, a free tool built by creators for creators to back up their own TikTok videos without watermark.",
   robots: {

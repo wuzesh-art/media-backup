@@ -3,6 +3,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://short.videodownloaderai.com/faq" },
   title: "TikTok Video Downloader FAQ - Common Questions Answered",
   description: "Frequently asked questions about our free TikTok video downloader. Is it safe? Does it remove watermark? Mobile support? All answers here.",
   keywords: [
@@ -47,9 +48,9 @@ export default function FAQPage() {
       a: "You can download as many TikTok videos as you want. The rate limit ensures server stability for all users. Source: Our server capacity planning, 2026."
     },
     {
-      q: "Why is YouTube/Instagram/Twitter not working?",
-      short: "Currently only TikTok is fully supported. Other platforms have aggressive anti-bot protections.",
-      a: "YouTube, Instagram, Twitter, and Vimeo block server IPs. We're working on rotating proxies and browser emulation. Expected support within 2-4 weeks. Sign up for our newsletter to get notified."
+      q: "Which links can I use here?",
+      short: "Use a public TikTok video link.",
+      a: "Copy the link from Share on a video you own or have permission to save. Availability and quality vary by post."
     },
     {
       q: "Do I need to install an app?",

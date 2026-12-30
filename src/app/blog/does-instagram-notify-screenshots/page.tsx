@@ -3,6 +3,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://short.videodownloaderai.com/blog/does-instagram-notify-screenshots" },
   title: "Does Instagram Notify Screenshots? No — With One Exception (2026)",
   description: "Instagram does not notify screenshots of Stories, posts, Reels, profiles, or regular DMs. The only exception: disappearing DM photos and videos (View Once / Vanish Mode). Verified September 2026.",
   keywords: [

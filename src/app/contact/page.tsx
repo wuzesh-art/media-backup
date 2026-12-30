@@ -3,6 +3,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://short.videodownloaderai.com/contact" },
   title: "Contact VideoDownloaderAI - Support & Inquiries",
   description: "Contact the VideoDownloaderAI team for support, feature requests, or business inquiries.",
   robots: {

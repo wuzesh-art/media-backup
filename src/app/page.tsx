@@ -1,5 +1,6 @@
 /* eslint-disable react/no-unescaped-entities */
 
+import { platforms } from "@/lib/clients";
 import type { Metadata } from "next";
 import { HomeClient } from "@/components/HomeClient";
 
@@ -100,20 +101,22 @@ export default function Home() {
 
       {/* Header / Nav */}
       <header className="container mx-auto px-4 py-4">
-        <nav className="flex justify-between items-center" aria-label="Main navigation">
+        <nav className="flex flex-wrap justify-between items-center" aria-label="Main navigation">
           <a href="/" className="text-xl font-bold text-white hover:text-gray-300 transition-colors px-3 py-3 min-h-[48px] flex items-center">
             VideoDownloaderAI
           </a>
-          <div className="flex gap-4">
+          <div className="flex flex-wrap justify-between w-full sm:w-auto sm:gap-4">
+            <a href="/download" className="text-red-400 font-semibold py-3">Download</a>
+            <a href="/blog" className="text-gray-400 hover:text-white transition-colors px-1 sm:px-3 py-2 min-h-[48px] flex items-center">Guides</a>
             <a 
               href="/how-to-download-tiktok-videos" 
-              className="text-gray-400 hover:text-white transition-colors px-3 py-2 min-h-[48px] flex items-center"
+              className="text-gray-400 hover:text-white transition-colors px-1 sm:px-3 py-2 min-h-[48px] flex items-center"
             >
               How-To
             </a>
             <a 
               href="/faq" 
-              className="text-gray-400 hover:text-white transition-colors px-3 py-2 min-h-[48px] flex items-center"
+              className="text-gray-400 hover:text-white transition-colors px-1 sm:px-3 py-2 min-h-[48px] flex items-center"
             >
               FAQ
             </a>
@@ -122,22 +125,40 @@ export default function Home() {
       </header>
 
       {/* Main Content */}
-      <main className="container mx-auto px-4 py-12">
+      <main className="container mx-auto px-4 pt-4 sm:pt-12 pb-12">
         {/* Hero Section */}
-        <div className="text-center mb-16">
-          <h1 className="text-4xl md:text-6xl font-bold mb-6 tracking-tight leading-tight">
+        <div className="text-center mb-8 sm:mb-16">
+          <h1 className="text-3xl sm:text-4xl md:text-6xl font-bold mb-6 tracking-tight leading-tight">
             TikTok Video Downloader — Download Your Own Videos Without Watermark
           </h1>
-          <p className="text-xl text-gray-400 max-w-3xl mx-auto mb-4">
+          <p className="text-base sm:text-xl text-gray-400 max-w-3xl mx-auto mb-4">
             Save your own TikTok videos in HD MP4 for editing, reposting to your own channels, or offline backup. No signup required.
           </p>
           <p className="text-sm text-gray-500">
-            YouTube, Instagram, Twitter, and Vimeo support coming soon.
+            Use a public TikTok link for a video you own or have permission to save.
           </p>
         </div>
 
         {/* Main Tool */}
         <HomeClient />
+
+        <section className="max-w-4xl mx-auto mt-12 rounded-xl border border-gray-800 bg-gray-900/50 p-5 sm:p-8">
+          <h2 className="text-2xl font-bold">Back up your TikTok library with downloadxAI</h2>
+          <p className="mt-3 text-gray-300">
+            Add a batch of links on desktop and search completed files before editing.
+            On Android, track the queue and retry failed tasks. Group videos by author to keep projects organized.
+          </p>
+          <div className="grid sm:grid-cols-3 gap-3 mt-5">
+            {platforms.map(client => (
+                <a key={client.platform} href={`/download#${client.platform}`} className="rounded-lg border border-gray-700 hover:border-red-500 p-4">
+                  <span className="block font-semibold text-red-400">{client.platform} downloads &rarr;</span>
+                  <span className="text-sm text-gray-300">v{client.version} &middot; {client.system}
+                    {client.platform === "Windows" && " 64-bit"}
+                  </span>
+                </a>
+            ))}
+          </div>
+        </section>
 
         {/* Trust Signals */}
         <div className="mt-16 text-center max-w-2xl mx-auto">

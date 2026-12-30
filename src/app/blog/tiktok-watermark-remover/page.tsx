@@ -3,6 +3,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://short.videodownloaderai.com/blog/tiktok-watermark-remover" },
   title: "TikTok Watermark Remover – Remove Watermark Free Online | 2026",
   description:
     "Paste a TikTok link to remove the watermark and download your own video in HD MP4. Free, no signup, no app install. Works on iPhone, Android, and PC.",

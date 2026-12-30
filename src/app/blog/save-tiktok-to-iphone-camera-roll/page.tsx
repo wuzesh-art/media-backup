@@ -3,6 +3,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://short.videodownloaderai.com/blog/save-tiktok-to-iphone-camera-roll" },
   title: "How to Save TikTok Videos to iPhone Camera Roll Without Watermark",
   description: "Step-by-step guide to save TikTok videos directly to iPhone Photos app without watermark. No app installation, works in Safari. Updated 2026.",
   keywords: [

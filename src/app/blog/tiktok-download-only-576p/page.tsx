@@ -3,6 +3,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://short.videodownloaderai.com/blog/tiktok-download-only-576p" },
   title: "Why Is My TikTok Download Only 576p? How to Get Real HD (2026)",
   description: "TikTok downloads looking blurry or low-res? Here's why you get 576p instead of HD — and 4 ways to download true 1024p or 1080p quality.",
   keywords: [

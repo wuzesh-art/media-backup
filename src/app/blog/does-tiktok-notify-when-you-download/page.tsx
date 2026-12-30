@@ -3,6 +3,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://short.videodownloaderai.com/blog/does-tiktok-notify-when-you-download" },
   title: "Does TikTok Notify When You Download a Video? (2026 Truth)",
   description: "Based on TikTok's documented features and our own testing, TikTok does not send creators a notification when you download their videos with third-party tools. Verified August 2026.",
   keywords: [

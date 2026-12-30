@@ -3,6 +3,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://short.videodownloaderai.com/blog/repost-tiktok-to-instagram-reels" },
   title: "Repost TikTok to Instagram Reels Without Watermark: 4-Step Guide (2026)",
   description: "Avoid shadowban and boost reach. Download clean HD video, upload to Reels with new caption. 60-second workflow. Free tool.",
   keywords: [

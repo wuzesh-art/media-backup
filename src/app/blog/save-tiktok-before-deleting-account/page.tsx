@@ -3,6 +3,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://short.videodownloaderai.com/blog/save-tiktok-before-deleting-account" },
   title: "How to Save TikTok Videos Before Deleting Your Account (Complete Backup Guide)",
   description: "Back up all your TikTok videos before deleting your account. Download HD, no watermark. Step-by-step guide for iPhone, Android, and PC.",
   keywords: [

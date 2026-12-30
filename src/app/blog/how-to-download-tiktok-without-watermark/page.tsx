@@ -3,6 +3,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://short.videodownloaderai.com/blog/how-to-download-tiktok-without-watermark" },
   title: "How to Download TikTok Videos Without Watermark: Complete 2026 Guide",
   description: "Step-by-step guide to download TikTok videos without watermark for free. No signup, HD quality, works on iPhone and Android. Updated May 2026.",
   keywords: [
@@ -18,7 +19,7 @@ export const metadata: Metadata = {
     title: "How to Download TikTok Videos Without Watermark (2026)",
     description: "Free guide: download TikTok videos in HD without watermark. No app needed.",
     type: "article",
-    url: "https://www.videodownloaderai.com/blog/how-to-download-tiktok-without-watermark",
+    url: "https://short.videodownloaderai.com/blog/how-to-download-tiktok-without-watermark",
     publishedTime: "2026-05-01",
   },
 };

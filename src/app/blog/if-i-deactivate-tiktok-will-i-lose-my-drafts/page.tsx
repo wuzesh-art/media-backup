@@ -3,6 +3,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://short.videodownloaderai.com/blog/if-i-deactivate-tiktok-will-i-lose-my-drafts" },
   title: "If I Deactivate TikTok, Will I Lose My Drafts? (2026 Answer)",
   description: "No — deactivating TikTok won't delete your drafts (they live on your phone). But uninstalling the app will. Here's exactly what's safe and what erases drafts. Verified 2026.",
   keywords: [

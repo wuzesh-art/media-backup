@@ -3,6 +3,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://short.videodownloaderai.com/blog/best-tiktok-downloaders" },
   title: "5 Best TikTok Downloaders Without Watermark (2026 Tested)",
   description: "We tested the top TikTok downloaders for watermark removal, privacy, signup requirements, and HD quality. Here's our honest 2026 ranking — including our own tool's trade-offs.",
   keywords: [

@@ -3,6 +3,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://short.videodownloaderai.com/blog/how-to-download-tiktok-videos-complete-guide" },
   title: "How to Download TikTok Videos: Complete Guide 2026 (All Platforms)",
   description: "The most comprehensive guide to download TikTok videos on iPhone, Android, PC, and Mac. No watermark, HD quality, no app needed. Updated May 2026.",
   keywords: [

@@ -3,6 +3,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://short.videodownloaderai.com/blog/tiktok-downloader-statistics-2026" },
   title: "TikTok Video Download Trends in 2026: What Creators Need to Know",
   description: "Industry analysis of TikTok creator backup habits, platform growth, and why creators are saving their own content in 2026. Data from public sources.",
   keywords: [

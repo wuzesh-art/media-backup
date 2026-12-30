@@ -128,7 +128,7 @@ export function HomeClient() {
 
       // 非 TikTok 平台降级提示
       if (url.includes("youtube.com") || url.includes("youtu.be") || url.includes("instagram.com") || url.includes("twitter.com") || url.includes("x.com") || url.includes("vimeo.com") || url.includes("facebook.com") || url.includes("fb.watch")) {
-        setError(`Currently, only TikTok download is fully supported.\nYouTube, Instagram, Twitter, and Vimeo support is coming soon.\nPlease try a TikTok link for instant download.`);
+        setError("Please try a public TikTok video link.");
       } else {
         setError(message);
       }

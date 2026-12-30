@@ -3,6 +3,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://short.videodownloaderai.com/blog/download-tiktok-videos-desktop" },
   title: "How to Download TikTok Videos on Desktop: PC & Mac Guide (2026)",
   description: "Download TikTok videos on Windows PC and Mac. Best browsers, file management, and workflow for creators and social media managers working on desktop.",
   keywords: [
@@ -43,7 +44,7 @@ export default function BlogPost() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}
       />
 
-      <div className="container mx-auto px-4 py-16 max-w-3xl">
+      <div className="container mx-auto px-4 py-16 [overflow-wrap:anywhere] max-w-3xl">
         <nav className="text-sm text-gray-500 mb-8">
           <a href="/" className="hover:text-white">Home</a>
           <span className="mx-2">/</span>
@@ -69,6 +70,12 @@ export default function BlogPost() {
               Short answer: On desktop, use Chrome or Edge (not Safari on Mac). Copy the TikTok link from the browser address bar or the Share button, paste it into a downloader, and save the MP4 to your Downloads folder. For creators and social media managers, desktop downloading is faster for batch work and file organization.
             </p>
           </div>
+
+          <section className="mb-12 space-y-4 text-gray-300">
+            <h2 className="text-2xl font-bold text-red-500">Build a searchable creator archive</h2>
+            <p><a href="/download" className="underline">Install downloadxAI for Windows or Mac</a> and collect the public links for one project. Set a filename template and enable author folders before using Batch Add. Choose a quality that suits your edit. Start with the default five concurrent tasks and reduce the limit to one on a slow connection. The maximum is six.</p>
+            <p>Check free space before starting. Use Retry for failed tasks. Resume depends on the source. In Completed, search or sort files, open the containing folder and copy the project to a second drive. Compare your archive with the link list before removing any originals.</p>
+          </section>
 
           <section className="mb-12">
             <h2 className="text-2xl font-bold mb-4 text-red-500">Why Desktop Is Better for Batch Work</h2>

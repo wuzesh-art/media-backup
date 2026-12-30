@@ -3,6 +3,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://short.videodownloaderai.com/blog/does-tiktok-notify-screenshot-story" },
   title: "Does TikTok Notify When You Screenshot a Story? (2026)",
   description: "No — TikTok does not send screenshot notifications for stories. But the creator CAN see you viewed it. The full story privacy breakdown, verified August 2026.",
   keywords: [
