@@ -1,183 +1,86 @@
-/* eslint-disable react/no-unescaped-entities */
+import { NotificationGuide, notificationMetadata } from "../NotificationGuide";
 
-import type { Metadata } from "next";
-
-export const metadata: Metadata = {
-  alternates: { canonical: "https://short.videodownloaderai.com/blog/does-tiktok-notify-screenshot-story" },
-  title: "Does TikTok Notify When You Screenshot a Story? (2026)",
-  description: "No — TikTok does not send screenshot notifications for stories. But the creator CAN see you viewed it. The full story privacy breakdown, verified August 2026.",
-  keywords: [
-    "does tiktok notify screenshots on stories",
-    "does tiktok story notify screenshots",
-    "can someone see if i screenshot their tiktok story",
-    "if you screenshot a tiktok story will they know",
-    "can people see if you screenshot their tiktok story",
+const guide = {
+  title: "Does TikTok Notify When You Screenshot a Story?",
+  description: "A TikTok Story creator can see which accounts watched. Find out what the viewer list shows, where replies go and whether TikTok confirms screenshot alerts.",
+  url: "https://short.videodownloaderai.com/blog/does-tiktok-notify-screenshot-story",
+  published: "2026-08-23",
+  updated: "2026-12-30",
+  topic: "Story screenshots",
+  rows: [
+    {
+      action: "Watch the Story",
+      visibility: "The creator can see the total view count and the accounts that watched.",
+    },
+    {
+      action: "Screenshot the Story",
+      visibility: "The viewer list shows who watched. The guides do not confirm a separate screenshot label or alert.",
+    },
+    {
+      action: "React with an emoji",
+      visibility: "The reaction goes to the creator through messaging. It can appear in the inbox or as a request.",
+    },
+    {
+      action: "Send a reply",
+      visibility: "Your message goes to the creator. A reply is an interaction they can read.",
+    },
   ],
-  openGraph: {
-    title: "Does TikTok Notify When You Screenshot a Story? (2026)",
-    description: "Story screenshots are invisible — but story views are not. Verified August 2026.",
-    type: "article",
-    url: "https://short.videodownloaderai.com/blog/does-tiktok-notify-screenshot-story",
-    publishedTime: "2026-08-23",
-  },
+  faq: [
+    {
+      question: "If my name is on the viewer list, can the creator tell I took a screenshot?",
+      answer: "The list identifies accounts that watched. An entry alone gives the creator no evidence that you captured the screen.",
+    },
+    {
+      question: "Does a private profile hide my Story view?",
+      answer: "No. TikTok says the person who posted the Story can see that you watched even if your account is private.",
+    },
+    {
+      question: "Can someone keep a Story visible for more than a day?",
+      answer: "Yes. A creator can add their Story to a Highlight on their profile. Check your audience before sharing anything sensitive.",
+    },
+  ],
 };
 
+export const metadata = notificationMetadata(guide);
+
 export default function BlogPost() {
-  const articleSchema = {
-    "@context": "https://schema.org",
-    "@type": "Article",
-    headline: "Does TikTok Notify When You Screenshot a Story? (2026)",
-    author: { "@type": "Organization", name: "VideoDownloaderAI" },
-    publisher: {
-      "@type": "Organization",
-      name: "VideoDownloaderAI",
-      logo: { "@type": "ImageObject", url: "https://short.videodownloaderai.com/og-image.png" },
-    },
-    datePublished: "2026-08-23",
-    dateModified: "2026-08-23",
-  };
-
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "Does TikTok notify when you screenshot a story?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "No. Based on our two-account testing (verified August 2026), TikTok does not send any notification when someone screenshots a story. TikTok has no documented screenshot detection for stories.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Can someone see if I screenshot their TikTok story?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "They cannot see the screenshot itself. However, they can see your name in the story viewer list, because TikTok shows creators who viewed their story.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Does TikTok notify if you screen record a story?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "No. As of August 2026, TikTok has no documented screen recording detection for stories or any other content type.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Can you screenshot a TikTok story without them knowing?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "The screenshot itself is invisible — no notification is sent. But your view appears in the story's viewer list, so the creator can see that you watched it.",
-        },
-      },
-    ],
-  };
-
   return (
-    <main className="min-h-screen bg-black text-white">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
-      />
+    <NotificationGuide guide={guide} answer={
+      <>
+        TikTok does not confirm a Story screenshot alert in its help pages. <strong>The creator can see that you watched.</strong> Your account can appear on the viewer list even if your profile is private or you turned off profile view history.
+      </>
+    }>
+      <section className="space-y-3">
+        <h2>What the Story viewer list shows</h2>
+        <p>
+          Open a Story you posted. The number at the bottom shows how many views it received. Swipe up to see which accounts viewed it. If someone appears there, you know they watched, even if they never replied.
+        </p>
+        <p>
+          <a href="https://support.tiktok.com/en/using-tiktok/creating-videos/tiktok-stories">TikTok&apos;s Story guide</a> describes both the count and the list. Its <a href="https://www.tiktok.com/support/faq_detail?id=7543897460150835718&lang=en">instructions for viewers</a> explain that turning off profile view history does not hide a Story view. Neither guide specifies how screenshot alerts work across devices or app versions.
+        </p>
+      </section>
 
-      <div className="container mx-auto px-4 py-16 max-w-3xl">
-        <nav className="text-sm text-gray-500 mb-8">
-          <a href="/" className="hover:text-white">Home</a>
-          <span className="mx-2">/</span>
-          <a href="/blog" className="hover:text-white">Blog</a>
-          <span className="mx-2">/</span>
-          <span className="text-white">Story Screenshots</span>
-        </nav>
+      <section className="space-y-3">
+        <h2>Where a reaction or reply goes</h2>
+        <p>
+          If you send a heart or write a reply, the creator can receive it in their inbox when you follow each other. Otherwise, TikTok describes these interactions as message requests. Where a message arrives and whether the recipient reads it are different questions.
+        </p>
+        <p>
+          If you opened a private conversation after replying, see <a href="/blog/does-tiktok-notify-screenshot-dms">DM screenshots and read receipts</a>. For an ordinary video post, the relevant control is <a href="/blog/does-tiktok-notify-when-you-download">video download permission</a>.
+        </p>
+      </section>
 
-        <article>
-          <header className="mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold mb-6">
-              Does TikTok Notify When You Screenshot a Story?
-            </h1>
-            <div className="flex items-center gap-4 text-gray-400 text-sm">
-              <span>Aug 23, 2026</span>
-              <span>•</span>
-              <span>4 min read</span>
-            </div>
-          </header>
-
-          <div className="bg-green-900/20 border border-green-800/50 rounded-xl p-6 mb-8">
-            <p className="text-lg text-green-400 font-semibold">
-              Short answer: No. Based on our two-account testing, TikTok sends no notification when someone screenshots a story. But there is one catch: the creator CAN see that you viewed the story — your name appears in their viewer list.
-            </p>
-            <p className="text-gray-500 text-sm mt-3">
-              Last verified: August 2026 · Sources: <a href="https://support.tiktok.com" className="text-red-500 underline" target="_blank" rel="noopener">TikTok Help Center</a> + our own testing with two accounts
-            </p>
-          </div>
-
-          <section className="mb-12">
-            <h2 className="text-2xl font-bold mb-4 text-red-500">Story Screenshots vs Story Views: The Key Difference</h2>
-            <table className="w-full text-left border border-gray-800 rounded-xl">
-              <thead>
-                <tr className="bg-gray-900">
-                  <th className="p-4 border-b border-gray-800">Action</th>
-                  <th className="p-4 border-b border-gray-800">Does TikTok Tell the Creator?</th>
-                </tr>
-              </thead>
-              <tbody className="text-gray-400">
-                <tr className="border-b border-gray-800">
-                  <td className="p-4">Screenshot a story</td>
-                  <td className="p-4 text-green-400 font-semibold">NO — no notification</td>
-                </tr>
-                <tr className="border-b border-gray-800">
-                  <td className="p-4">Screen record a story</td>
-                  <td className="p-4 text-green-400 font-semibold">NO — no notification</td>
-                </tr>
-                <tr className="bg-red-900/10">
-                  <td className="p-4">Simply view a story</td>
-                  <td className="p-4 text-red-400 font-semibold">YES — your name appears in the viewer list</td>
-                </tr>
-              </tbody>
-            </table>
-            <p className="text-gray-300 mt-4">
-              In other words: <strong>watching is visible, capturing is not.</strong> If you viewed the story at all, the creator already knows you were there — the screenshot adds no extra trace.
-            </p>
-          </section>
-
-          <section className="mb-12">
-            <h2 className="text-2xl font-bold mb-4 text-red-500">Does It Matter If the Account Is Public or Private?</h2>
-            <p className="text-gray-300">
-              <strong>No.</strong> We tested both account types in August 2026: neither public nor private accounts received any screenshot notification. The viewer list works the same way for both.
-            </p>
-          </section>
-
-          <section className="mb-12">
-            <h2 className="text-2xl font-bold mb-4 text-red-500">Can You View TikTok Stories Anonymously?</h2>
-            <p className="text-gray-300 mb-4">
-              There is no documented way to hide yourself from the story viewer list inside the TikTok app. Third-party "anonymous story viewer" websites exist, but they only work for public accounts, are often unreliable, and some are scams — use them at your own risk. The most reliable approach is simply accepting that viewing is visible.
-            </p>
-          </section>
-
-          <section className="mb-12">
-            <h2 className="text-2xl font-bold mb-4 text-red-500">Will This Change in the Future?</h2>
-            <p className="text-gray-300">
-              Snapchat has notified users about story screenshots for years, so TikTok could add a similar feature at any time. As of our last test in August 2026, no such feature exists or has been documented by TikTok. We re-test after major app updates and will update this page if anything changes.
-            </p>
-          </section>
-
-          <div className="mt-12 bg-gray-900/30 border border-gray-800 rounded-xl p-6">
-            <h3 className="font-bold mb-4">Related Guides</h3>
-            <div className="space-y-3">
-              <a href="/blog/does-tiktok-notify-screenshot" className="block text-red-500 hover:text-red-400">Does TikTok Notify Screenshots? (Full Breakdown) →</a>
-              <a href="/blog/does-tiktok-notify-when-you-download" className="block text-red-500 hover:text-red-400">Does TikTok Notify When You Download? →</a>
-              <a href="/blog/tiktok-privacy-guide-complete" className="block text-red-500 hover:text-red-400">Complete TikTok Privacy Guide →</a>
-              <a href="/faq" className="block text-red-500 hover:text-red-400">Full FAQ →</a>
-            </div>
-          </div>
-        </article>
-      </div>
-    </main>
+      <section className="space-y-3">
+        <h2>Before sharing a personal Story</h2>
+        <ol className="list-decimal pl-5 space-y-2">
+          <li><strong>Check the audience.</strong> Review who can watch before posting. If the audience is wider than you intended, narrow it or leave the clip unpublished.</li>
+          <li><strong>Look at the background.</strong> Crop out a street address, school badge or notification preview that could identify someone.</li>
+          <li><strong>Set reply preferences.</strong> Review your direct message settings to control who can reply. Changing replies does not restrict the audience by itself.</li>
+        </ol>
+        <p>
+          A Story normally lasts 24 hours. If you shared something sensitive by mistake, open your Story and use Delete rather than waiting for it to expire. Ask for permission before keeping or sharing someone else&apos;s Story.
+        </p>
+      </section>
+    </NotificationGuide>
   );
 }

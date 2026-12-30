@@ -1,179 +1,81 @@
-/* eslint-disable react/no-unescaped-entities */
+import { NotificationGuide, notificationMetadata } from "../NotificationGuide";
 
-import type { Metadata } from "next";
-
-export const metadata: Metadata = {
-  alternates: { canonical: "https://short.videodownloaderai.com/blog/does-tiktok-notify-screenshot-dms" },
-  title: "Does TikTok Notify When You Screenshot DMs? (2026)",
-  description: "No — TikTok sends no notification when you screenshot direct messages. Read receipts are a separate feature. Tested with two accounts, verified August 2026.",
-  keywords: [
-    "does tiktok notify screenshot messages",
-    "does tiktok notify screenshots in chat",
-    "can you screenshot tiktok dms",
-    "does tiktok show if you screenshot a chat",
-    "can people see if you screenshot tiktok messages",
+const guide = {
+  title: "Does TikTok Notify Users About DM Screenshots?",
+  description: "TikTok explains when a sender can see that you read a DM. Learn what a read receipt means, what remains unclear about screenshots and how to limit requests.",
+  url: "https://short.videodownloaderai.com/blog/does-tiktok-notify-screenshot-dms",
+  published: "2026-08-23",
+  updated: "2026-12-30",
+  topic: "DM screenshots",
+  rows: [
+    {
+      action: "Read a text DM",
+      visibility: "The sender can see that you read it when both of you have Read status on.",
+    },
+    {
+      action: "Screenshot the chat",
+      visibility: "A separate alert to the sender is unconfirmed for ordinary text messages.",
+    },
+    {
+      action: "Reply in the chat",
+      visibility: "The other person receives your reply. They can tell you responded even without a read receipt.",
+    },
+    {
+      action: "Mute a chat",
+      visibility: "Muting changes the alerts you receive from that chat. It is a separate control from Read status.",
+    },
   ],
-  openGraph: {
-    title: "Does TikTok Notify When You Screenshot DMs? (2026)",
-    description: "DM screenshots are invisible — but read receipts are not. Verified August 2026.",
-    type: "article",
-    url: "https://short.videodownloaderai.com/blog/does-tiktok-notify-screenshot-dms",
-    publishedTime: "2026-08-23",
-  },
+  faq: [
+    {
+      question: "Does a read receipt mean the other person took a screenshot?",
+      answer: "No. A read receipt indicates that the message was read. It gives you no evidence of a screen capture.",
+    },
+    {
+      question: "Does turning off Read status control screenshot alerts?",
+      answer: "TikTok describes this setting as a way to manage read receipts. Its guide does not identify a screenshot setting there.",
+    },
+    {
+      question: "Does the same answer apply to a photo or video sent in a DM?",
+      answer: "The guidance here covers ordinary text chats. A photo, shared post or other message format may have different controls. Check the notice shown for that item and ask before keeping a copy.",
+    },
+  ],
 };
 
+export const metadata = notificationMetadata(guide);
+
 export default function BlogPost() {
-  const articleSchema = {
-    "@context": "https://schema.org",
-    "@type": "Article",
-    headline: "Does TikTok Notify When You Screenshot DMs? (2026)",
-    author: { "@type": "Organization", name: "VideoDownloaderAI" },
-    publisher: {
-      "@type": "Organization",
-      name: "VideoDownloaderAI",
-      logo: { "@type": "ImageObject", url: "https://short.videodownloaderai.com/og-image.png" },
-    },
-    datePublished: "2026-08-23",
-    dateModified: "2026-08-23",
-  };
-
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "Does TikTok notify when you screenshot DMs?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "No. Based on our two-account testing (verified August 2026), TikTok sends no notification when someone screenshots a direct message conversation. TikTok has no documented screenshot detection for DMs.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Does TikTok show if you screenshot a chat?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "No. There is no screenshot indicator, log, or warning in TikTok chats as of August 2026.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Can people see if you screenshot TikTok messages?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "No. The other person receives no alert. The only related feature is read receipts, which show that you opened a message — not that you screenshot it.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Does TikTok have screenshot notifications like Snapchat?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "No. Unlike Snapchat or Instagram's vanish mode, TikTok DMs have no disappearing message mode and no screenshot alerts as of August 2026.",
-        },
-      },
-    ],
-  };
-
   return (
-    <main className="min-h-screen bg-black text-white">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
-      />
+    <NotificationGuide guide={guide} answer={
+      <>
+        TikTok does not describe a screenshot alert for an ordinary one-to-one text DM in its messaging guide. <strong>The sender may see that you read the message</strong> if you both have Read status on. That receipt tells them you opened the message, not what you did with your screen.
+      </>
+    }>
+      <section className="space-y-3">
+        <h2>What did the sender actually see?</h2>
+        <p>
+          Say you open a text at lunch and the sender asks about it a minute later. A read receipt could explain the timing. It cannot tell the sender whether you saved an image of the conversation.
+        </p>
+        <p>
+          <a href="https://www.tiktok.com/support/faq_detail?id=7543897461052529158&lang=en">TikTok&apos;s guide to managing direct messages</a> explains the two-sided read setting. It does not specify a capture alert for ordinary text chats. A particular phone, app version or message format could behave differently. Ask before keeping or forwarding a private exchange.
+        </p>
+      </section>
 
-      <div className="container mx-auto px-4 py-16 max-w-3xl">
-        <nav className="text-sm text-gray-500 mb-8">
-          <a href="/" className="hover:text-white">Home</a>
-          <span className="mx-2">/</span>
-          <a href="/blog" className="hover:text-white">Blog</a>
-          <span className="mx-2">/</span>
-          <span className="text-white">DM Screenshots</span>
-        </nav>
+      <section className="space-y-3">
+        <h2>How to check your DM privacy settings</h2>
+        <p>
+          From <strong>Profile</strong>, open the menu and choose <strong>Settings and privacy</strong>. Look for <strong>Direct messages</strong> in your privacy controls. The choices you see can depend on your age and account.
+        </p>
+        <ul className="list-disc space-y-2 pl-5">
+          <li><strong>Read status:</strong> Choose whether to share read receipts. Both people need this setting enabled for the other person to see when a message was read.</li>
+          <li><strong>Message requests:</strong> Under Permission settings, review Potential connections and Others on TikTok. Choose which groups can send requests.</li>
+          <li><strong>Unwanted contact:</strong> From your inbox, review message requests before accepting them. You can delete a request or block an account that keeps contacting you.</li>
+        </ul>
+        <p>See <a href="https://support.tiktok.com/en/using-tiktok/messaging-and-notifications/direct-message">TikTok&apos;s message controls</a> and <a href="https://www.tiktok.com/support/faq_detail?id=7543897463967734277&lang=en">who can send a direct message</a> for account-specific limits.</p>
+      </section>
 
-        <article>
-          <header className="mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold mb-6">
-              Does TikTok Notify When You Screenshot DMs?
-            </h1>
-            <div className="flex items-center gap-4 text-gray-400 text-sm">
-              <span>Aug 23, 2026</span>
-              <span>•</span>
-              <span>4 min read</span>
-            </div>
-          </header>
-
-          <div className="bg-green-900/20 border border-green-800/50 rounded-xl p-6 mb-8">
-            <p className="text-lg text-green-400 font-semibold">
-              Short answer: No. We tested this directly — account A screenshot a DM conversation, and account B received no notification of any kind. TikTok has no documented screenshot detection for direct messages.
-            </p>
-            <p className="text-gray-500 text-sm mt-3">
-              Last verified: August 2026 · Sources: <a href="https://support.tiktok.com" className="text-red-500 underline" target="_blank" rel="noopener">TikTok Help Center</a> + our own testing with two accounts
-            </p>
-          </div>
-
-          <section className="mb-12">
-            <h2 className="text-2xl font-bold mb-4 text-red-500">Screenshot Notifications vs Read Receipts: Don't Confuse Them</h2>
-            <p className="text-gray-300 mb-4">
-              The one DM privacy feature TikTok does have is <strong>read receipts</strong>. If both you and the other person have read receipts enabled, they can see when you have <em>opened</em> their message. This is completely separate from screenshots:
-            </p>
-            <table className="w-full text-left border border-gray-800 rounded-xl">
-              <thead>
-                <tr className="bg-gray-900">
-                  <th className="p-4 border-b border-gray-800">Action</th>
-                  <th className="p-4 border-b border-gray-800">Visible to the Other Person?</th>
-                </tr>
-              </thead>
-              <tbody className="text-gray-400">
-                <tr className="border-b border-gray-800">
-                  <td className="p-4">Screenshot a DM</td>
-                  <td className="p-4 text-green-400 font-semibold">NO</td>
-                </tr>
-                <tr className="border-b border-gray-800">
-                  <td className="p-4">Screen record a chat</td>
-                  <td className="p-4 text-green-400 font-semibold">NO</td>
-                </tr>
-                <tr className="bg-red-900/10">
-                  <td className="p-4">Open a message (read receipts on)</td>
-                  <td className="p-4 text-red-400 font-semibold">YES — shown as "Seen"</td>
-                </tr>
-              </tbody>
-            </table>
-            <p className="text-gray-300 mt-4">
-              You can toggle read receipts in Settings → Privacy → Direct messages.
-            </p>
-          </section>
-
-          <section className="mb-12">
-            <h2 className="text-2xl font-bold mb-4 text-red-500">Does TikTok Have Disappearing Messages?</h2>
-            <p className="text-gray-300">
-              <strong>No.</strong> Unlike Snapchat or Instagram's vanish mode, TikTok DMs have no ephemeral message mode — and therefore no screenshot alerts tied to one. Messages stay in the chat until someone manually deletes them, and capturing them produces no notification. As of August 2026, TikTok has not documented any such feature.
-            </p>
-          </section>
-
-          <section className="mb-12">
-            <h2 className="text-2xl font-bold mb-4 text-red-500">What About Photos and Videos Sent in DMs?</h2>
-            <p className="text-gray-300">
-              The same applies. In our testing, screenshotting media shared inside a TikTok chat produced no notification on the sender's side. This could change if TikTok introduces a disappearing-media feature in the future — we re-test after major app updates.
-            </p>
-          </section>
-
-          <div className="mt-12 bg-gray-900/30 border border-gray-800 rounded-xl p-6">
-            <h3 className="font-bold mb-4">Related Guides</h3>
-            <div className="space-y-3">
-              <a href="/blog/does-tiktok-notify-screenshot" className="block text-red-500 hover:text-red-400">Does TikTok Notify Screenshots? (Full Breakdown) →</a>
-              <a href="/blog/does-tiktok-notify-screenshot-story" className="block text-red-500 hover:text-red-400">Does TikTok Notify Story Screenshots? →</a>
-              <a href="/blog/tiktok-privacy-guide-complete" className="block text-red-500 hover:text-red-400">Complete TikTok Privacy Guide →</a>
-              <a href="/faq" className="block text-red-500 hover:text-red-400">Full FAQ →</a>
-            </div>
-          </div>
-        </article>
-      </div>
-    </main>
+      <aside className="border-l-2 border-red-500 pl-4">
+        Did the conversation start with a Story? Check <a href="/blog/does-tiktok-notify-screenshot-story">Story views and replies</a>. If someone sent a public post, <a href="/blog/does-tiktok-notify-when-you-download">saving the video</a> is separate from reading the chat.
+      </aside>
+    </NotificationGuide>
   );
 }
