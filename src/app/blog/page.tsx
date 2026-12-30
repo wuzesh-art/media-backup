@@ -19,23 +19,23 @@ const groups = [
     "links": [
       {
         "slug": "if-i-deactivate-tiktok-will-i-lose-my-drafts",
-        "title": "If I Deactivate TikTok, Will I Lose My Drafts? (2026 Answer)"
+        "title": "If I Deactivate TikTok, Will I Lose My Drafts? Backup Checklist"
       },
       {
         "slug": "if-i-delete-tiktok-will-i-lose-my-drafts",
-        "title": "If I Delete TikTok, Will I Lose My Drafts? (2026)"
+        "title": "Does Deleting TikTok Delete Your Drafts? How to Save Them First"
       },
       {
         "slug": "if-i-offload-tiktok-will-i-lose-my-drafts",
-        "title": "If I Offload TikTok, Will I Lose My Drafts? (iPhone 2026)"
+        "title": "Will Offloading TikTok Delete My Drafts on iPhone?"
       },
       {
         "slug": "download-tiktok-drafts",
-        "title": "How to Download TikTok Drafts: Save Unpublished Videos (2026)"
+        "title": "How to Save TikTok Drafts to Your Phone Without Posting"
       },
       {
         "slug": "save-tiktok-before-deleting-account",
-        "title": "How to Save TikTok Videos Before Deleting Your Account (Complete Backup Guide)"
+        "title": "What to Back Up Before Deleting Your TikTok Account"
       },
       {
         "slug": "download-all-tiktok-videos",
