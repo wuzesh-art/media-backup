@@ -3,6 +3,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://short.videodownloaderai.com/dmca" },
   title: "DMCA & Copyright Policy - VideoDownloaderAI",
   description: "DMCA and copyright policy for VideoDownloaderAI. How to report infringement and our stance on content ownership.",
   robots: {

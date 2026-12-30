@@ -3,6 +3,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://short.videodownloaderai.com/faq" },
   title: "TikTok Video Downloader FAQ - Common Questions Answered",
   description: "Frequently asked questions about our free TikTok video downloader. Is it safe? Does it remove watermark? Mobile support? All answers here.",
   keywords: [

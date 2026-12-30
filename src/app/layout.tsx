@@ -1,8 +1,6 @@
-import type { Metadata, Viewport } from "next";
-import { Inter } from "next/font/google";
+﻿import type { Metadata, Viewport } from "next";
+import "@fontsource-variable/inter/index.css";
 import "./globals.css";
-
-const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
   title: "VideoDownloaderAI - Free TikTok Video Downloader Without Watermark",
@@ -20,7 +18,6 @@ export const metadata: Metadata = {
   openGraph: {
     title: "VideoDownloaderAI - Free TikTok Video Downloader Without Watermark",
     description: "Download TikTok videos without watermark. Free, no signup, HD quality.",
-    url: "https://short.videodownloaderai.com",
     siteName: "VideoDownloaderAI",
     images: [
       {
@@ -50,9 +47,6 @@ export const metadata: Metadata = {
       "max-snippet": -1,
     },
   },
-  verification: {
-    google: "your-google-verification-code",
-  },
 };
 
 export const viewport: Viewport = {
@@ -66,11 +60,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en">
       <head>
         <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
-        <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
-        <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
-        <link rel="manifest" href="/site.webmanifest" />
+        <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png" />
       </head>
-      <body className={inter.className}>
+      <body style={{ fontFamily: "'Inter Variable', sans-serif" }}>
         {children}
       </body>
     </html>

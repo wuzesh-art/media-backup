@@ -3,6 +3,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://short.videodownloaderai.com/blog/download-tiktok-slideshow" },
   title: "How to Download TikTok Slideshows: Save Photo Swipes as MP4 or Images (2026)",
   description: "TikTok slideshow downloader that saves photo swipes as HD images or MP4 video. Free, no signup. Works on iPhone, Android, and PC.",
   keywords: [

@@ -104,7 +104,8 @@ export default function Home() {
           <a href="/" className="text-xl font-bold text-white hover:text-gray-300 transition-colors px-3 py-3 min-h-[48px] flex items-center">
             VideoDownloaderAI
           </a>
-          <div className="flex gap-4">
+          <div className="flex flex-wrap justify-end gap-1 sm:gap-4">
+            <a href="/blog" className="text-gray-400 hover:text-white transition-colors px-3 py-2 min-h-[48px] flex items-center">Guides</a>
             <a 
               href="/how-to-download-tiktok-videos" 
               className="text-gray-400 hover:text-white transition-colors px-3 py-2 min-h-[48px] flex items-center"

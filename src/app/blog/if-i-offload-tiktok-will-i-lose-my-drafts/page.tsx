@@ -3,6 +3,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://short.videodownloaderai.com/blog/if-i-offload-tiktok-will-i-lose-my-drafts" },
   title: "If I Offload TikTok, Will I Lose My Drafts? (iPhone 2026)",
   description: "Usually no — iPhone's Offload App keeps TikTok's data, so drafts normally survive. But some users report drafts gone after reinstalling. How to offload safely. Verified September 2026.",
   keywords: [

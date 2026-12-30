@@ -3,6 +3,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://short.videodownloaderai.com/blog/how-we-test" },
   title: "How We Test Our Guides and Tools | VideoDownloaderAI",
   description: "How we verify every claim on this site: test devices, accounts, dates, and update policy.",
 };

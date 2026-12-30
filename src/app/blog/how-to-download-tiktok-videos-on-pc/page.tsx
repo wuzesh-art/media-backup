@@ -3,6 +3,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://short.videodownloaderai.com/blog/how-to-download-tiktok-videos-on-pc" },
   title: "How to Download TikTok Videos on PC Without Watermark (Windows & Mac)",
   description: "Step-by-step guide to download TikTok videos on PC without watermark. Works on Windows 10/11 and Mac. No software needed, free, HD quality.",
   keywords: [

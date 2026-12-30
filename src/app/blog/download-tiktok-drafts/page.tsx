@@ -3,6 +3,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://short.videodownloaderai.com/blog/download-tiktok-drafts" },
   title: "How to Download TikTok Drafts: Save Unpublished Videos (2026)",
   description: "TikTok drafts are stored locally on your phone, not on TikTok's servers. Here's how to save, backup, and recover your draft videos before you lose them.",
   keywords: [

@@ -3,6 +3,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://short.videodownloaderai.com/blog/download-all-tiktok-videos" },
   title: "How to Download All TikTok Videos from Your Account at Once (2026)",
   description: "TikTok has no bulk export feature. Here's how to download all your videos at once — with original quality, no watermarks, and proper file names. For creators with 10 to 1,000 videos.",
   keywords: [

@@ -3,6 +3,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://short.videodownloaderai.com/blog/tiktok-video-size-format" },
   title: "TikTok Video Size, Dimensions & Format Guide (2026)",
   description: "Official TikTok video size, aspect ratio, resolution, and format specs. 9:16, 1080×1920, MP4, H.264. Optimize your uploads for maximum quality.",
   keywords: [

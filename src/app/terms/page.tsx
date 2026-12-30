@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://short.videodownloaderai.com/terms" },
   title: "Terms of Service - VideoDownloderAI",
   description: "Terms of service for VideoDownloderAI TikTok video downloader.",
   robots: {

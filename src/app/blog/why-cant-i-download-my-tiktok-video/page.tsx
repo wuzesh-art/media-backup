@@ -3,6 +3,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://short.videodownloaderai.com/blog/why-cant-i-download-my-tiktok-video" },
   title: "Why Won't TikTok Let Me Download My Own Videos? iPhone Fix (2026)",
   description: "TikTok suddenly won't let you download? 5 reasons why — and exactly how to fix each one. Works for iPhone, Android, and your own videos.",
   keywords: [

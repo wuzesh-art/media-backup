@@ -3,6 +3,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://short.videodownloaderai.com/blog/download-tiktok-videos-android" },
   title: "How to Download TikTok Videos on Android Without Watermark (2026)",
   description: "Step-by-step guide to download TikTok videos on Android without watermark. Samsung, Pixel, Xiaomi, Oppo. No app install, free, HD MP4.",
   keywords: [

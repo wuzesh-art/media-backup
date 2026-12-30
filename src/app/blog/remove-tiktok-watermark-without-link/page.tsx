@@ -3,6 +3,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://short.videodownloaderai.com/blog/remove-tiktok-watermark-without-link" },
   title: "Remove TikTok Watermark Without Link: 3 Real Options (2026)",
   description: "Already have a TikTok video with watermark? No link? Here are 3 real ways to remove it: crop, re-download with link, or AI tool. Honest comparison.",
   keywords: [
@@ -85,7 +86,7 @@ export default function BlogPost() {
               <li>Open TikTok, search for the creator's username</li>
               <li>Browse their videos until you find the one you saved</li>
               <li>Tap <strong>Share</strong> → <strong>Copy Link</strong></li>
-              <li>Go to <a href="/tiktok-watermark-remover" className="text-red-500 underline">our watermark remover</a></li>
+              <li>Go to <a href="/blog/tiktok-watermark-remover" className="text-red-500 underline">our watermark remover</a></li>
               <li>Paste the link, select <strong>1024p HD</strong>, download the clean file</li>
             </ol>
             <div className="mt-4 bg-green-900/10 border border-green-800/30 rounded-lg p-4">
@@ -94,7 +95,7 @@ export default function BlogPost() {
               </p>
             </div>
             <div className="mt-4 bg-red-900/20 border border-red-800/50 rounded-lg p-4 text-center">
-              <a href="/tiktok-watermark-remover" className="inline-block bg-red-600 hover:bg-red-500 text-white font-semibold px-6 py-3 rounded-lg transition-colors">
+              <a href="/blog/tiktok-watermark-remover" className="inline-block bg-red-600 hover:bg-red-500 text-white font-semibold px-6 py-3 rounded-lg transition-colors">
                 Find & Re-Download →
               </a>
             </div>
@@ -197,7 +198,7 @@ export default function BlogPost() {
           <div className="mt-12 bg-gray-900/30 border border-gray-800 rounded-xl p-6">
             <h3 className="font-bold mb-4">Related Guides</h3>
             <div className="space-y-3">
-              <a href="/tiktok-watermark-remover" className="block text-red-500 hover:text-red-400">TikTok Watermark Remover (Tool) →</a>
+              <a href="/blog/tiktok-watermark-remover" className="block text-red-500 hover:text-red-400">TikTok Watermark Remover (Tool) →</a>
               <a href="/blog/remove-tiktok-watermark" className="block text-red-500 hover:text-red-400">5 Methods to Remove Watermark →</a>
               <a href="/blog/tiktok-video-blurry-fix" className="block text-red-500 hover:text-red-400">Fix Blurry Downloads →</a>
               <a href="/faq" className="block text-red-500 hover:text-red-400">Full FAQ →</a>
@@ -207,7 +208,7 @@ export default function BlogPost() {
           <div className="bg-red-900/20 border border-red-800/50 rounded-xl p-8 text-center mt-12">
             <h2 className="text-2xl font-bold mb-4">Best Fix: Find the Original Link</h2>
             <p className="text-gray-400 mb-6">If you can find the TikTok link, re-downloading gives you a perfect HD file with zero watermark.</p>
-            <a href="/tiktok-watermark-remover" className="inline-block bg-red-600 hover:bg-red-500 text-white font-semibold px-8 py-4 rounded-lg transition-colors">
+            <a href="/blog/tiktok-watermark-remover" className="inline-block bg-red-600 hover:bg-red-500 text-white font-semibold px-8 py-4 rounded-lg transition-colors">
               Use Watermark Remover →
             </a>
           </div>

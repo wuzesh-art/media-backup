@@ -1,23 +1,32 @@
 User-agent: *
 Allow: /
-Disallow: /privacy
-Disallow: /terms
-Disallow: /dmca
+Disallow: /api/
+Disallow: /private/
 
 # Allow AI crawlers
 User-agent: GPTBot
 Allow: /
+Disallow: /api/
+Disallow: /private/
 
 User-agent: ClaudeBot
 Allow: /
+Disallow: /api/
+Disallow: /private/
 
 User-agent: PerplexityBot
 Allow: /
+Disallow: /api/
+Disallow: /private/
 
 User-agent: Google-Extended
 Allow: /
+Disallow: /api/
+Disallow: /private/
 
 User-agent: ChatGPT-User
 Allow: /
+Disallow: /api/
+Disallow: /private/
 
 Sitemap: https://short.videodownloaderai.com/sitemap.xml

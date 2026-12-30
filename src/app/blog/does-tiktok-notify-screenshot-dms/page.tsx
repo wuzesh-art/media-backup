@@ -3,6 +3,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://short.videodownloaderai.com/blog/does-tiktok-notify-screenshot-dms" },
   title: "Does TikTok Notify When You Screenshot DMs? (2026)",
   description: "No — TikTok sends no notification when you screenshot direct messages. Read receipts are a separate feature. Tested with two accounts, verified August 2026.",
   keywords: [

@@ -3,6 +3,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://short.videodownloaderai.com/blog/tiktok-video-blurry-fix" },
   title: "Why Is My TikTok Video Blurry After Downloading? 5 Fixes for HD Quality (2026)",
   description: "TikTok video blurry after download? 5 proven fixes. Learn why quality drops and how to download in true HD. No quality loss.",
   keywords: [

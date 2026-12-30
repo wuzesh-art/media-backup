@@ -3,6 +3,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://short.videodownloaderai.com/blog/download-tiktok-videos-desktop" },
   title: "How to Download TikTok Videos on Desktop: PC & Mac Guide (2026)",
   description: "Download TikTok videos on Windows PC and Mac. Best browsers, file management, and workflow for creators and social media managers working on desktop.",
   keywords: [

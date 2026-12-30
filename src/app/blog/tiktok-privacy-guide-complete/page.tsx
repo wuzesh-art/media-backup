@@ -3,6 +3,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://short.videodownloaderai.com/blog/tiktok-privacy-guide-complete" },
   title: "TikTok Privacy Guide: What Creators Can & Cannot See (2026)",
   description: "Complete TikTok privacy guide. Does TikTok notify screenshots, downloads, profile views, story views? What can creators see? What is private?",
   keywords: [

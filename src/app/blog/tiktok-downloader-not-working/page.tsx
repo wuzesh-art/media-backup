@@ -3,6 +3,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://short.videodownloaderai.com/blog/tiktok-downloader-not-working" },
   title: "TikTok Downloader Not Working? 15 Fixes (2026) — Every Error Solved",
   description: "VideoDownloaderAI not working? 15 proven fixes for download errors, slow speeds, broken links, 403 errors, and playback issues. Works on iPhone, Android, PC.",
   keywords: [

@@ -3,6 +3,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://short.videodownloaderai.com/blog/download-tiktok-audio-mp3" },
   title: "How to Download TikTok Audio as MP3: 3 Methods That Actually Work (2026)",
   description: "Extract TikTok sounds and music as MP3. 3 proven methods: online converter, VLC, and CapCut. Free, no sketchy software. Copyright guide included.",
   keywords: [
