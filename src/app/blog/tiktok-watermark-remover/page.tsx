@@ -131,7 +131,7 @@ export default function WatermarkRemoverPage() {
         {/* 对比表 */}
         <div className="mb-12">
           <h2 className="text-2xl font-bold mb-4">Link-Based vs Crop vs AI Remover</h2>
-          <table className="w-full text-left border border-gray-800 rounded-xl">
+            <table className="w-full text-left border border-gray-800 rounded-xl max-sm:[overflow-wrap:anywhere] max-sm:text-sm max-sm:[&_td]:px-1 max-sm:[&_th]:px-1">
             <thead>
               <tr className="bg-gray-900">
                 <th className="p-4 border-b border-gray-800">Method</th>
@@ -172,8 +172,8 @@ export default function WatermarkRemoverPage() {
               <p className="text-gray-400 mt-2 text-sm">Yes. No hidden fees, no credit card, no premium tier. We may add optional Pro features in the future, but core downloads remain free.</p>
             </details>
             <details className="bg-gray-900/50 border border-gray-800 rounded-lg p-4">
-              <summary className="font-semibold cursor-pointer">Does TikTok know I downloaded the video?</summary>
-              <p className="text-gray-400 mt-2 text-sm">No. TikTok does not notify creators when their public videos are downloaded via third-party tools. The download happens on our server, not your TikTok app.</p>
+              <summary className="font-semibold cursor-pointer">Does TikTok alert the creator when I use a third-party downloader?</summary>
+              <p className="text-gray-400 mt-2 text-sm">Whether TikTok alerts the creator about a third-party download is unconfirmed. TikTok&apos;s in-app download permissions do not establish what it records about other tools. Only save videos you own or have permission to use.</p>
             </details>
             <details className="bg-gray-900/50 border border-gray-800 rounded-lg p-4">
               <summary className="font-semibold cursor-pointer">Can I remove the watermark from someone else's video?</summary>
