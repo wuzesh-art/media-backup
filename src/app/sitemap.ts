@@ -1,6 +1,7 @@
 import { MetadataRoute } from "next";
 
 const routes = [
+  { path: "/download", priority: 0.9, freq: "weekly" as const },
   { path: "/", priority: 1.0, freq: "daily" as const },
   { path: "/how-to-download-tiktok-videos", priority: 0.9, freq: "weekly" as const },
   { path: "/blog", priority: 0.8, freq: "weekly" as const },

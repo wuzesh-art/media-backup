@@ -48,15 +48,20 @@ export default function BlogPost() {
 
           <div className="bg-red-900/20 border border-red-800/50 rounded-xl p-6 mb-8">
             <p className="text-lg">
-              <strong>Short answer:</strong> Copy the TikTok link → paste into <a href="/" className="text-red-500 underline">VideoDownloderAI.com</a> → select HD quality → download MP4. Works on any PC with a browser. <strong>No software installation.</strong>
+              <strong>Short answer:</strong> Copy the TikTok link → paste into <a href="/" className="text-red-500 underline">VideoDownloaderAI</a> → select HD quality → download MP4. Works on any PC with a browser. <strong>No software installation.</strong>
             </p>
           </div>
+
+          <section className="mb-12 space-y-4 text-gray-300">
+            <h2 className="text-2xl font-bold text-red-500">Save a post with the Windows or Mac app</h2>
+            <p>For a single clip, paste the link into the <a href="/" className="underline">online tool</a> and choose an available format. For repeated backups, <a href="/download" className="underline">get downloadxAI</a> for Windows x64, Apple Silicon or Intel. Verify the installer hash before opening it. Copy the public post URL, use Paste Link, choose a quality and start the download. Open Completed to locate the file.</p>
+          </section>
 
           <section className="mb-12">
             <h2 className="text-2xl font-bold mb-4 text-red-500">Method 1: Windows 10/11 (Chrome/Edge)</h2>
             <ol className="space-y-4 text-gray-300">
               <li><strong>1.</strong> Open TikTok.com or the TikTok app on your phone, find the video, click <strong>Share</strong> → <strong>Copy Link</strong>.</li>
-              <li><strong>2.</strong> Open Chrome or Edge on your PC, go to <a href="/" className="text-red-500 underline">VideoDownloderAI.com</a>.</li>
+              <li><strong>2.</strong> Open Chrome or Edge on your PC, go to <a href="/" className="text-red-500 underline">VideoDownloaderAI</a>.</li>
               <li><strong>3.</strong> Paste the copied link in the input box, click <strong>Analyze & Backup</strong>.</li>
               <li><strong>4.</strong> Select <strong>1024p or 1280p</strong> for best quality.</li>
               <li><strong>5.</strong> Click <strong>Start Backup</strong>, then <strong>Download File</strong>.</li>
@@ -68,7 +73,7 @@ export default function BlogPost() {
             <h2 className="text-2xl font-bold mb-4 text-red-500">Method 2: Mac (Safari/Chrome)</h2>
             <ol className="space-y-4 text-gray-300">
               <li><strong>1.</strong> Copy the TikTok video link (same as above).</li>
-              <li><strong>2.</strong> Open Safari or Chrome, go to <a href="/" className="text-red-500 underline">VideoDownloderAI.com</a>.</li>
+              <li><strong>2.</strong> Open Safari or Chrome, go to <a href="/" className="text-red-500 underline">VideoDownloaderAI</a>.</li>
               <li><strong>3.</strong> Paste link, click <strong>Analyze</strong>.</li>
               <li><strong>4.</strong> Choose resolution, click <strong>Download File</strong>.</li>
               <li><strong>5.</strong> On Safari, the file auto-downloads to <code className="bg-gray-800 px-2 py-1 rounded">Downloads</code>. On Chrome, check the bottom-left download bar.</li>
