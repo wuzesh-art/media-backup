@@ -202,7 +202,7 @@ export default function BlogPost() {
               </details>
               <details className="bg-gray-900/50 border border-gray-800 rounded-lg p-4">
                 <summary className="font-semibold cursor-pointer">Will TikTok ban me for using a watermark remover?</summary>
-                <p className="text-gray-400 mt-2 text-sm">No. TikTok has no way to detect if you downloaded a clean copy using a third-party tool. They only track in-app actions (likes, comments, shares).</p>
+                <p className="text-gray-400 mt-2 text-sm">The sources we reviewed do not establish whether TikTok can detect a download made with a third-party watermark remover or whether it notifies the creator. They also do not establish whether using such a tool could lead to an account penalty, including a ban.</p>
               </details>
               <details className="bg-gray-900/50 border border-gray-800 rounded-lg p-4">
                 <summary className="font-semibold cursor-pointer">What's the best free watermark remover?</summary>
