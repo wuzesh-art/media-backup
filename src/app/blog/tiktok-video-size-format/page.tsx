@@ -27,22 +27,21 @@ export default function BlogPost() {
   return (
     <DownloadGuide guide={guide}>
       <p className="text-lg text-gray-100">
-        For local playback on a phone and computer, look for an MP4 with H.264 video and AAC audio
-        if available. Test it in the player you plan to use. If storage is tight, compare the size
+        For local playback, try an MP4 with H.264 video and AAC audio when available. Test it in the player you plan to use. If storage is tight, compare the size
         estimates before choosing a resolution.
       </p>
       <section className="space-y-3">
         <h2>How to save a TikTok as MP4 when the option appears</h2>
         <ol className="list-decimal pl-5 space-y-3">
           <li>Start with a public video you own or have permission to download. Respect creator settings. Paste its link into the <a href="/">online tool</a> and click <strong>Download Video</strong>.</li>
-          <li>In <strong>Select Format</strong>, read the smaller line below each quality. Look for <code>video/mp4</code> and the approximate size. If MP4 is missing, the selector cannot force that output.</li>
+          <li>In <strong>Select Format</strong>, compare the estimated sizes and media types. If you see <code>video/mp4</code>, the label describes the container. Check the saved file for the actual video codec and any audio track. If MP4 is missing, the selector cannot force that output.</li>
           <li>Choose one row and press <strong>Start Backup</strong>. Check your browser downloads, or click <strong>Download</strong> if the tool shows <strong>Ready!</strong></li>
           <li>Play the saved copy on the target device. Check speech, motion and the last few seconds before you rely on it.</li>
         </ol>
         <p>
-          The site sends the selected format ID with the post link. Available rows depend on the
-          source. The format list gives you a media type and a size estimate, so check the actual
-          tracks in the saved file before importing a whole project.
+          The tool requests the selected format for that link. It cannot guarantee a particular codec.
+          An MP4 may have no audio track. Test the file in your player or editor before
+          importing a whole project.
         </p>
       </section>
       <section className="space-y-4">
@@ -64,6 +63,24 @@ export default function BlogPost() {
           For example, 20 seconds at 4 Mb/s takes about 10 MB. At 8 Mb/s the same duration takes
           about 20 MB before container overhead. Both could be 720p. These examples show the math
           for a hypothetical file. Use the actual file size for storage planning.
+        </p>
+      </section>
+      <section className="space-y-3">
+        <h2>What size should I upload to TikTok?</h2>
+        <p>
+          For a full-screen portrait edit, try a 9:16 canvas such as 1080 × 1920. A 720 × 1280
+          project has the same shape. Preview captions near the edges before posting. Keep your
+          original framing if a vertical crop would cut someone out.
+        </p>
+        <p>
+          For videos sent through the <a href="https://developers.tiktok.com/docs/en/content-posting-api-media-requirements">TikTok Content Posting API</a>,
+          TikTok recommends MP4 and H.264. Its video requirements list 23 to 60 fps, 360 to 4096
+          pixels on each axis and a file limit of 4 GB. For an upload in the app, check the limits
+          shown for your account.
+        </p>
+        <p>
+          These limits describe files sent to TikTok. Uploading a 1080 × 1920 master does not
+          guarantee a download of the same dimensions, codec or sound. Keep a local export.
         </p>
       </section>
       <section className="space-y-4">

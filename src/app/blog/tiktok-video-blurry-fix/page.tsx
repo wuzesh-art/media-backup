@@ -8,7 +8,7 @@ const guide = {
   faq: [
     {
       question: "Can I download every TikTok in 1080p or 4K?",
-      answer: "Available resolutions vary by post. If the list lacks a higher resolution, the selector cannot create it. Keep the camera file or editing master if you need the most detail.",
+      answer: "Available resolutions vary by post. The selector cannot create a missing option. Even the largest listed copy may differ from the upload. For the most detail, keep your recording or editing master.",
     },
     {
       question: "Why does a 1080p video still look blurry?",
@@ -50,8 +50,8 @@ export default function BlogPost() {
           For a public post you own or have permission to save, respect the creator’s download
           settings. Paste the post link into the <a href="/">online downloader</a> and choose
           <strong> Download Video</strong>. In <strong>Select Format</strong>, compare the quality labels
-          and estimated sizes. If both 720p and 1080p appear, try the higher resolution for fine text
-          and check the result before saving more clips.
+          and estimated sizes. If both 720p and 1080p appear, compare fine text in each version
+          at the same display size. A larger frame can still contain less detail.
         </p>
         <p>
           If the list stops at a smaller size, that is the highest option shown for this link right now.

@@ -8,7 +8,7 @@ const guide = {
   faq: [
     {
       question: "Does the Audio tab guarantee a TikTok MP3 download?",
-      answer: "Both tabs currently show the same list. Look for an explicitly labeled MP3 option and confirm the saved file type. Some links may offer only video.",
+      answer: "The options depend on the link. Choosing Audio can still show video rows and does not convert them. Without a separate audio option, a direct MP3 download is unconfirmed.",
     },
     {
       question: "Can I make an MP3 from a silent video?",
@@ -80,9 +80,9 @@ export default function BlogPost() {
         <HomeClient />
         <ol className="list-decimal pl-5 space-y-3">
           <li>Paste the authorized post link above, then press <strong>Download Video</strong> to see the available options.</li>
-          <li>Read the type beneath each format. Switching between <strong>Video</strong> and <strong>Audio</strong> currently leaves the same rows in view. The list does not show a separate audio-track indicator.</li>
-          <li>Look for a specifically labeled MP3 or <code>audio/mpeg</code> entry. If one appears, select it and use <strong>Start Backup</strong>. If you see only <code>video/mp4</code>, you have no confirmed MP3 option for that link.</li>
-          <li>Check the saved file type and listen to a section with speech. An audio-only file has no picture. For both picture and sound, see <a href="/blog/tiktok-video-size-format">how to choose an MP4</a>.</li>
+          <li>Read the media type under each option. <strong>Audio</strong> and <strong>Video</strong> currently show the same list. A video row can appear under Audio, and the list has no separate audio-track indicator.</li>
+          <li>Check the formats returned for this link. If you see only video rows, there is no confirmed standalone MP3. An <code>audio/mpeg</code> label suggests audio but does not verify the saved file. Selecting a row requests that format and does not guarantee conversion or a successful audio download.</li>
+          <li>If you have permission and an audio option appears, select it and use <strong>Start Backup</strong>. Verify the saved type and listen for speech. For both picture and sound, see <a href="/blog/tiktok-video-size-format">how to choose an MP4</a>.</li>
         </ol>
         <p>
           For a failed request, use the <a href="/blog/tiktok-downloader-not-working#troubleshooter">download troubleshooter</a>.

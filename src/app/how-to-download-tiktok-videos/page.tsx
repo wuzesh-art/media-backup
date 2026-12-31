@@ -2,27 +2,31 @@
 
 import type { Metadata } from "next";
 
+const title = "How to Download TikTok Videos and Check Available Formats";
+const description = "Follow the browser steps for an authorized TikTok link on desktop or mobile. Compare listed formats, find the saved file and troubleshoot picture or sound.";
+const canonical = "https://short.videodownloaderai.com/how-to-download-tiktok-videos";
+
 export const metadata: Metadata = {
-  alternates: { canonical: "https://short.videodownloaderai.com/how-to-download-tiktok-videos" },
-  title: "How to Download TikTok Videos Without Watermark (2026 Guide)",
-  description: "Step-by-step guide to download TikTok videos without watermark in HD quality. Free, no signup required. Works on mobile and desktop.",
+  alternates: { canonical },
+  title,
+  description,
+  openGraph: { title, description, url: canonical, type: "article", images: ["/og-image.png"] },
+  twitter: { card: "summary_large_image", title, description, images: ["/og-image.png"] },
   keywords: [
     "how to download tiktok videos",
-    "tiktok without watermark",
-    "download tiktok mp4",
+    "tiktok available video formats",
+    "tiktok file playback",
     "tiktok video saver guide",
     "save tiktok videos",
   ],
 };
 
 export default function HowToPage() {
-  // HowTo Schema for GEO (Generative Engine Optimization)
   const howToSchema = {
     "@context": "https://schema.org",
     "@type": "HowTo",
-    "name": "How to Download TikTok Videos Without Watermark",
-    "description": "Step-by-step guide to download TikTok videos without watermark in HD quality. Free, no signup required. Works on iPhone, Android, Windows, and Mac.",
-    "totalTime": "PT2M",
+    "name": title,
+    "description": description,
     "supply": ["TikTok video link", "Web browser"],
     "tool": ["VideoDownloaderAI"],
     "step": [
@@ -30,22 +34,22 @@ export default function HowToPage() {
         "@type": "HowToStep",
         "position": 1,
         "name": "Copy the TikTok Video Link",
-        "text": "Open TikTok app or website, find the video you want, tap the Share button, then tap Copy Link.",
-        "url": "https://tiktok.gurubox.ai/how-to-download-tiktok-videos#step1"
+        "text": "Open a public video you own or have permission to save. Tap Share and choose Copy Link.",
+        "url": `${canonical}#step1`
       },
       {
         "@type": "HowToStep",
         "position": 2,
-        "name": "Paste Link and Analyze",
-        "text": "Go to VideoDownloaderAI, paste the copied link in the input box, and click Analyze & Backup.",
-        "url": "https://tiktok.gurubox.ai/how-to-download-tiktok-videos#step2"
+        "name": "Paste the Link",
+        "text": "Paste the link on the homepage and choose Download Video.",
+        "url": `${canonical}#step2`
       },
       {
         "@type": "HowToStep",
         "position": 3,
-        "name": "Select Quality and Download",
-        "text": "Choose 1024p or 1280p for HD quality, click Start Backup, then click Download File to save the MP4.",
-        "url": "https://tiktok.gurubox.ai/how-to-download-tiktok-videos#step3"
+        "name": "Choose a Format and Save",
+        "text": "In Select Format, compare the listed options. Select one and press Start Backup. Check your browser downloads. If Ready! appears, click Download.",
+        "url": `${canonical}#step3`
       }
     ]
   };
@@ -67,11 +71,11 @@ export default function HowToPage() {
         </nav>
 
         <h1 className="text-4xl md:text-5xl font-bold mb-6">
-          How to Download TikTok Videos Without Watermark (2026 Guide)
+          {title}
         </h1>
         
         <p className="text-xl text-gray-400 mb-12">
-          Save your own public TikTok posts online without installing an app, or use a client for regular backups. Quality depends on the source.
+          Save a public video you own or have permission to download. The options depend on the link. If you need the camera original, check your own backups first.
         </p>
 
           <section className="mb-12 space-y-4 text-gray-300">
@@ -88,9 +92,9 @@ export default function HowToPage() {
               <div className="flex items-start gap-4">
                 <div className="w-10 h-10 bg-red-600 rounded-full flex items-center justify-center font-bold shrink-0">1</div>
                 <div>
-                  <h3 className="font-semibold text-lg mb-2">Copy the TikTok Video Link</h3>
-                  <p className="text-gray-400 mb-3">Open TikTok.com or the TikTok app, find the video you want, click the <strong>Share</strong> button, then click <strong>Copy Link</strong>.</p>
-                  <p className="text-gray-500 text-sm">The link looks like: <code className="bg-gray-800 px-2 py-1 rounded">https://www.tiktok.com/@username/video/1234567890</code></p>
+                  <h3 className="font-semibold text-lg mb-2">{howToSchema.step[0].name}</h3>
+                  <p className="text-gray-400 mb-3">{howToSchema.step[0].text}</p>
+                  <p className="text-gray-500 text-sm">Example link: <code className="break-all bg-gray-800 px-2 py-1 rounded">https://www.tiktok.com/@username/video/1234567890</code></p>
                 </div>
               </div>
             </div>
@@ -99,9 +103,9 @@ export default function HowToPage() {
               <div className="flex items-start gap-4">
                 <div className="w-10 h-10 bg-red-600 rounded-full flex items-center justify-center font-bold shrink-0">2</div>
                 <div>
-                  <h3 className="font-semibold text-lg mb-2">Paste Link & Analyze</h3>
-                  <p className="text-gray-400 mb-3">Go to <a href="/" className="text-red-500 underline">VideoDownloaderAI</a>, paste the copied link in the input box, and click <strong>Analyze & Backup</strong>.</p>
-                  <p className="text-gray-500 text-sm">Our server will fetch the video info in 2-3 seconds.</p>
+                  <h3 className="font-semibold text-lg mb-2">{howToSchema.step[1].name}</h3>
+                  <p className="text-gray-400 mb-3">{howToSchema.step[1].text}</p>
+                  <p className="text-gray-500 text-sm"><a href="/" className="text-red-500 underline">Open the homepage</a> to check the formats listed for your post.</p>
                 </div>
               </div>
             </div>
@@ -110,9 +114,9 @@ export default function HowToPage() {
               <div className="flex items-start gap-4">
                 <div className="w-10 h-10 bg-red-600 rounded-full flex items-center justify-center font-bold shrink-0">3</div>
                 <div>
-                  <h3 className="font-semibold text-lg mb-2">Choose Quality & Download</h3>
-                  <p className="text-gray-400 mb-3">Select <strong>1024p or 1280p</strong> for HD quality (recommended) or lower resolution if you need a smaller file. Click <strong>Start Backup</strong>, then <strong>Download File</strong>.</p>
-                  <p className="text-gray-500 text-sm">The MP4 file saves directly to your Downloads folder.</p>
+                  <h3 className="font-semibold text-lg mb-2">{howToSchema.step[2].name}</h3>
+                  <p className="text-gray-400 mb-3">{howToSchema.step[2].text}</p>
+                  <p className="text-gray-500 text-sm">A quality label cannot tell you whether the clip has sound. Check the saved file in the player you plan to use.</p>
                 </div>
               </div>
             </div>
@@ -129,7 +133,7 @@ export default function HowToPage() {
                 <div className="w-10 h-10 bg-red-600 rounded-full flex items-center justify-center font-bold shrink-0">1</div>
                 <div>
                   <h3 className="font-semibold text-lg mb-2">Open TikTok App & Share</h3>
-                  <p className="text-gray-400">Tap the <strong>Share</strong> arrow on the right side of the video, then tap <strong>Copy Link</strong>.</p>
+                  <p className="text-gray-400">Open your own public post or one you have permission to save. Tap Share and then Copy Link.</p>
                 </div>
               </div>
             </div>
@@ -139,7 +143,7 @@ export default function HowToPage() {
                 <div className="w-10 h-10 bg-red-600 rounded-full flex items-center justify-center font-bold shrink-0">2</div>
                 <div>
                   <h3 className="font-semibold text-lg mb-2">Open Browser & Paste</h3>
-                  <p className="text-gray-400">Open Safari (iPhone) or Chrome (Android), go to <a href="/" className="text-red-500 underline">VideoDownloaderAI</a>, paste the link, tap <strong>Analyze</strong>.</p>
+                  <p className="text-gray-400">Open Safari (iPhone) or Chrome (Android), go to <a href="/" className="text-red-500 underline">VideoDownloaderAI</a>, paste the link, tap <strong>Download Video</strong>.</p>
                 </div>
               </div>
             </div>
@@ -148,8 +152,8 @@ export default function HowToPage() {
               <div className="flex items-start gap-4">
                 <div className="w-10 h-10 bg-red-600 rounded-full flex items-center justify-center font-bold shrink-0">3</div>
                 <div>
-                  <h3 className="font-semibold text-lg mb-2">Download to Gallery</h3>
-                  <p className="text-gray-400">After analysis, select quality, tap <strong>Download File</strong>. On iPhone, tap the download icon in Safari toolbar → tap the file → <strong>Save to Photos</strong>. On Android, file auto-saves to Downloads.</p>
+                  <h3 className="font-semibold text-lg mb-2">Save and check the file</h3>
+                  <p className="text-gray-400">Choose a listed format and tap Start Backup. Use Download if Ready! appears. Check the browser download list or Files. On iPhone, use Share and Save Video if Photos supports the file. On Android, check Downloads in your file manager.</p>
                 </div>
               </div>
             </div>
@@ -160,10 +164,10 @@ export default function HowToPage() {
         <div className="mb-16 bg-gray-900/30 border border-gray-800 rounded-xl p-6">
           <h3 className="font-bold text-lg mb-4">💡 Pro Tips</h3>
           <ul className="space-y-2 text-gray-400">
-            <li>• <strong>Best quality:</strong> Always choose 1024p for crisp, clear videos</li>
-            <li>• <strong>Fastest download:</strong> Use WiFi instead of mobile data for large HD files</li>
+            <li>• <strong>Picture:</strong> Compare a moving scene and captions before keeping a copy. Extra pixels cannot restore missing detail.</li>
+            <li>• <strong>File size:</strong> Compare the size estimates for this post if storage is limited.</li>
             <li>• <strong>Batch saving:</strong> You can download unlimited videos, no daily cap</li>
-            <li>• <strong>Repost safely:</strong> Downloaded videos have no watermark, perfect for Instagram Reels or YouTube Shorts</li>
+            <li>• <strong>Before editing:</strong> Check the framing, any watermark and the audio track. Keep your own master for future exports.</li>
           </ul>
         </div>
 
@@ -173,15 +177,15 @@ export default function HowToPage() {
           <div className="space-y-4">
             <details className="bg-gray-900/50 border border-gray-800 rounded-lg p-4">
               <summary className="font-semibold cursor-pointer">"No video formats available" error</summary>
-              <p className="text-gray-400 mt-2 text-sm">This means the TikTok video is private, deleted, or region-restricted. Try a different public video.</p>
+              <p className="text-gray-400 mt-2 text-sm">No usable video options came back for this request. Recheck the post link and its download permissions. Stop if access is restricted.</p>
             </details>
             <details className="bg-gray-900/50 border border-gray-800 rounded-lg p-4">
               <summary className="font-semibold cursor-pointer">Download is very slow</summary>
-              <p className="text-gray-400 mt-2 text-sm">Our server is in the US. If you're in Asia/Africa, try using a VPN or downloading during off-peak hours (US nighttime).</p>
+              <p className="text-gray-400 mt-2 text-sm">Check the estimated size and your connection. If a smaller option appears, try it once before starting another transfer.</p>
             </details>
             <details className="bg-gray-900/50 border border-gray-800 rounded-lg p-4">
               <summary className="font-semibold cursor-pointer">File won't play on my phone</summary>
-              <p className="text-gray-400 mt-2 text-sm">All files are MP4 format, universally supported. If it won't play, try VLC Media Player (free) or update your phone's OS.</p>
+              <p className="text-gray-400 mt-2 text-sm">Check that the transfer finished. MP4 is a container. Its video and audio codecs must work in your player. Try a second trusted player and check whether the file contains an audio track.</p>
             </details>
           </div>
         </div>
@@ -189,7 +193,7 @@ export default function HowToPage() {
         {/* CTA */}
         <div className="text-center bg-red-900/20 border border-red-800/50 rounded-xl p-8">
           <h2 className="text-2xl font-bold mb-4">Ready to Download?</h2>
-          <p className="text-gray-400 mb-6">Paste your TikTok link and get your HD video in 10 seconds.</p>
+          <p className="text-gray-400 mb-6">Paste an authorized post link to check the available options.</p>
           <a href="/" className="inline-block bg-red-600 hover:bg-red-500 text-white font-semibold px-8 py-4 rounded-lg transition-colors">
             Start Downloading Now →
           </a>
