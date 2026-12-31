@@ -32,6 +32,8 @@ export default function Home() {
   const downloadAnswer =
     "TikTok explains who can save a video in the app. Whether TikTok alerts the creator when you use a third-party downloader is unconfirmed. Do not assume the download is anonymous.";
   const downloadGuideLabel = "Read the full privacy guide";
+  const troubleshootingAnswer = "Check the post link, available formats and the download list in your browser. Only save public videos you own or have permission to download.";
+  const troubleshootingLabel = "Open the TikTok Download Troubleshooter";
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -73,7 +75,7 @@ export default function Home() {
         name: "Why can't I download a specific video?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "The most common reasons: the video is private or friends-only, it was deleted, it is region-restricted, or the link format is wrong. See our troubleshooting guide for 15 fixes.",
+          text: `${troubleshootingAnswer} ${troubleshootingLabel}.`,
         },
       },
       {
@@ -278,7 +280,7 @@ export default function Home() {
             </details>
             <details className="bg-gray-900/50 border border-gray-800 rounded-lg p-4">
               <summary className="font-semibold cursor-pointer">Why can't I download a specific video?</summary>
-              <p className="text-gray-400 mt-2 text-sm">The most common reasons: the video is private or friends-only, it was deleted, it is region-restricted, or the link format is wrong. See our <a href="/blog/tiktok-downloader-not-working" className="text-red-500 underline">troubleshooting guide with 15 fixes</a>.</p>
+              <p className="text-gray-400 mt-2 text-sm">{troubleshootingAnswer} <a href="/blog/tiktok-downloader-not-working#troubleshooter" className="text-red-500 underline">{troubleshootingLabel}</a>.</p>
             </details>
             <details className="bg-gray-900/50 border border-gray-800 rounded-lg p-4">
               <summary className="font-semibold cursor-pointer">Where do downloaded files get saved?</summary>
@@ -309,7 +311,7 @@ export default function Home() {
             </a>
             <a href="/blog/why-cant-i-download-my-tiktok-video" className="bg-gray-900/50 border border-gray-800 rounded-xl p-6 hover:border-red-500 transition-colors block">
               <h3 className="font-semibold mb-2">Why Can't I Download My TikTok Video?</h3>
-              <p className="text-gray-400 text-sm">5 reasons TikTok blocks downloads — and exact fixes for each.</p>
+              <p className="text-gray-400 text-sm">Check a missing Save video option, a failed save or a draft.</p>
             </a>
             <a href="/blog/download-all-tiktok-videos" className="bg-gray-900/50 border border-gray-800 rounded-xl p-6 hover:border-red-500 transition-colors block">
               <h3 className="font-semibold mb-2">How to Download All Your TikTok Videos</h3>
