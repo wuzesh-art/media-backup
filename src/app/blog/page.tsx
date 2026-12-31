@@ -81,11 +81,11 @@ const groups = [
     "links": [
       {
         "slug": "tiktok-downloader-not-working",
-        "title": "TikTok Downloader Not Working? 15 Fixes (2026) — Every Error Solved"
+        "title": "TikTok Downloader Not Working? Troubleshoot Download Errors"
       },
       {
         "slug": "why-cant-i-download-my-tiktok-video",
-        "title": "Why Won't TikTok Let Me Download My Own Videos? iPhone Fix (2026)"
+        "title": "Why Can't I Download My TikTok Video? Save Video Problems Explained"
       },
       {
         "slug": "tiktok-download-only-576p",
