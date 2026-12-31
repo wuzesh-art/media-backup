@@ -5,7 +5,7 @@ import { HomeClient } from "@/components/HomeClient";
 
 export const metadata: Metadata = {
   title: "TikTok to MP3 — Download TikTok Audio Free, No Signup (2026)",
-  description: "Convert TikTok videos to MP3 audio in seconds. Free, no signup, no app install, no TikTok login. Works on iPhone, Android, PC, and Mac. Last verified September 2026.",
+  description: "Convert TikTok videos to MP3 audio in seconds. Free, no signup, no app install, no TikTok login. Works on iPhone, Android, PC, and Mac.",
   keywords: [
     "tiktok to mp3",
     "tiktok audio downloader",
@@ -79,7 +79,7 @@ export default function TikTokToMP3() {
         name: "Does the creator get notified when I download their audio?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "No. Based on TikTok's documented features and our testing (verified September 2026), TikTok sends no notification when someone downloads a video or its audio via third-party tools.",
+          text: "The sources we reviewed do not confirm whether TikTok notifies the creator when someone downloads audio or video through a third-party tool.",
         },
       },
     ],
@@ -117,7 +117,7 @@ export default function TikTokToMP3() {
             Short answer: paste your link, click Download Video, then pick the audio option in the format list. The MP3 is extracted from the video's original audio track at source quality.
           </p>
           <p className="text-gray-500 text-sm mt-3">
-            Last verified: September 2026 · Tested on iPhone, Android, and PC · <a href="/blog/how-we-test" className="text-red-500 underline">How we test</a>
+            <a href="/blog/how-we-test" className="text-red-500 underline">How we test</a>
           </p>
         </div>
 
@@ -143,6 +143,18 @@ export default function TikTokToMP3() {
           <p className="text-gray-500 text-sm mt-4">
             The one rule: only download audio you own or have permission to use. Republishing someone else's music or sounds without permission can violate copyright.
           </p>
+        </section>
+
+        <section className="mb-12">
+          <h2 className="text-2xl font-bold mb-4 text-red-500">FAQ</h2>
+          <div className="space-y-4">
+            {faqSchema.mainEntity.map(({ name, acceptedAnswer }) => (
+              <details key={name}>
+                <summary className="font-semibold cursor-pointer">{name}</summary>
+                <p className="text-gray-400 mt-2 text-sm">{acceptedAnswer.text}</p>
+              </details>
+            ))}
+          </div>
         </section>
 
         <div className="mt-12 bg-gray-900/30 border border-gray-800 rounded-xl p-6">

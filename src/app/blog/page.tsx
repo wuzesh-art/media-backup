@@ -155,7 +155,7 @@ const groups = [
       },
       {
         "slug": "does-tiktok-notify-screenshot",
-        "title": "Does TikTok Notify Screenshots? No — Here's Proof (2026)"
+        "title": "Does TikTok Notify Screenshots? Videos, Stories & DMs Explained"
       },
       {
         "slug": "does-tiktok-notify-screenshot-dms",

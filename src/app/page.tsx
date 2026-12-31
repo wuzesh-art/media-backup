@@ -29,6 +29,9 @@ export const metadata: Metadata = {
 };
 
 export default function Home() {
+  const downloadAnswer =
+    "TikTok explains who can save a video in the app. Whether TikTok alerts the creator when you use a third-party downloader is unconfirmed. Do not assume the download is anonymous.";
+  const downloadGuideLabel = "Read the full privacy guide";
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -86,7 +89,7 @@ export default function Home() {
         name: "Does TikTok notify the creator when I download their video?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Based on TikTok's publicly documented features and our own two-account testing, TikTok does not send creators a notification when someone downloads their video using a third-party tool. This could change if TikTok updates its features.",
+          text: `${downloadAnswer} ${downloadGuideLabel}.`,
         },
       },
     ],
@@ -283,7 +286,7 @@ export default function Home() {
             </details>
             <details className="bg-gray-900/50 border border-gray-800 rounded-lg p-4">
               <summary className="font-semibold cursor-pointer">Does TikTok notify the creator when I download their video?</summary>
-              <p className="text-gray-400 mt-2 text-sm">Based on TikTok's publicly documented features and our own two-account testing, TikTok does not send creators a notification when someone downloads their video using a third-party tool. This could change if TikTok updates its features. <a href="/blog/does-tiktok-notify-when-you-download" className="text-red-500 underline">Read the full privacy guide</a>.</p>
+              <p className="text-gray-400 mt-2 text-sm">{downloadAnswer} <a href="/blog/does-tiktok-notify-when-you-download" className="text-red-500 underline">{downloadGuideLabel}</a>.</p>
             </details>
           </div>
         </div>
