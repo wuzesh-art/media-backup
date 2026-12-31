@@ -1,235 +1,109 @@
-/* eslint-disable react/no-unescaped-entities */
+import { DownloadGuide, downloadMetadata } from "../DownloadGuide";
 
-import type { Metadata } from "next";
-
-export const metadata: Metadata = {
-  alternates: { canonical: "https://short.videodownloaderai.com/blog/tiktok-video-blurry-fix" },
-  title: "Why Is My TikTok Video Blurry After Downloading? 5 Fixes for HD Quality (2026)",
-  description: "TikTok video blurry after download? 5 proven fixes. Learn why quality drops and how to download in true HD. No quality loss.",
-  keywords: [
-    "tiktok video blurry after download",
-    "download tiktok in hd",
-    "tiktok video quality fix",
-    "why is my tiktok video blurry",
-    "tiktok download quality",
+const guide = {
+  title: "Why Is My TikTok Download Blurry? 5 Checks for HD and 1080p",
+  description: "Compare the original post, saved file and shared copy. Check pixel dimensions, available HD options and compression before downloading the same video again.",
+  url: "https://short.videodownloaderai.com/blog/tiktok-video-blurry-fix",
+  published: "2026-06-27",
+  faq: [
+    {
+      question: "Can I download every TikTok in 1080p or 4K?",
+      answer: "Available resolutions vary by post. If the list lacks a higher resolution, the selector cannot create it. Keep the camera file or editing master if you need the most detail.",
+    },
+    {
+      question: "Why does a 1080p video still look blurry?",
+      answer: "The frame can contain 1,080 pixels across its short side and still show motion blur or compression artifacts. Compare the same frame with your original recording before choosing another export.",
+    },
+    {
+      question: "Is a larger TikTok file always sharper?",
+      answer: "A longer clip, higher frame rate or extra audio data can increase file size. Compare copies of the same clip at the same scale, especially during motion.",
+    },
   ],
-  openGraph: {
-    title: "Why Is My TikTok Video Blurry After Downloading? 5 Fixes for HD Quality",
-    description: "5 proven fixes for blurry TikTok downloads. Get true HD quality every time.",
-    type: "article",
-    url: "https://short.videodownloaderai.com/blog/tiktok-video-blurry-fix",
-    publishedTime: "2026-06-27",
-  },
 };
 
+export const metadata = downloadMetadata(guide);
+
 export default function BlogPost() {
-  const articleSchema = {
-    "@context": "https://schema.org",
-    "@type": "Article",
-    headline: "Why Is My TikTok Video Blurry After Downloading? 5 Fixes for HD Quality (2026)",
-    author: { "@type": "Organization", name: "VideoDownloaderAI" },
-    publisher: {
-      "@type": "Organization",
-      name: "VideoDownloaderAI",
-      logo: { "@type": "ImageObject", url: "https://short.videodownloaderai.com/og-image.png" },
-    },
-    datePublished: "2026-06-27",
-    dateModified: "2026-06-27",
-  };
-
   return (
-    <main className="min-h-screen bg-black text-white">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}
-      />
-
-      <div className="container mx-auto px-4 py-16 max-w-3xl">
-        <nav className="text-sm text-gray-500 mb-8">
-          <a href="/" className="hover:text-white">Home</a>
-          <span className="mx-2">/</span>
-          <a href="/blog" className="hover:text-white">Blog</a>
-          <span className="mx-2">/</span>
-          <span className="text-white">Video Quality Fix</span>
-        </nav>
-
-        <article>
-          <header className="mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold mb-6">
-              Why Is My TikTok Video Blurry After Downloading? 5 Fixes for HD Quality
-            </h1>
-            <div className="flex items-center gap-4 text-gray-400 text-sm">
-              <span>Jun 27, 2026</span>
-              <span>•</span>
-              <span>6 min read</span>
-            </div>
-          </header>
-
-          <div className="bg-green-900/20 border border-green-800/50 rounded-xl p-6 mb-8">
-            <p className="text-lg text-green-400 font-semibold">
-              Short answer: 90% of blurry downloads are caused by one of five issues — low source resolution, wrong download settings, messaging app compression, bad player, or re-encoding. The tool is rarely the problem.
-            </p>
-          </div>
-
-          <section className="mb-12">
-            <h2 className="text-2xl font-bold mb-4 text-red-500">Fix 1: Check the Source Resolution</h2>
-            <p className="text-gray-300 mb-4">
-              <strong>The most common cause:</strong> The creator uploaded the video in low quality. No downloader can create pixels that don't exist.
-            </p>
-            <p className="text-gray-300 mb-4">
-              TikTok videos are uploaded in various resolutions:
-            </p>
-            <ul className="space-y-2 text-gray-400 list-disc list-inside">
-              <li>720p — common for older videos or low-end phones</li>
-              <li>1024p — standard for most modern uploads</li>
-              <li>1080p+ — rare, only high-end creators upload at this resolution</li>
-            </ul>
-            <p className="text-gray-500 text-sm mt-4">
-              <strong>How to check:</strong> Look at the video on TikTok. If it looks blurry in the app itself, the source is low resolution. Our downloader will deliver the same quality TikTok stores — no better, no worse.
-            </p>
-          </section>
-
-          <section className="mb-12">
-            <h2 className="text-2xl font-bold mb-4 text-red-500">Fix 2: Always Select 1024p (Not 720p or 480p)</h2>
-            <p className="text-gray-300 mb-4">
-              When using our tool, you'll see multiple resolution options after analyzing a link. Always choose the highest available resolution.
-            </p>
-            <div className="bg-gray-900/50 border border-gray-800 rounded-lg p-4">
-              <p className="text-gray-400 text-sm">
-                <strong>Resolution comparison for a 30-second video:</strong><br/>
-                480p ≈ 3-5 MB — blurry on large screens<br/>
-                720p ≈ 8-12 MB — acceptable on phones<br/>
-                1024p ≈ 18-25 MB — crisp HD, recommended<br/>
-              </p>
-            </div>
-            <p className="text-gray-300 mt-4">
-              <strong>Pro tip:</strong> If you're on mobile data and file size matters, download in 720p first. If quality is acceptable, you're done. If not, re-download in 1024p over WiFi.
-            </p>
-          </section>
-
-          <section className="mb-12">
-            <h2 className="text-2xl font-bold mb-4 text-red-500">Fix 3: Stop Sending via WhatsApp/WeChat (Compression Killer)</h2>
-            <p className="text-gray-300 mb-4">
-              This is the #1 hidden cause of blurry videos. When you send a video through WhatsApp, WeChat, Telegram, or iMessage, the app compresses it to save bandwidth.
-            </p>
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-              <div className="bg-green-900/10 border border-green-800/30 rounded-lg p-4">
-                <h4 className="font-semibold text-green-400 mb-2">✅ Send as File (No Compression)</h4>
-                <ul className="space-y-1 text-gray-400 text-sm">
-                  <li>• WhatsApp: Attach → Document → Select video</li>
-                  <li>• iMessage: Tap options → Send as File</li>
-                  <li>• Telegram: Send as File (not compressed)</li>
-                  <li>• WeChat: Send as File (文件)</li>
-                </ul>
-              </div>
-              <div className="bg-red-900/10 border border-red-800/30 rounded-lg p-4">
-                <h4 className="font-semibold text-red-400 mb-2">❌ Send as Video (Compressed)</h4>
-                <ul className="space-y-1 text-gray-400 text-sm">
-                  <li>• WhatsApp default video send</li>
-                  <li>• iMessage default</li>
-                  <li>• WeChat default video send</li>
-                  <li>• Instagram DM</li>
-                </ul>
-              </div>
-            </div>
-          </section>
-
-          <section className="mb-12">
-            <h2 className="text-2xl font-bold mb-4 text-red-500">Fix 4: Use a Proper Video Player</h2>
-            <p className="text-gray-300 mb-4">
-              Your default phone player might not handle TikTok's codec well, making the video look worse than it actually is.
-            </p>
-            <table className="w-full text-left border border-gray-800 rounded-xl">
-              <thead>
-                <tr className="bg-gray-900">
-                  <th className="p-4 border-b border-gray-800">Device</th>
-                  <th className="p-4 border-b border-gray-800">Recommended Player</th>
-                  <th className="p-4 border-b border-gray-800">Why</th>
-                </tr>
-              </thead>
-              <tbody className="text-gray-400">
-                <tr className="border-b border-gray-800">
-                  <td className="p-4">iPhone</td>
-                  <td className="p-4">VLC for Mobile</td>
-                  <td className="p-4">Plays any codec, no quality loss</td>
-                </tr>
-                <tr className="border-b border-gray-800">
-                  <td className="p-4">Android</td>
-                  <td className="p-4">VLC for Android</td>
-                  <td className="p-4">Handles H.264 + AAC perfectly</td>
-                </tr>
-                <tr>
-                  <td className="p-4">PC/Mac</td>
-                  <td className="p-4">VLC Media Player</td>
-                  <td className="p-4">Free, open-source, no re-encoding</td>
-                </tr>
-              </tbody>
-            </table>
-          </section>
-
-          <section className="mb-12">
-            <h2 className="text-2xl font-bold mb-4 text-red-500">Fix 5: Avoid Re-Encoding When Editing</h2>
-            <p className="text-gray-300 mb-4">
-              Every time you edit a video and re-export it, quality degrades. This is called "generation loss."
-            </p>
-            <div className="space-y-3 text-gray-300">
-              <p><strong>Best practice:</strong> If you need to trim or add text, use tools that support "lossless" or "original quality" export:</p>
-              <ul className="space-y-2 text-gray-400 list-disc list-inside">
-                <li>CapCut: Export at 1080p, bitrate set to "Recommended" or higher</li>
-                <li>Adobe Premiere: Use "Match Source" settings</li>
-                <li>DaVinci Resolve: Export in same resolution as source</li>
-              </ul>
-            </div>
-          </section>
-
-          <section className="mb-12">
-            <h2 className="text-2xl font-bold mb-4 text-red-500">How Our Tool Preserves Original Quality</h2>
-            <p className="text-gray-300 mb-4">
-              Unlike screen recorders or re-encoders, we access the original file TikTok stores on its CDN. We don't re-encode, compress, or modify the video stream. What you download is exactly what TikTok has — no quality loss.
-            </p>
-            <div className="bg-gray-900/50 border border-gray-800 rounded-lg p-4">
-              <p className="text-gray-400 text-sm">
-                <strong>Technical note:</strong> TikTok videos use H.264 (AVC) video codec + AAC audio codec at variable bitrate. Our downloader preserves this exact encoding, ensuring 1:1 quality with the source file.
-              </p>
-            </div>
-          </section>
-
-          <section className="mb-12">
-            <h2 className="text-2xl font-bold mb-4 text-red-500">Quick Diagnosis Checklist</h2>
-            <div className="space-y-3">
-              <details className="bg-gray-900/50 border border-gray-800 rounded-lg p-4">
-                <summary className="font-semibold cursor-pointer">Video looks blurry on TikTok app itself?</summary>
-                <p className="text-gray-400 mt-2 text-sm">Source is low resolution. No fix possible — the creator uploaded it that way.</p>
-              </details>
-              <details className="bg-gray-900/50 border border-gray-800 rounded-lg p-4">
-                <summary className="font-semibold cursor-pointer">Video looks fine on phone but blurry on PC?</summary>
-                <p className="text-gray-400 mt-2 text-sm">Phone screen is smaller, hiding compression artifacts. Try VLC on PC for accurate quality assessment.</p>
-              </details>
-              <details className="bg-gray-900/50 border border-gray-800 rounded-lg p-4">
-                <summary className="font-semibold cursor-pointer">Video was clear yesterday but blurry today?</summary>
-                <p className="text-gray-400 mt-2 text-sm">You probably sent it through a messaging app. Re-download the original file.</p>
-              </details>
-            </div>
-          </section>
-
-          <div className="mt-12 bg-gray-900/30 border border-gray-800 rounded-xl p-6">
-            <h3 className="font-bold mb-4">Related Guides</h3>
-            <div className="space-y-3">
-              <a href="/blog/remove-tiktok-watermark" className="block text-red-500 hover:text-red-400">Remove TikTok Watermark →</a>
-              <a href="/blog/repost-tiktok-to-instagram-reels" className="block text-red-500 hover:text-red-400">Repost to Instagram Reels →</a>
-              <a href="/faq" className="block text-red-500 hover:text-red-400">Full FAQ →</a>
-            </div>
-          </div>
-
-          <div className="bg-red-900/20 border border-red-800/50 rounded-xl p-8 text-center mt-12">
-            <h2 className="text-2xl font-bold mb-4">Download in True HD</h2>
-            <p className="text-gray-400 mb-6">Original file. No re-encoding. No quality loss.</p>
-            <a href="/" className="inline-block bg-red-600 hover:bg-red-500 text-white font-semibold px-8 py-4 rounded-lg transition-colors">
-              Get HD Download →
-            </a>
-          </div>
-        </article>
-      </div>
-    </main>
+    <DownloadGuide guide={guide}>
+      <p className="text-lg text-gray-100">
+        Play the saved file before sharing or editing it. If it looks sharp there but soft in a message,
+        keep that first copy. If the file already looks blurry, compare its actual dimensions with the
+        options offered for that post. A higher pixel count alone cannot bring back lost detail.
+      </p>
+      <section className="space-y-4">
+        <h2>1. Find the first blurry copy</h2>
+        <p>
+          Pause on a frame with small lettering, hair or a moving hand. Compare your camera original,
+          the posted video and the local download at the same size. Turn off zoom and wait for playback
+          to settle. Use a saved file instead of a chat thumbnail for the last comparison.
+        </p>
+        <ul className="list-disc pl-5 space-y-2">
+          <li><strong>The recording is soft.</strong> Look for a sharper take. Exporting a larger frame will keep the blur.</li>
+          <li><strong>The recording is clear but the post looks soft.</strong> Check the file you uploaded. Compare a local export with the project before changing any download settings.</li>
+          <li><strong>Only the saved copy is soft.</strong> Check which version you chose and inspect the file below.</li>
+        </ul>
+      </section>
+      <section className="space-y-3">
+        <h2>2. Check whether an HD version is available</h2>
+        <p>
+          For a public post you own or have permission to save, respect the creator’s download
+          settings. Paste the post link into the <a href="/">online downloader</a> and choose
+          <strong> Download Video</strong>. In <strong>Select Format</strong>, compare the quality labels
+          and estimated sizes. If both 720p and 1080p appear, try the higher resolution for fine text
+          and check the result before saving more clips.
+        </p>
+        <p>
+          If the list stops at a smaller size, that is the highest option shown for this link right now.
+          The uploader may have a much sharper master. For your own work, check your camera roll,
+          editing project or backup drive for that version.
+        </p>
+      </section>
+      <section className="space-y-3">
+        <h2>3. Read the width and height of the saved file</h2>
+        <p>
+          On Windows, right-click the file and check <strong>Properties → Details</strong> for frame width
+          and height. On Mac, open it in QuickTime Player and choose
+          <a href="https://support.apple.com/en-gb/guide/quicktime-player/qtp65619118c/mac"> Window → Show Movie Inspector</a>. On a phone, open the file’s
+          information panel if your gallery displays dimensions.
+        </p>
+        <p>
+          A vertical 1080 × 1920 video and a horizontal 1920 × 1080 video have the same pixel count.
+          A vertical 576 × 1024 file has fewer pixels in both directions. A label that mentions only
+          1024 leaves out which edge it describes. Check both numbers before comparing it with 1080p.
+        </p>
+        <p className="border-l-2 border-gray-600 pl-4 text-sm">
+          A <a href="https://github.com/yt-dlp/yt-dlp/issues/16532">public report about yt-dlp</a> describes a mismatch between
+          some TikTok resolution labels and dimensions. That report concerns a different tool.
+          Inspecting your own file tells you what you actually saved.
+        </p>
+      </section>
+      <section className="space-y-3">
+        <h2>4. Look at motion as well as still frames</h2>
+        <p>
+          If a title looks crisp while a fast pan breaks into blocks, compare the same movement
+          in another available copy. Compression can discard detail even at identical dimensions.
+          If the whole frame goes soft only in full screen, try a smaller playback window
+          to see how much the player is enlarging it.
+        </p>
+        <p>See <a href="https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Video_codecs">MDN’s video codec guide</a> for how compression affects detail, or
+          compare <a href="/blog/tiktok-video-size-format">MP4 file size and playback options</a>.</p>
+      </section>
+      <section className="space-y-3">
+        <h2>5. Compare the file before and after sharing</h2>
+        <p>
+          Send yourself a permitted copy as a file if your messaging app offers that option.
+          Compare the received size and dimensions with the local copy. If only the shared version
+          changed, keep the local file for editing and export from your original project once.
+        </p>
+        <p>
+          Backing up several of your own posts? In the <a href="/download#Windows">Windows</a> or
+          <a href="/download#macOS"> macOS app</a>, check one file in Completed before starting a batch.
+          On <a href="/download#Android">Android</a>, check the saved item in Library or History.
+          Switching devices cannot guarantee a higher resolution.
+        </p>
+        <p>If no formats appear or the transfer stops, use the <a href="/blog/tiktok-downloader-not-working#troubleshooter">TikTok Download Troubleshooter</a>.</p>
+      </section>
+    </DownloadGuide>
   );
 }
