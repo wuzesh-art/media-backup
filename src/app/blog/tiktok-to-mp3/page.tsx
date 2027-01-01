@@ -1,172 +1,110 @@
-/* eslint-disable react/no-unescaped-entities */
-
-import type { Metadata } from "next";
+import { DownloadGuide, downloadMetadata } from "../DownloadGuide";
 import { HomeClient } from "@/components/HomeClient";
 
-export const metadata: Metadata = {
-  title: "TikTok to MP3 — Download TikTok Audio Free, No Signup (2026)",
-  description: "Convert TikTok videos to MP3 audio in seconds. Free, no signup, no app install, no TikTok login. Works on iPhone, Android, PC, and Mac.",
-  keywords: [
-    "tiktok to mp3",
-    "tiktok audio downloader",
-    "download tiktok audio",
-    "tiktok mp3 converter",
-    "tiktok sound downloader",
-    "save tiktok sound as mp3",
+const guide = {
+  title: "TikTok to MP3: Check Audio Options and Fix Downloads With No Sound",
+  description: "Find out why a TikTok download has no sound. Check the post, player and audio track, then choose an available audio file or convert your own recording to MP3.",
+  url: "https://short.videodownloaderai.com/blog/tiktok-to-mp3",
+  faq: [
+    {
+      question: "Does the Audio tab guarantee a TikTok MP3 download?",
+      answer: "The options depend on the link. Choosing Audio can still show video rows and does not convert them. Without a separate audio option, a direct MP3 download is unconfirmed.",
+    },
+    {
+      question: "Can I make an MP3 from a silent video?",
+      answer: "Check the audio stream first. An encoder cannot recover missing audio or turn a silent track into the original performance. Use your own recording or an authorized copy with sound.",
+    },
+    {
+      question: "Will a higher MP3 bitrate restore the original sound?",
+      answer: "Encoding at a higher bitrate cannot recover detail lost earlier. Keep the best authorized source and avoid repeated conversions.",
+    },
+    {
+      question: "Does the creator get notified when I download their audio?",
+      answer: "The sources we reviewed do not confirm whether TikTok notifies the creator when someone downloads audio or video through a third-party tool.",
+    },
   ],
-  alternates: {
-    canonical: "https://short.videodownloaderai.com/blog/tiktok-to-mp3",
-  },
-  openGraph: {
-    title: "TikTok to MP3 — Free TikTok Audio Downloader",
-    description: "Paste a TikTok link, get the audio as MP3. No signup, no login.",
-    type: "website",
-    url: "https://short.videodownloaderai.com/blog/tiktok-to-mp3",
-  },
 };
 
-export default function TikTokToMP3() {
-  const howToSchema = {
-    "@context": "https://schema.org",
-    "@type": "HowTo",
-    name: "How to Convert a TikTok Video to MP3",
-    step: [
-      { "@type": "HowToStep", name: "Copy the TikTok link", text: "In the TikTok app, tap Share on the video, then Copy Link." },
-      { "@type": "HowToStep", name: "Paste the link", text: "Paste the link into the input box on this page and click Download Video." },
-      { "@type": "HowToStep", name: "Choose the audio format", text: "In the format list, select the audio / MP3 option." },
-      { "@type": "HowToStep", name: "Download", text: "Click Download to save the MP3 file to your device." },
-    ],
-  };
+export const metadata = downloadMetadata(guide);
 
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "Is this TikTok to MP3 converter free?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Yes. VideoDownloaderAI is completely free, with no signup, no account, and no TikTok login required.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Do I need to install an app to download TikTok audio?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "No. The converter runs entirely in your browser. On iPhone, the MP3 saves to the Files app; on Android, to the Downloads folder; on PC and Mac, to your default download location.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "What quality is the extracted MP3?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "The audio is extracted directly from the video's original audio track at source quality — we do not re-encode or compress it further.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Is it legal to download TikTok audio?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Saving audio from your own videos, or content you have permission to use, is fine. Using someone else's music or audio in your own published content can violate copyright — when in doubt, get permission.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Does the creator get notified when I download their audio?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "The sources we reviewed do not confirm whether TikTok notifies the creator when someone downloads audio or video through a third-party tool.",
-        },
-      },
-    ],
-  };
-
+export default function BlogPost() {
   return (
-    <main className="min-h-screen bg-black text-white">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
-      />
-
-      <div className="container mx-auto px-4 py-16 max-w-3xl">
-        <nav className="text-sm text-gray-500 mb-8">
-          <a href="/" className="hover:text-white">Home</a>
-          <span className="mx-2">/</span>
-          <span className="text-white">TikTok to MP3</span>
-        </nav>
-
-        <header className="mb-8 text-center">
-          <h1 className="text-4xl md:text-5xl font-bold mb-6">
-            TikTok to MP3 — Free Audio Downloader
-          </h1>
-          <p className="text-gray-400 text-lg">
-            Paste a TikTok link below and save the audio as MP3. No signup, no TikTok login, no app install.
-          </p>
-        </header>
-
-        <div className="bg-green-900/20 border border-green-800/50 rounded-xl p-6 mb-8">
-          <p className="text-lg text-green-400 font-semibold">
-            Short answer: paste your link, click Download Video, then pick the audio option in the format list. The MP3 is extracted from the video's original audio track at source quality.
-          </p>
-          <p className="text-gray-500 text-sm mt-3">
-            <a href="/blog/how-we-test" className="text-red-500 underline">How we test</a>
-          </p>
-        </div>
-
+    <DownloadGuide guide={guide}>
+      <p className="text-lg text-gray-100">
+        If your TikTok download has no sound, play the post and the saved file separately before
+        converting anything. If you only need an MP3, check for an explicit audio option. A video
+        with a missing soundtrack has nothing for an MP3 encoder to extract.
+      </p>
+      <nav aria-label="Audio help" className="flex flex-wrap gap-x-6 gap-y-2">
+        <a href="#no-sound">Diagnose a silent video</a>
+        <a href="#audio-options">Check audio formats</a>
+        <a href="#local-mp3">Convert your own audio</a>
+      </nav>
+      <section id="no-sound" className="space-y-4">
+        <h2>Why does my downloaded TikTok have no sound?</h2>
+        <h3>The post is already silent in TikTok</h3>
+        <p>
+          Unmute the player, raise media volume and check whether audio is going to Bluetooth headphones.
+          Try a different clip you know has sound. If your own post shows a mute notice,
+          tap <strong>View details</strong> to check <a href="https://support.tiktok.com/en/using-tiktok/creating-videos/a-sound-was-removed-from-my-video">why TikTok removed the sound</a>.
+          Use your original recording or music you have rights to use.
+        </p>
+        <h3>The post plays with sound but the file is silent</h3>
+        <p>
+          Play the local file in a second trusted player and check its audio track selection.
+          If sound works there, check the first player’s mute setting and codec support.
+          On a Mac, use <a href="https://support.apple.com/en-gb/guide/quicktime-player/qtp65619118c/mac">QuickTime Movie Inspector</a> to look for an audio format.
+        </p>
+        <p>
+          If you have <a href="https://ffmpeg.org/ffprobe.html">ffprobe</a> installed, run this read-only check in the folder
+          containing your own file. Replace the example name with the saved filename.
+        </p>
+        <pre className="whitespace-pre-wrap break-all bg-gray-900 rounded-lg p-4 text-sm"><code>ffprobe -v error -select_streams a -show_entries stream=index,codec_name,channels -of json &quot;clip.mp4&quot;</code></pre>
+        <ul className="list-disc pl-5 space-y-2">
+          <li><strong>An audio stream appears.</strong> The file contains a track. It may still carry silence. Try a different player or compare with your original recording.</li>
+          <li><strong>The command succeeds with an empty streams list.</strong> The file has no detected audio track. Check another authorized version that includes sound.</li>
+          <li><strong>The command reports an error.</strong> Check the filename and whether the download finished before drawing conclusions.</li>
+        </ul>
+        <p>
+          A <a href="https://github.com/yt-dlp/yt-dlp/issues/15891">user of another downloader reported missing audio</a>.
+          The maintainers marked it hard to reproduce. That report cannot tell you what happened to your file.
+        </p>
+      </section>
+      <section id="audio-options" className="space-y-4">
+        <h2>Can I download TikTok audio as MP3 here?</h2>
+        <p>
+          Use only public posts you own or have permission to save. Follow
+          <a href="https://support.tiktok.com/en/using-tiktok/exploring-videos/video-downloads"> TikTok’s download settings</a> and the rights attached to the music.
+          Permission to save a video may not include permission to reuse its soundtrack.
+        </p>
         <HomeClient />
-
-        <section className="my-12">
-          <h2 className="text-2xl font-bold mb-4 text-red-500">How to Convert TikTok to MP3 (Step by Step)</h2>
-          <ol className="space-y-3 text-gray-300">
-            <li><strong>1. Copy the TikTok link</strong> — in the TikTok app, tap Share → Copy Link on the video.</li>
-            <li><strong>2. Paste it above</strong> — drop the link in the input box and click Download Video.</li>
-            <li><strong>3. Pick the audio format</strong> — in the format list, choose the audio / MP3 option.</li>
-            <li><strong>4. Download</strong> — the MP3 saves to your device. On iPhone it lands in the Files app.</li>
-          </ol>
-        </section>
-
-        <section className="mb-12">
-          <h2 className="text-2xl font-bold mb-4 text-red-500">Common Uses (and One Rule)</h2>
-          <ul className="space-y-2 text-gray-300">
-            <li>• Saving the sound from <strong>your own videos</strong> for editing or repurposing</li>
-            <li>• Keeping offline copies of audio you have permission to use</li>
-            <li>• Grabbing a voiceover or narration track for a project you're authorized to work on</li>
-          </ul>
-          <p className="text-gray-500 text-sm mt-4">
-            The one rule: only download audio you own or have permission to use. Republishing someone else's music or sounds without permission can violate copyright.
-          </p>
-        </section>
-
-        <section className="mb-12">
-          <h2 className="text-2xl font-bold mb-4 text-red-500">FAQ</h2>
-          <div className="space-y-4">
-            {faqSchema.mainEntity.map(({ name, acceptedAnswer }) => (
-              <details key={name}>
-                <summary className="font-semibold cursor-pointer">{name}</summary>
-                <p className="text-gray-400 mt-2 text-sm">{acceptedAnswer.text}</p>
-              </details>
-            ))}
-          </div>
-        </section>
-
-        <div className="mt-12 bg-gray-900/30 border border-gray-800 rounded-xl p-6">
-          <h3 className="font-bold mb-4">Related Guides</h3>
-          <div className="space-y-3">
-            <a href="/blog/download-tiktok-sounds" className="block text-red-500 hover:text-red-400">How to Download TikTok Sounds (Full Guide) →</a>
-            <a href="/blog/tiktok-photo-downloader" className="block text-red-500 hover:text-red-400">TikTok Photo Downloader →</a>
-            <a href="/blog/best-tiktok-downloaders" className="block text-red-500 hover:text-red-400">5 Best TikTok Downloaders (2026 Tested) →</a>
-            <a href="/" className="block text-red-500 hover:text-red-400">TikTok Video Downloader (Home) →</a>
-          </div>
-        </div>
-      </div>
-    </main>
+        <ol className="list-decimal pl-5 space-y-3">
+          <li>Paste the authorized post link above, then press <strong>Download Video</strong> to see the available options.</li>
+          <li>Read the media type under each option. <strong>Audio</strong> and <strong>Video</strong> currently show the same list. A video row can appear under Audio, and the list has no separate audio-track indicator.</li>
+          <li>Check the formats returned for this link. If you see only video rows, there is no confirmed standalone MP3. An <code>audio/mpeg</code> label suggests audio but does not verify the saved file. Selecting a row requests that format and does not guarantee conversion or a successful audio download.</li>
+          <li>If you have permission and an audio option appears, select it and use <strong>Start Backup</strong>. Verify the saved type and listen for speech. For both picture and sound, see <a href="/blog/tiktok-video-size-format">how to choose an MP4</a>.</li>
+        </ol>
+        <p>
+          For a failed request, use the <a href="/blog/tiktok-downloader-not-working#troubleshooter">download troubleshooter</a>.
+          The <a href="/download">desktop and Android apps</a> can help organize permitted video downloads.
+          Their documented quality choices give no assurance of MP3 conversion.
+        </p>
+      </section>
+      <section id="local-mp3" className="space-y-3">
+        <h2>When you need an MP3 for a specific player</h2>
+        <p>
+          Suppose you recorded a voiceover and still have the original audio file.
+          Use that recording instead of a copy from a published video. If your player already
+          accepts the current format, keep it to avoid another round of compression.
+        </p>
+        <p>
+          For an eligible audio file in Music on Mac, follow
+          <a href="https://support.apple.com/en-us/108961"> Apple’s conversion instructions</a>. In Music settings,
+          open Files, then Import Settings and select MP3 Encoder. Select the track in your library
+          and use File → Convert → Create MP3 Version. Keep the source and check the new copy.
+          Converting compressed audio can reduce sound quality.
+        </p>
+      </section>
+    </DownloadGuide>
   );
 }

@@ -93,11 +93,11 @@ const groups = [
       },
       {
         "slug": "tiktok-video-blurry-fix",
-        "title": "Why Is My TikTok Video Blurry After Downloading? 5 Fixes for HD Quality (2026)"
+        "title": "Why Is My TikTok Download Blurry? 5 Checks for HD and 1080p"
       },
       {
         "slug": "tiktok-video-size-format",
-        "title": "TikTok Video Size, Dimensions & Format Guide (2026)"
+        "title": "TikTok to MP4: Video Size, Resolution and Playback Compatibility"
       },
       {
         "slug": "remove-tiktok-watermark",
@@ -138,7 +138,7 @@ const groups = [
       },
       {
         "slug": "tiktok-to-mp3",
-        "title": "TikTok to MP3 — Download TikTok Audio Free, No Signup (2026)"
+        "title": "TikTok to MP3: Check Audio Options and Fix Downloads With No Sound"
       },
       {
         "slug": "repost-tiktok-to-instagram-reels",

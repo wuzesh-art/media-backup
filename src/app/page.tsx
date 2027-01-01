@@ -4,31 +4,38 @@ import { platforms } from "@/lib/clients";
 import type { Metadata } from "next";
 import { HomeClient } from "@/components/HomeClient";
 
+const title = "TikTok Video Downloader for Your Own Posts";
+const description = "Paste a public TikTok link you have permission to save. Compare the formats available for that post and check the saved video on your device.";
+
 export const metadata: Metadata = {
-  title: "TikTok Video Downloader Without Watermark — Free, HD, No Signup",
-  description:
-    "Download TikTok videos without watermark in HD MP4. Free, no signup, no app install. Works on iPhone, Android, Windows, and Mac. Built for creators backing up their own content.",
+  title,
+  description,
   keywords: [
     "tiktok video downloader",
-    "download tiktok video without watermark",
-    "tiktok downloader no watermark",
+    "tiktok download formats",
+    "tiktok video backup",
     "save tiktok video",
-    "download tiktok mp4",
-    "tiktok video downloader hd",
+    "tiktok video file types",
+    "tiktok video quality",
   ],
   alternates: {
     canonical: "https://short.videodownloaderai.com/",
   },
   openGraph: {
-    title: "TikTok Video Downloader Without Watermark — Free, HD, No Signup",
-    description:
-      "Download TikTok videos without watermark in HD MP4. Free, no signup, no app install.",
+    title,
+    images: ["/og-image.png"],
+    description,
     url: "https://short.videodownloaderai.com/",
     type: "website",
   },
+  twitter: { card: "summary_large_image", title, description, images: ["/og-image.png"] },
 };
 
 export default function Home() {
+  const watermarkAnswer =
+    "The available copy may still show a watermark. A mark embedded in the picture stays in the file. For an unmarked copy of your own work, look for your camera recording or editing project.";
+  const saveLocation =
+    "Check the download list in your browser. On iPhone, look in Files and use Save Video if Photos supports the file. On Android, check Downloads. On desktop, check the folder your browser uses.";
   const downloadAnswer =
     "TikTok explains who can save a video in the app. Whether TikTok alerts the creator when you use a third-party downloader is unconfirmed. Do not assume the download is anonymous.";
   const downloadGuideLabel = "Read the full privacy guide";
@@ -51,7 +58,7 @@ export default function Home() {
         name: "Does it really remove the watermark?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "For most public videos, yes. We fetch the original file from TikTok's servers before the watermark overlay is applied in the app. A small number of creators burn a watermark into their video before uploading — that type cannot be removed.",
+          text: watermarkAnswer,
         },
       },
       {
@@ -83,7 +90,7 @@ export default function Home() {
         name: "Where do downloaded files get saved?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "On iPhone, use Safari and the file can be saved to Photos or the Files app. On Android, files go to the Downloads folder. On desktop, they go to your browser's default download folder.",
+          text: `${saveLocation} See our iPhone guide and Android guide.`,
         },
       },
       {
@@ -134,10 +141,10 @@ export default function Home() {
         {/* Hero Section */}
         <div className="text-center mb-8 sm:mb-16">
           <h1 className="text-3xl sm:text-4xl md:text-6xl font-bold mb-6 tracking-tight leading-tight">
-            TikTok Video Downloader — Download Your Own Videos Without Watermark
+            {title}
           </h1>
           <p className="text-base sm:text-xl text-gray-400 max-w-3xl mx-auto mb-4">
-            Save your own TikTok videos in HD MP4 for editing, reposting to your own channels, or offline backup. No signup required.
+            Compare the formats available for your post and save a copy for offline use. Keep your camera file for editing.
           </p>
           <p className="text-sm text-gray-500">
             Use a public TikTok link for a video you own or have permission to save.
@@ -187,23 +194,23 @@ export default function Home() {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             <div className="bg-gray-900/50 border border-gray-800 rounded-xl p-6 text-center">
               <div className="text-4xl mb-4">🚫</div>
-              <h3 className="font-semibold text-lg mb-2">No Watermark</h3>
-              <p className="text-gray-400 text-sm">Download clean copies of your own videos without the TikTok watermark overlay</p>
+              <h3 className="font-semibold text-lg mb-2">Check for marks</h3>
+              <p className="text-gray-400 text-sm">Preview the copy before editing. A logo embedded in the picture can remain.</p>
             </div>
             <div className="bg-gray-900/50 border border-gray-800 rounded-xl p-6 text-center">
               <div className="text-4xl mb-4">🎬</div>
-              <h3 className="font-semibold text-lg mb-2">HD Quality</h3>
-              <p className="text-gray-400 text-sm">Up to 1024p resolution in MP4 format for professional editing</p>
+              <h3 className="font-semibold text-lg mb-2">Available formats</h3>
+              <p className="text-gray-400 text-sm">Compare the quality label, estimated size and file type for each option.</p>
             </div>
             <div className="bg-gray-900/50 border border-gray-800 rounded-xl p-6 text-center">
               <div className="text-4xl mb-4">⚡</div>
               <h3 className="font-semibold text-lg mb-2">No Signup</h3>
-              <p className="text-gray-400 text-sm">No account required. Paste link and download instantly</p>
+              <p className="text-gray-400 text-sm">Paste a link to check the available options.</p>
             </div>
             <div className="bg-gray-900/50 border border-gray-800 rounded-xl p-6 text-center">
               <div className="text-4xl mb-4">📱</div>
               <h3 className="font-semibold text-lg mb-2">Mobile Friendly</h3>
-              <p className="text-gray-400 text-sm">Works on iPhone Safari and Android Chrome with direct save to Photos</p>
+              <p className="text-gray-400 text-sm">Check browser downloads on iPhone or Android, then open the saved copy.</p>
             </div>
           </div>
         </div>
@@ -225,7 +232,7 @@ export default function Home() {
             <div className="flex flex-col items-center">
               <div className="w-16 h-16 bg-red-600 rounded-full flex items-center justify-center text-2xl font-bold mb-4">3</div>
               <h3 className="font-semibold mb-2">Download</h3>
-              <p className="text-gray-400 text-sm">Choose 1024p HD quality and save to your device</p>
+              <p className="text-gray-400 text-sm">Select a listed option and press Start Backup. Check browser downloads. If you see Ready!, click Download.</p>
             </div>
           </div>
         </div>
@@ -237,8 +244,8 @@ export default function Home() {
             <div className="bg-green-900/10 border border-green-800/30 rounded-xl p-5">
               <h4 className="font-semibold text-green-400 mb-3">✅ Supported</h4>
               <ul className="space-y-2 text-gray-400 text-sm">
-                <li>• Public TikTok videos (MP4, no watermark)</li>
-                <li>• Quality up to the original upload resolution</li>
+                <li>• Individual public TikTok posts you have permission to save</li>
+                <li>• A choice of formats when the link returns multiple options</li>
                 <li>• iPhone (Safari), Android (Chrome), Windows, Mac</li>
                 <li>• No account, no signup, no app install</li>
               </ul>
@@ -268,7 +275,7 @@ export default function Home() {
             </details>
             <details className="bg-gray-900/50 border border-gray-800 rounded-lg p-4">
               <summary className="font-semibold cursor-pointer">Does it really remove the watermark?</summary>
-              <p className="text-gray-400 mt-2 text-sm">For most public videos, yes. We fetch the original file from TikTok's servers before the watermark overlay is applied in the app. A small number of creators burn a watermark into their video before uploading — that type cannot be removed.</p>
+              <p className="text-gray-400 mt-2 text-sm">{watermarkAnswer}</p>
             </details>
             <details className="bg-gray-900/50 border border-gray-800 rounded-lg p-4">
               <summary className="font-semibold cursor-pointer">Is it safe to use?</summary>
@@ -284,7 +291,7 @@ export default function Home() {
             </details>
             <details className="bg-gray-900/50 border border-gray-800 rounded-lg p-4">
               <summary className="font-semibold cursor-pointer">Where do downloaded files get saved?</summary>
-              <p className="text-gray-400 mt-2 text-sm">On iPhone, use Safari and the file can be saved to Photos or the Files app. On Android, files go to the Downloads folder. On desktop, they go to your browser's default download folder. See our <a href="/blog/save-tiktok-to-iphone-camera-roll" className="text-red-500 underline">iPhone guide</a> and <a href="/blog/download-tiktok-videos-android" className="text-red-500 underline">Android guide</a>.</p>
+              <p className="text-gray-400 mt-2 text-sm">{saveLocation} See our <a href="/blog/save-tiktok-to-iphone-camera-roll" className="text-red-500 underline">iPhone guide</a> and <a href="/blog/download-tiktok-videos-android" className="text-red-500 underline">Android guide</a>.</p>
             </details>
             <details className="bg-gray-900/50 border border-gray-800 rounded-lg p-4">
               <summary className="font-semibold cursor-pointer">Does TikTok notify the creator when I download their video?</summary>

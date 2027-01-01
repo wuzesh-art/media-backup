@@ -5,7 +5,7 @@ type Guide = {
   title: string;
   description: string;
   url: string;
-  published: string;
+  published?: string;
   faq: { question: string; answer: string }[];
 };
 

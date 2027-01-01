@@ -2,23 +2,42 @@
 
 import type { Metadata } from "next";
 
+const title = "TikTok Watermark Remover: Check Available Copies of Your Video";
+const description = "Use a public TikTok link you have permission to save. Compare the available file types, check the saved copy for marks and decide whether cropping makes sense.";
+
+const steps = [
+  {
+    name: "Copy TikTok Link",
+    text: "On a public post you own or have permission to save, tap Share and choose Copy Link.",
+  },
+  {
+    name: "Check Available Formats",
+    text: "Paste the link on the homepage and click Download Video. Compare the options returned for that post.",
+  },
+  {
+    name: "Save and Inspect",
+    text: "Select a listed format and press Start Backup. Check downloads or use Download if Ready! appears. Play the copy to check for marks and sound.",
+  },
+];
+
 export const metadata: Metadata = {
   alternates: { canonical: "https://short.videodownloaderai.com/blog/tiktok-watermark-remover" },
-  title: "TikTok Watermark Remover – Remove Watermark Free Online | 2026",
-  description:
-    "Paste a TikTok link to remove the watermark and download your own video in HD MP4. Free, no signup, no app install. Works on iPhone, Android, and PC.",
+  title,
+  description,
   keywords: [
     "tiktok watermark remover",
     "remove tiktok watermark free online",
-    "tiktok video downloader without watermark",
-    "download tiktok without watermark",
+    "tiktok video quality",
+    "check tiktok video formats",
     "free watermark remover",
   ],
   metadataBase: new URL("https://short.videodownloaderai.com"),
+  twitter: { card: "summary_large_image", title, description, images: ["/og-image.png"] },
   openGraph: {
-    title: "TikTok Watermark Remover – Remove Watermark Free Online",
-    description: "Paste a link. Download HD MP4 without watermark. Free, no signup.",
-    url: "https://short.videodownloaderai.com/tiktok-watermark-remover",
+    title,
+    images: ["/og-image.png"],
+    description,
+    url: "https://short.videodownloaderai.com/blog/tiktok-watermark-remover",
     type: "website",
   },
 };
@@ -27,29 +46,13 @@ export default function WatermarkRemoverPage() {
   const howToSchema = {
     "@context": "https://schema.org",
     "@type": "HowTo",
-    name: "How to Remove TikTok Watermark Online",
-    description: "Paste a TikTok video link to download the original file without watermark.",
-    step: [
-      {
-        "@type": "HowToStep",
-        name: "Copy TikTok Link",
-        text: "Open TikTok, tap Share, then Copy Link.",
-      },
-      {
-        "@type": "HowToStep",
-        name: "Paste and Analyze",
-        text: "Paste the link into the tool and click Analyze.",
-      },
-      {
-        "@type": "HowToStep",
-        name: "Download Clean MP4",
-        text: "Select HD resolution and download the watermark-free MP4.",
-      },
-    ],
+    name: title,
+    description,
+    step: steps.map(({ name, text }) => ({ "@type": "HowToStep", name, text })),
   };
 
   return (
-    <main className="min-h-screen bg-black text-white">
+    <main className="min-h-screen bg-black text-white [overflow-wrap:anywhere]">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema) }}
@@ -63,27 +66,23 @@ export default function WatermarkRemoverPage() {
         </nav>
 
         <h1 className="text-4xl md:text-5xl font-bold mb-4 text-center">
-          TikTok Watermark Remover
+          {title}
         </h1>
         <p className="text-xl text-gray-400 text-center mb-10 max-w-2xl mx-auto">
-          Paste a TikTok link to download your own video without watermark. HD MP4, free, no signup.
+          Open your own post in the downloader to see which copies are available. A watermark embedded in the video can remain at any resolution.
         </p>
 
         {/* 工具入口 */}
-        <div className="bg-gray-900/50 border border-gray-800 rounded-2xl p-8 mb-12">
+        <div id="top" className="bg-gray-900/50 border border-gray-800 rounded-2xl p-8 mb-12">
           <div className="flex flex-col sm:flex-row gap-4">
-            <input
-              type="text"
-              placeholder="Paste TikTok link here..."
-              className="flex-1 bg-black border border-gray-700 rounded-lg px-4 py-3 text-white placeholder-gray-500 focus:outline-none focus:border-red-500"
-            />
-            <button className="bg-red-600 hover:bg-red-500 text-white font-semibold px-8 py-3 rounded-lg transition-colors">
-              Remove Watermark
-            </button>
+            <p className="flex-1 self-center text-gray-300">Have a link? Open the downloader and paste it there to see your options.</p>
+            <a href="/" className="bg-red-600 hover:bg-red-500 text-white font-semibold px-4 text-center py-3 rounded-lg transition-colors">
+              Open Downloader
+            </a>
           </div>
           <div className="flex flex-wrap justify-center gap-6 mt-6 text-sm text-gray-400">
             <span className="flex items-center gap-2">✅ No signup</span>
-            <span className="flex items-center gap-2">✅ HD MP4</span>
+            <span className="flex items-center gap-2">✅ Formats vary</span>
             <span className="flex items-center gap-2">✅ iPhone & Android</span>
             <span className="flex items-center gap-2">✅ No app install</span>
           </div>
@@ -96,18 +95,18 @@ export default function WatermarkRemoverPage() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
           <div className="bg-gray-900/30 border border-gray-800 rounded-xl p-6">
             <div className="text-red-500 text-2xl mb-3">1</div>
-            <h3 className="font-bold mb-2">Copy Link</h3>
-            <p className="text-gray-400 text-sm">Open TikTok, tap Share → Copy Link. Any public video works.</p>
+            <h3 className="font-bold mb-2">{steps[0].name}</h3>
+            <p className="text-gray-400 text-sm">{steps[0].text}</p>
           </div>
           <div className="bg-gray-900/30 border border-gray-800 rounded-xl p-6">
             <div className="text-red-500 text-2xl mb-3">2</div>
-            <h3 className="font-bold mb-2">Paste & Analyze</h3>
-            <p className="text-gray-400 text-sm">Paste the link above. Our server fetches the original file before TikTok adds the watermark.</p>
+            <h3 className="font-bold mb-2">{steps[1].name}</h3>
+            <p className="text-gray-400 text-sm">{steps[1].text}</p>
           </div>
           <div className="bg-gray-900/30 border border-gray-800 rounded-xl p-6">
             <div className="text-red-500 text-2xl mb-3">3</div>
-            <h3 className="font-bold mb-2">Download HD</h3>
-            <p className="text-gray-400 text-sm">Select 1024p HD. The MP4 has no watermark, no username, no logo.</p>
+            <h3 className="font-bold mb-2">{steps[2].name}</h3>
+            <p className="text-gray-400 text-sm">{steps[2].text}</p>
           </div>
         </div>
 
@@ -117,12 +116,12 @@ export default function WatermarkRemoverPage() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             <div className="bg-green-900/10 border border-green-800/30 rounded-lg p-4">
               <h4 className="font-semibold text-green-400 mb-2">✅ I have the link</h4>
-              <p className="text-gray-400 text-sm mb-3">Best case. Paste it above — we download the original file before the watermark is applied. 1:1 quality.</p>
-              <a href="#top" className="text-red-500 text-sm underline">Use the tool above →</a>
+              <p className="text-gray-400 text-sm mb-3">Compare the listed formats. The saved copy may differ from the file you uploaded. Keep the original recording if you need it for editing.</p>
+              <a href="#top" className="text-red-500 text-sm underline">Go to the downloader link →</a>
             </div>
             <div className="bg-yellow-900/10 border border-yellow-800/30 rounded-lg p-4">
               <h4 className="font-semibold text-yellow-400 mb-2">⚠️ I only have a saved video</h4>
-              <p className="text-gray-400 text-sm mb-3">The watermark is already burned in. You can crop it out, but you'll lose part of the frame.</p>
+              <p className="text-gray-400 text-sm mb-3">If the mark is part of the picture, changing the file type leaves it in place. Cropping sacrifices part of the frame.</p>
               <a href="/blog/remove-tiktok-watermark-without-link" className="text-red-500 text-sm underline">See options for saved videos →</a>
             </div>
           </div>
@@ -131,32 +130,32 @@ export default function WatermarkRemoverPage() {
         {/* 对比表 */}
         <div className="mb-12">
           <h2 className="text-2xl font-bold mb-4">Link-Based vs Crop vs AI Remover</h2>
-            <table className="w-full text-left border border-gray-800 rounded-xl max-sm:[overflow-wrap:anywhere] max-sm:text-sm max-sm:[&_td]:px-1 max-sm:[&_th]:px-1">
+            <table className="w-full table-fixed text-left border border-gray-800 rounded-xl max-sm:[overflow-wrap:anywhere] max-sm:text-sm max-sm:[&_td]:px-1 max-sm:[&_th]:px-1">
             <thead>
               <tr className="bg-gray-900">
                 <th className="p-4 border-b border-gray-800">Method</th>
                 <th className="p-4 border-b border-gray-800">Quality</th>
-                <th className="p-4 border-b border-gray-800">Speed</th>
+                <th className="p-4 border-b border-gray-800">Time</th>
                 <th className="p-4 border-b border-gray-800">Best For</th>
               </tr>
             </thead>
             <tbody className="text-gray-400">
               <tr className="border-b border-gray-800 bg-green-900/5">
                 <td className="p-4 font-semibold text-white">Link-based download</td>
-                <td className="p-4 text-green-400">1024p HD (original)</td>
-                <td className="p-4 text-green-400">10 seconds</td>
-                <td className="p-4">Best overall</td>
+                <td className="p-4 text-green-400">Varies by link</td>
+                <td className="p-4 text-green-400">Varies by size and connection</td>
+                <td className="p-4">Checking a permitted post</td>
               </tr>
               <tr className="border-b border-gray-800">
-                <td className="p-4 font-semibold text-white">Crop with Photos app</td>
+                <td className="p-4 font-semibold text-white">Crop a copy</td>
                 <td className="p-4 text-yellow-400">Loses frame</td>
-                <td className="p-4 text-yellow-400">30 seconds</td>
+                <td className="p-4 text-yellow-400">Depends on edit</td>
                 <td className="p-4">Saved videos only</td>
               </tr>
               <tr>
                 <td className="p-4 font-semibold text-white">AI watermark remover</td>
                 <td className="p-4 text-yellow-400">Inconsistent</td>
-                <td className="p-4 text-yellow-400">1-2 minutes</td>
+                <td className="p-4 text-yellow-400">Varies by tool</td>
                 <td className="p-4">Experimental</td>
               </tr>
             </tbody>
@@ -177,11 +176,11 @@ export default function WatermarkRemoverPage() {
             </details>
             <details className="bg-gray-900/50 border border-gray-800 rounded-lg p-4">
               <summary className="font-semibold cursor-pointer">Can I remove the watermark from someone else's video?</summary>
-              <p className="text-gray-400 mt-2 text-sm">Technically yes for public videos, but we strongly encourage only downloading content you own or have explicit permission to use. Respect creators' rights.</p>
+              <p className="text-gray-400 mt-2 text-sm">A public link may have no usable copy. Only save and edit a post you own or have explicit permission to use.</p>
             </details>
             <details className="bg-gray-900/50 border border-gray-800 rounded-lg p-4">
               <summary className="font-semibold cursor-pointer">Why is my downloaded video still blurry?</summary>
-              <p className="text-gray-400 mt-2 text-sm">Usually because the creator uploaded in low resolution, or you selected 720p instead of 1024p. <a href="/blog/tiktok-video-blurry-fix" className="text-red-500 underline">See 5 fixes →</a></p>
+              <p className="text-gray-400 mt-2 text-sm">Compare the local copy with the post and your recording. A higher pixel count alone cannot restore lost detail. <a href="/blog/tiktok-video-blurry-fix" className="text-red-500 underline">Check five causes →</a></p>
             </details>
           </div>
         </div>

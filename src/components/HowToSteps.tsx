@@ -1,9 +1,9 @@
 import { Link2, Settings, Download } from "lucide-react";
 
 const steps = [
-  { icon: Link2, title: "Paste Link", description: "Copy and paste your video URL from any supported platform." },
-  { icon: Settings, title: "Select Format", description: "Choose your preferred resolution and format (MP4, MP3, WebM)." },
-  { icon: Download, title: "Download & Play", description: "Backup your video instantly. Play online or save to your device." },
+  { icon: Link2, title: "Paste Link", description: "Paste a public video link you have permission to save and choose Download Video." },
+  { icon: Settings, title: "Select Format", description: "Compare the available options for this link. Check the file type and estimated size." },
+  { icon: Download, title: "Save and Check", description: "Choose Start Backup. Check browser downloads. If you see Ready!, choose Download. Test picture and sound." },
 ];
 
 export function HowToSteps() {

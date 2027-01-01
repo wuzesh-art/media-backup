@@ -2,10 +2,21 @@
 
 import type { Metadata } from "next";
 
+const title = "TikTok Video Downloader FAQ: Quality, Formats and Playback";
+const description = "Learn which TikTok download options may appear, how to compare estimated sizes and how to check the picture and sound in a saved file.";
+
 export const metadata: Metadata = {
   alternates: { canonical: "https://short.videodownloaderai.com/faq" },
-  title: "TikTok Video Downloader FAQ - Common Questions Answered",
-  description: "Frequently asked questions about our free TikTok video downloader. Is it safe? Does it remove watermark? Mobile support? All answers here.",
+  title,
+  description,
+  openGraph: {
+    title,
+    images: ["/og-image.png"],
+    description,
+    url: "https://short.videodownloaderai.com/faq",
+    type: "website",
+  },
+  twitter: { card: "summary_large_image", title, description, images: ["/og-image.png"] },
   keywords: [
     "tiktok downloader faq",
     "is tiktok downloader safe",
@@ -24,8 +35,8 @@ export default function FAQPage() {
     },
     {
       q: "Does it really remove the TikTok watermark?",
-      short: "Yes. We access the original video file before TikTok adds the watermark overlay.",
-      a: "The downloaded MP4 is clean — no username watermark, no TikTok logo, no music attribution stickers. This is ideal for backing up your own content or cross-posting to your own channels."
+      short: "A copy may still include a watermark.",
+      a: "The link may offer a different version from the one you see in the app. A mark baked into the picture stays visible. For your own work, keep the camera file or project export."
     },
     {
       q: "Is it safe to use? Will my data be stolen?",
@@ -34,13 +45,13 @@ export default function FAQPage() {
     },
     {
       q: "What video quality can I download?",
-      short: "Up to 1024p HD for TikTok videos. The exact quality depends on the original upload.",
-      a: "If the creator posted in 720p, that's the maximum available. We always offer the highest resolution the source video supports. Source: TikTok Creator Portal technical specs, 2026."
+      short: "Choose from the options returned for that post.",
+      a: "The list may omit higher resolutions. A quality label describes an option, not the detail in the recording. Check the saved dimensions and play a sample with sound. The file type alone cannot confirm an audio track or playback on every device."
     },
     {
       q: "Can I use it on my phone?",
       short: "Absolutely. Fully responsive on iPhone Safari, Android Chrome, and Samsung Internet.",
-      a: "The process is identical to desktop: copy link → paste → download. On iPhone, you can save directly to Photos. On Android, files go to Downloads folder. Tested on iPhone 15, Samsung Galaxy S24, Pixel 8."
+      a: "Check the browser download list. On iPhone, open the file and see whether the share menu offers Save Video. On Android, look in Downloads in your file manager."
     },
     {
       q: "Is there a download limit?",
@@ -59,8 +70,8 @@ export default function FAQPage() {
     },
     {
       q: "Why is my download slow?",
-      short: "Three factors: your internet, file size, and server distance. Our server is US-based.",
-      a: "Users in Europe/Asia may experience 2-3x slower speeds. Try lower resolution (720p) for faster downloads. Source: CDN performance tests, 2026."
+      short: "Transfer time depends on file size, connection speed and server load.",
+      a: "Compare the estimated sizes if several options appear. A smaller file may finish sooner on the same connection. The resolution label alone cannot tell you which file is smaller."
     },
     {
       q: "Can I download private videos?",
@@ -93,7 +104,7 @@ export default function FAQPage() {
   };
 
   return (
-    <main className="min-h-screen bg-black text-white">
+    <main className="min-h-screen bg-black text-white [overflow-wrap:anywhere]">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
@@ -107,11 +118,11 @@ export default function FAQPage() {
         </nav>
 
         <h1 className="text-4xl md:text-5xl font-bold mb-6">
-          TikTok Video Downloader FAQ
+          {title}
         </h1>
         
         <p className="text-xl text-gray-400 mb-12">
-          Everything you need to know about downloading TikTok videos without watermark. Can't find your question? Email us at support@videodownloaderai.com
+          Check available formats and learn where to find a saved copy. Can't find your question? Email us at support@videodownloaderai.com
         </p>
 
         <div className="space-y-4">
