@@ -3,9 +3,9 @@ import "@fontsource-variable/inter/index.css";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "VideoDownloaderAI - Free TikTok Video Downloader Without Watermark",
+  title: "VideoDownloaderAI - TikTok Video Downloader for Your Own Posts",
   description:
-    "Download TikTok videos without watermark. Free, no signup, HD quality. Works on iPhone, Android, and PC. Back up your own content instantly.",
+    "Compare available TikTok video formats for posts you can save. Check the downloaded copy for sound, resolution and watermarks.",
   keywords: [
     "tiktok video downloader",
     "download tiktok without watermark",
@@ -16,15 +16,15 @@ export const metadata: Metadata = {
   ],
   metadataBase: new URL("https://short.videodownloaderai.com"),
   openGraph: {
-    title: "VideoDownloaderAI - Free TikTok Video Downloader Without Watermark",
-    description: "Download TikTok videos without watermark. Free, no signup, HD quality.",
+    title: "VideoDownloaderAI - TikTok Video Downloader for Your Own Posts",
+    description: "Compare the available video and audio options for a public TikTok post you have permission to save. Check quality, playback and watermarks on your copy.",
     siteName: "VideoDownloaderAI",
     images: [
       {
         url: "/og-image.png",
         width: 1200,
         height: 630,
-        alt: "VideoDownloaderAI - Free TikTok Video Downloader",
+        alt: "VideoDownloaderAI - Check available TikTok formats",
       },
     ],
     locale: "en_US",
@@ -32,8 +32,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "VideoDownloaderAI - Free TikTok Video Downloader Without Watermark",
-    description: "Download TikTok videos without watermark. Free, no signup, HD quality.",
+    title: "VideoDownloaderAI - TikTok Video Downloader for Your Own Posts",
+    description: "Compare the available video and audio options for a public TikTok post you have permission to save. Check quality, playback and watermarks on your copy.",
     images: ["/og-image.png"],
   },
   robots: {

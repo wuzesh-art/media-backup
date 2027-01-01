@@ -48,7 +48,7 @@ export default function HowToPage() {
         "@type": "HowToStep",
         "position": 3,
         "name": "Choose a Format and Save",
-        "text": "In Select Format, compare the listed options. Select one and press Start Backup. Check your browser downloads. If Ready! appears, click Download.",
+                "text": "In Select Format, open Video for a video file. Audio lists separate audio when available. Other means the type is uncertain. Select a row and press Start Backup. Check browser downloads or choose Download if Ready! appears.",
         "url": `${canonical}#step3`
       }
     ]
@@ -73,7 +73,7 @@ export default function HowToPage() {
         <h1 className="text-4xl md:text-5xl font-bold mb-6">
           {title}
         </h1>
-        
+
         <p className="text-xl text-gray-400 mb-12">
           Save a public video you own or have permission to download. The options depend on the link. If you need the camera original, check your own backups first.
         </p>
@@ -86,7 +86,7 @@ export default function HowToPage() {
         {/* Method 1: Desktop */}
         <div className="mb-16">
           <h2 className="text-2xl font-bold mb-6 text-red-500">Method 1: On Computer (Windows/Mac)</h2>
-          
+
           <div className="space-y-8">
             <div id="step1" className="bg-gray-900/50 border border-gray-800 rounded-xl p-6 scroll-mt-20">
               <div className="flex items-start gap-4">
@@ -116,7 +116,7 @@ export default function HowToPage() {
                 <div>
                   <h3 className="font-semibold text-lg mb-2">{howToSchema.step[2].name}</h3>
                   <p className="text-gray-400 mb-3">{howToSchema.step[2].text}</p>
-                  <p className="text-gray-500 text-sm">A quality label cannot tell you whether the clip has sound. Check the saved file in the player you plan to use.</p>
+                  <p className="text-gray-500 text-sm">A video with sound stays under Video. If Audio is empty, this link offers no confirmed separate audio file. Check your player for an audio track.</p>
                 </div>
               </div>
             </div>
@@ -126,7 +126,7 @@ export default function HowToPage() {
         {/* Method 2: Mobile */}
         <div className="mb-16">
           <h2 className="text-2xl font-bold mb-6 text-red-500">Method 2: On Mobile (iPhone/Android)</h2>
-          
+
           <div className="space-y-8">
             <div className="bg-gray-900/50 border border-gray-800 rounded-xl p-6">
               <div className="flex items-start gap-4">
@@ -153,7 +153,7 @@ export default function HowToPage() {
                 <div className="w-10 h-10 bg-red-600 rounded-full flex items-center justify-center font-bold shrink-0">3</div>
                 <div>
                   <h3 className="font-semibold text-lg mb-2">Save and check the file</h3>
-                  <p className="text-gray-400">Choose a listed format and tap Start Backup. Use Download if Ready! appears. Check the browser download list or Files. On iPhone, use Share and Save Video if Photos supports the file. On Android, check Downloads in your file manager.</p>
+                  <p className="text-gray-400">In Select Format, choose a Video row and tap Start Backup. If Ready! appears, tap Download. Look in Files or Downloads. On iPhone, use Share and Save Video if available.</p>
                 </div>
               </div>
             </div>
@@ -166,7 +166,7 @@ export default function HowToPage() {
           <ul className="space-y-2 text-gray-400">
             <li>• <strong>Picture:</strong> Compare a moving scene and captions before keeping a copy. Extra pixels cannot restore missing detail.</li>
             <li>• <strong>File size:</strong> Compare the size estimates for this post if storage is limited.</li>
-            <li>• <strong>Batch saving:</strong> You can download unlimited videos, no daily cap</li>
+            <li>• <strong>Multiple posts:</strong> Check one public link at a time in the browser. The desktop app offers Batch Add for a list of links.</li>
             <li>• <strong>Before editing:</strong> Check the framing, any watermark and the audio track. Keep your own master for future exports.</li>
           </ul>
         </div>
@@ -176,8 +176,8 @@ export default function HowToPage() {
           <h2 className="text-2xl font-bold mb-6">Troubleshooting</h2>
           <div className="space-y-4">
             <details className="bg-gray-900/50 border border-gray-800 rounded-lg p-4">
-              <summary className="font-semibold cursor-pointer">"No video formats available" error</summary>
-              <p className="text-gray-400 mt-2 text-sm">No usable video options came back for this request. Recheck the post link and its download permissions. Stop if access is restricted.</p>
+              <summary className="font-semibold cursor-pointer">What if there are no video formats?</summary>
+              <p className="text-gray-400 mt-2 text-sm">No video row is confirmed for this request. Check Other for uncertain types. A separate Audio file cannot replace a video. If the whole list is empty, check the public link and permissions.</p>
             </details>
             <details className="bg-gray-900/50 border border-gray-800 rounded-lg p-4">
               <summary className="font-semibold cursor-pointer">Download is very slow</summary>

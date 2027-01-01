@@ -6,12 +6,13 @@ type Guide = {
   description: string;
   url: string;
   published?: string;
+  updated?: string;
   faq: { question: string; answer: string }[];
 };
 
-const updated = "2026-12-31";
+const defaultUpdated = "2026-12-31";
 
-export function downloadMetadata({ title, description, url, published }: Guide): Metadata {
+export function downloadMetadata({ title, description, url, published, updated = defaultUpdated }: Guide): Metadata {
   return {
     title,
     description,
@@ -25,6 +26,7 @@ export function downloadMetadata({ title, description, url, published }: Guide):
 }
 
 export function DownloadGuide({ guide, children }: { guide: Guide; children: ReactNode }) {
+  const updated = guide.updated ?? defaultUpdated;
   const site = { "@type": "Organization", name: "VideoDownloaderAI" };
   const schema = [
     {

@@ -6,6 +6,14 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://short.videodownloaderai.com/dmca" },
   title: "DMCA & Copyright Policy - VideoDownloaderAI",
   description: "DMCA and copyright policy for VideoDownloaderAI. How to report infringement and our stance on content ownership.",
+  openGraph: {
+    title: "DMCA & Copyright Policy - VideoDownloaderAI",
+    description: "DMCA and copyright policy for VideoDownloaderAI. How to report infringement and our stance on content ownership.",
+    url: "https://short.videodownloaderai.com/dmca",
+    type: "website",
+    images: ["/og-image.png"],
+  },
+  twitter: { card: "summary_large_image", title: "DMCA & Copyright Policy - VideoDownloaderAI", description: "DMCA and copyright policy for VideoDownloaderAI. How to report infringement and our stance on content ownership.", images: ["/og-image.png"] },
   robots: {
     index: true,
     follow: true,
@@ -23,7 +31,7 @@ export default function DMCAPage() {
         </nav>
 
         <h1 className="text-4xl md:text-5xl font-bold mb-8">DMCA & Copyright Policy</h1>
-        
+
         <div className="space-y-6 text-gray-300 leading-relaxed">
           <section>
             <h2 className="text-xl font-bold text-white mb-3">Our Stance</h2>
@@ -40,9 +48,9 @@ export default function DMCAPage() {
           </section>
 
           <section>
-            <h2 className="text-xl font-bold text-white mb-3">No Storage, No Hosting</h2>
+            <h2 className="text-xl font-bold text-white mb-3">How requests are handled</h2>
             <p>
-              We do not host, store, or cache any video files on our servers long-term. All content is processed temporarily and deleted immediately after the user completes their download. We do not maintain a library of downloadable content.
+              The web tool sends the submitted URL to a processing service. The response may be a file stream or a link. If a link raises a copyright concern, identify the specific page and work in your report.
             </p>
           </section>
 

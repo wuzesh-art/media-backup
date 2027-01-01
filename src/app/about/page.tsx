@@ -5,7 +5,15 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   alternates: { canonical: "https://short.videodownloaderai.com/about" },
   title: "About VideoDownloaderAI - Creator Content Backup Tool",
-  description: "Learn about VideoDownloaderAI, a free tool built by creators for creators to back up their own TikTok videos without watermark.",
+  description: "Learn how VideoDownloaderAI helps creators check available copies of their own TikTok videos and what happens when you submit a link.",
+  openGraph: {
+    title: "About VideoDownloaderAI - Creator Content Backup Tool",
+    description: "Learn how VideoDownloaderAI helps creators check available copies of their own TikTok videos and what happens when you submit a link.",
+    url: "https://short.videodownloaderai.com/about",
+    type: "website",
+    images: ["/og-image.png"],
+  },
+  twitter: { card: "summary_large_image", title: "About VideoDownloaderAI - Creator Content Backup Tool", description: "Learn how VideoDownloaderAI helps creators check available copies of their own TikTok videos and what happens when you submit a link.", images: ["/og-image.png"] },
   robots: {
     index: true,
     follow: true,
@@ -22,27 +30,27 @@ export default function AboutPage() {
           <span className="text-white">About</span>
         </nav>
 
-        <h1 className="text-4xl md:text-5xl font-bold mb-8">About VideoDownloaderAI</h1>
-        
+        <h1 className="break-all text-3xl md:text-5xl font-bold mb-8">About VideoDownloaderAI</h1>
+
         <div className="space-y-6 text-gray-300 leading-relaxed">
           <p>
-            VideoDownloaderAI is a free web tool built by a small two-person team in Changde, Hunan, China. We started this project in 2026 because we noticed a simple problem: <strong>creators don't have an easy way to back up their own TikTok content</strong>.
+            VideoDownloaderAI helps creators check the copies available from an authorized public TikTok link. Our goal is to help you answer a practical question: if a post disappears, can you still play a copy on your own device?
           </p>
 
           <p>
-            If you spend hours creating short-form videos, those videos are your assets. But TikTok doesn't provide a one-click "export all" feature. And when you download directly from the app, it slaps a watermark on everything — which makes cross-posting to your own Instagram Reels or YouTube Shorts look unprofessional.
+            A copy saved from a post may contain branding or have less detail than your editing project. Keep a master export for cross-posting and a second copy somewhere you control.
           </p>
 
           <h2 className="text-2xl font-bold text-white mt-8 mb-4">What We Believe</h2>
           <ul className="space-y-2 list-disc list-inside">
             <li>Creators should own their content, not platforms.</li>
             <li>Backing up your own videos shouldn't require installing sketchy apps or creating accounts.</li>
-            <li>Tools should be simple: paste a link, get a clean file.</li>
+            <li>Show the available choices and let creators check the result.</li>
           </ul>
 
           <h2 className="text-2xl font-bold text-white mt-8 mb-4">How We Handle Data</h2>
           <p>
-            We don't store your videos. We don't require login. We don't sell data. When you paste a TikTok link, our server fetches the video, processes it, and delivers it to your browser. The file is deleted from our server immediately after the transfer completes.
+            The browser sends your link to our service for analysis. A download may pass through the server or open a direct link. Recent backup details can remain in this browser. Avoid sensitive links.
           </p>
 
           <h2 className="text-2xl font-bold text-white mt-8 mb-4">Who This Is For</h2>
@@ -51,8 +59,8 @@ export default function AboutPage() {
           </p>
           <ul className="space-y-2 list-disc list-inside">
             <li>Content creators who want to archive their own TikTok videos</li>
-            <li>Social media managers who need clean copies for cross-platform posting</li>
-            <li>Editors who need watermark-free source files for compilations</li>
+            <li>Social media managers checking authorized copies before sharing</li>
+            <li>Editors comparing a posted copy with their source footage</li>
           </ul>
 
           <div className="bg-gray-900/50 border border-gray-800 rounded-xl p-6 mt-8">
