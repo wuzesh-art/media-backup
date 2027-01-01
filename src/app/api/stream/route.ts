@@ -1,3 +1,4 @@
+import { mediaType, isBinary, downloadName, dispositionName } from "@/lib/media";
 import { NextRequest, NextResponse } from "next/server";
 
 const BACKEND_URL = process.env.YTDLP_BACKEND_URL;
@@ -29,18 +30,25 @@ export async function POST(req: NextRequest) {
 
     const contentType = response.headers.get("Content-Type") || "";
 
-    if (contentType.includes("video") || contentType.includes("octet-stream")) {
-      return new NextResponse(response.body, {
-        status: 200,
-        headers: {
-          "Content-Type": contentType,
-          "Content-Disposition": response.headers.get("Content-Disposition") || 'attachment; filename="video.mp4"',
-        },
-      });
+    const type = mediaType(contentType);
+    if (type === "application/json") {
+      const data = await response.json();
+      return NextResponse.json(data, { status: response.status });
+    }
+    if (!response.ok || !response.body || !isBinary(type)) {
+      return NextResponse.json(
+        { success: false, error: "Invalid download response" },
+        { status: response.status >= 400 ? response.status : 502 }
+      );
     }
 
-    const data = await response.json();
-    return NextResponse.json(data);
+    const filename = downloadName(type, dispositionName(response.headers.get("Content-Disposition")));
+    return new NextResponse(response.body, {
+      headers: {
+        "Content-Type": contentType,
+        "Content-Disposition": "attachment; filename*=UTF-8''" + encodeURIComponent(filename),
+      },
+    });
   } catch (err) {
     const message = err instanceof Error ? err.message : String(err);
     return NextResponse.json(

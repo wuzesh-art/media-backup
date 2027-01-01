@@ -1,5 +1,6 @@
 "use client";
 
+import { MediaFormat, mediaType, isBinary, downloadName, dispositionName } from "@/lib/media";
 import { useState, useEffect } from "react";
 import { UrlInput } from "./UrlInput";
 import { FormatSelector } from "./FormatSelector";
@@ -15,14 +16,7 @@ interface VideoData {
   duration: string;
   thumbnail: string;
   originalUrl: string;
-  formats: Array<{
-    formatId: string;
-    quality: string;
-    mimeType: string;
-    hasAudio: boolean;
-    fileSizeApprox: string;
-    isProgressive?: boolean;
-  }>;
+  formats: MediaFormat[];
 }
 
 interface StreamData {
@@ -83,6 +77,9 @@ export function HomeClient() {
   const handleAnalyze = async () => {
     setError("");
     setVideoData(null);
+    setSelectedFormat("");
+    setIsSelectorOpen(false);
+    setDownloadProgress(0);
     setStreamData(null);
 
     if (!url.trim()) {
@@ -110,8 +107,8 @@ export function HomeClient() {
         body: JSON.stringify({ url }),
       });
 
-      const contentType = res.headers.get("Content-Type") || "";
-      if (contentType.includes("video") || contentType.includes("octet-stream")) {
+      const contentType = mediaType(res.headers.get("Content-Type"));
+      if (isBinary(contentType)) {
         throw new Error("Server returned a file instead of JSON. Please try again.");
       }
 
@@ -121,7 +118,11 @@ export function HomeClient() {
         throw new Error(data.error || "Analysis failed");
       }
 
-      setVideoData(data);
+      if (!Array.isArray(data?.formats)) throw new Error("Missing format list.");
+      const formats = data.formats.filter((format: MediaFormat) =>
+        typeof format?.formatId === "string" && format.formatId.trim()
+      );
+      setVideoData({ ...data, formats });
       setIsSelectorOpen(true);
     } catch (err) {
       const message = err instanceof Error ? err.message : "Failed to analyze video";
@@ -138,7 +139,9 @@ export function HomeClient() {
   };
 
   const handleStartBackup = async () => {
-    if (!selectedFormat || !videoData) return;
+    if (!videoData || !selectedFormat) return;
+    const selected = videoData.formats.find(format => format.formatId === selectedFormat);
+    if (!selected) return;
     setIsSelectorOpen(false);
     setIsDownloading(true);
     setDownloadProgress(0);
@@ -154,40 +157,48 @@ export function HomeClient() {
         }),
       });
 
-      const contentType = res.headers.get("Content-Type") || "";
+      const contentType = mediaType(res.headers.get("Content-Type"));
 
-      if (contentType.includes("application/json")) {
+      if (contentType === "application/json") {
         const data = await res.json();
-        if (!res.ok || !data.success) {
-          throw new Error(data.error || "Download failed");
+        if (!res.ok || !data?.success) {
+          throw new Error(data?.error || "Download failed");
         }
-        setStreamData(data);
+        if (typeof data.directUrl !== "string" || !/^https?:\/\//i.test(data.directUrl)) {
+          throw new Error("Invalid download link.");
+        }
+        const type = mediaType(data.contentType);
+        if (type && !isBinary(type)) throw new Error("Unexpected download type.");
+        setStreamData({
+          ...data,
+          contentType: type,
+          filename: downloadName(type, typeof data.filename === "string" ? data.filename : ""),
+        });
         setDownloadProgress(100);
         setDownloadStage("Ready!");
-        const selectedQuality = videoData.formats.find(f => f.formatId === selectedFormat)?.quality || selectedFormat;
+        const selectedQuality = selected.quality || selectedFormat;
         saveToRecent(videoData, selectedQuality);
         return;
       }
 
-      if (contentType.includes("video") || contentType.includes("octet-stream")) {
+      if (isBinary(contentType)) {
+        if (!res.ok) throw new Error("Download failed");
         const blob = await res.blob();
+        const prefix = (await blob.slice(0, 512).text()).trimStart();
+        if (!blob.size || /^[<{\[]/.test(prefix)) throw new Error("Invalid media response.");
         const downloadUrl = window.URL.createObjectURL(blob);
         const a = document.createElement("a");
         a.href = downloadUrl;
         const disposition = res.headers.get("Content-Disposition");
-        let filename = "video.mp4";
-        if (disposition) {
-          const match = disposition.match(/filename="?([^"]+)"?/);
-          if (match) filename = match[1];
-        }
-        a.download = filename;
+        a.download = downloadName(contentType, dispositionName(disposition));
         document.body.appendChild(a);
         a.click();
         document.body.removeChild(a);
-        window.URL.revokeObjectURL(downloadUrl);
+        setTimeout(() => window.URL.revokeObjectURL(downloadUrl), 1000);
         setDownloadProgress(100);
         setDownloadStage("Downloaded!");
-        const selectedQuality = videoData.formats.find(f => f.formatId === selectedFormat)?.quality || selectedFormat;
+        setIsDownloading(false);
+        const selectedQuality = selected.quality || selectedFormat;
         saveToRecent(videoData, selectedQuality);
         return;
       }
@@ -238,7 +249,7 @@ export function HomeClient() {
         <UrlInput value={url} onChange={(v) => { setUrl(v); clearError(); }} error={error ? "" : undefined} />
         <button
           onClick={handleAnalyze}
-          disabled={isAnalyzing}
+          disabled={isAnalyzing || isDownloading}
           className="w-full h-14 bg-red-600 hover:bg-red-500 text-white font-semibold text-lg rounded-lg transition-colors disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center gap-2"
         >
           {isAnalyzing ? (
@@ -255,14 +266,16 @@ export function HomeClient() {
         </div>
       )}
 
-      <FormatSelector
-        open={isSelectorOpen}
-        onOpenChange={setIsSelectorOpen}
-        videoData={videoData}
-        selectedFormat={selectedFormat}
-        onSelect={setSelectedFormat}
-        onStart={handleStartBackup}
-      />
+      {videoData && (
+        <FormatSelector
+          open={isSelectorOpen}
+          onOpenChange={setIsSelectorOpen}
+          videoData={videoData}
+          selectedFormat={selectedFormat}
+          onSelect={setSelectedFormat}
+          onStart={handleStartBackup}
+        />
+      )}
 
       <DownloadManager
         isOpen={isDownloading}
