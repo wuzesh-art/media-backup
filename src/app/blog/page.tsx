@@ -39,7 +39,7 @@ const groups = [
       },
       {
         "slug": "download-all-tiktok-videos",
-        "title": "How to Download All TikTok Videos from Your Account at Once (2026)"
+        "title": "How to Download All Your TikTok Videos: A Backup Checklist"
       }
     ]
   },
@@ -48,23 +48,23 @@ const groups = [
     "links": [
       {
         "slug": "how-to-download-tiktok-without-watermark",
-        "title": "How to Download TikTok Videos Without Watermark: Complete 2026 Guide"
+        "title": "How to Download TikTok Videos Without Watermark: What to Check"
       },
       {
         "slug": "how-to-download-tiktok-videos-complete-guide",
-        "title": "How to Download TikTok Videos: Complete Guide 2026 (All Platforms)"
+        "title": "How to Download TikTok Videos on iPhone, Android, Windows and Mac"
       },
       {
         "slug": "save-tiktok-to-iphone-camera-roll",
-        "title": "How to Save TikTok Videos to iPhone Camera Roll Without Watermark"
+        "title": "How to Save TikTok Videos to iPhone Camera Roll and Check Watermarks"
       },
       {
         "slug": "download-tiktok-videos-android",
-        "title": "How to Download TikTok Videos on Android Without Watermark (2026)"
+        "title": "How to Download TikTok Videos on Android and Check Watermarks"
       },
       {
         "slug": "how-to-download-tiktok-videos-on-pc",
-        "title": "How to Download TikTok Videos on PC Without Watermark (Windows & Mac)"
+        "title": "How to Download TikTok Videos on PC and Mac: Check for Watermarks"
       },
       {
         "slug": "download-tiktok-videos-desktop",
@@ -72,7 +72,7 @@ const groups = [
       },
       {
         "slug": "best-tiktok-downloaders",
-        "title": "5 Best TikTok Downloaders Without Watermark (2026 Tested)"
+        "title": "5 Best TikTok Downloaders Without Watermark? A Comparison Checklist"
       }
     ]
   },
@@ -89,7 +89,7 @@ const groups = [
       },
       {
         "slug": "tiktok-download-only-576p",
-        "title": "Why Is My TikTok Download Only 576p? How to Get Real HD (2026)"
+        "title": "Why Is My TikTok Download Only 576p? Check Available Formats"
       },
       {
         "slug": "tiktok-video-blurry-fix",
@@ -101,11 +101,11 @@ const groups = [
       },
       {
         "slug": "remove-tiktok-watermark",
-        "title": "How to Remove TikTok Watermark Without Cropping: 5 Methods (2026)"
+        "title": "How to Remove a TikTok Watermark: 5 Ways to Check Your Own Video"
       },
       {
         "slug": "remove-tiktok-watermark-on-iphone",
-        "title": "How to Remove TikTok Watermark on iPhone: 3 Methods (2026)"
+        "title": "How to Remove a TikTok Watermark on iPhone: 3 Methods"
       },
       {
         "slug": "remove-tiktok-watermark-without-link",
@@ -113,7 +113,7 @@ const groups = [
       },
       {
         "slug": "tiktok-watermark-remover",
-        "title": "TikTok Watermark Remover – Remove Watermark Free Online | 2026"
+        "title": "TikTok Watermark Remover: Check Available Copies of Your Video"
       }
     ]
   },
@@ -122,11 +122,11 @@ const groups = [
     "links": [
       {
         "slug": "download-tiktok-slideshow",
-        "title": "How to Download TikTok Slideshows: Save Photo Swipes as MP4 or Images (2026)"
+        "title": "How to Download TikTok Slideshows as Photos or Video"
       },
       {
         "slug": "tiktok-photo-downloader",
-        "title": "TikTok Photo Downloader — Save Photo Mode & Slideshows (2026)"
+        "title": "TikTok Photo Downloader: How to Save Photo Mode Posts"
       },
       {
         "slug": "download-tiktok-sounds",
@@ -134,7 +134,7 @@ const groups = [
       },
       {
         "slug": "download-tiktok-audio-mp3",
-        "title": "How to Download TikTok Audio as MP3: 3 Methods That Actually Work (2026)"
+        "title": "How to Download TikTok Audio as MP3: File Options and Conversion"
       },
       {
         "slug": "tiktok-to-mp3",
@@ -142,7 +142,7 @@ const groups = [
       },
       {
         "slug": "repost-tiktok-to-instagram-reels",
-        "title": "Repost TikTok to Instagram Reels Without Watermark: 4-Step Guide (2026)"
+        "title": "How to Repost TikTok Videos to Instagram Reels Without Watermark: 4 Checks"
       }
     ]
   },
@@ -151,7 +151,7 @@ const groups = [
     "links": [
       {
         "slug": "does-tiktok-notify-when-you-download",
-        "title": "Does TikTok Notify When You Download a Video? (2026 Truth)"
+        "title": "Does TikTok Notify When You Download a Video?"
       },
       {
         "slug": "does-tiktok-notify-screenshot",
@@ -159,11 +159,11 @@ const groups = [
       },
       {
         "slug": "does-tiktok-notify-screenshot-dms",
-        "title": "Does TikTok Notify When You Screenshot DMs? (2026)"
+        "title": "Does TikTok Notify Users About DM Screenshots?"
       },
       {
         "slug": "does-tiktok-notify-screenshot-story",
-        "title": "Does TikTok Notify When You Screenshot a Story? (2026)"
+        "title": "Does TikTok Notify When You Screenshot a Story?"
       },
       {
         "slug": "tiktok-privacy-guide-complete",
@@ -171,7 +171,7 @@ const groups = [
       },
       {
         "slug": "does-instagram-notify-screenshots",
-        "title": "Does Instagram Notify Screenshots? No — With One Exception (2026)"
+        "title": "Does Instagram Notify Screenshots? Stories, Reels and DMs"
       }
     ]
   },
@@ -184,7 +184,7 @@ const groups = [
       },
       {
         "slug": "tiktok-downloader-statistics-2026",
-        "title": "TikTok Video Download Trends in 2026: What Creators Need to Know"
+        "title": "TikTok Download Statistics for 2026: How to Measure Your Backups"
       }
     ]
   }

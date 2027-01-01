@@ -50,7 +50,7 @@ export default function Home() {
         name: "Is this tool completely free?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes, 100% free. No hidden fees, no premium tiers.",
+          text: "The web form has no payment step or signup requirement.",
         },
       },
       {
@@ -66,7 +66,7 @@ export default function Home() {
         name: "Is it safe to use?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "No signup is required and we never ask for your TikTok account. The connection is HTTPS encrypted. Videos are processed on our server and are not permanently stored.",
+          text: "The browser sends your link to our service for analysis. A download may pass through the server or open a direct link. Recent backup details can remain in this browser. Avoid sensitive links.",
         },
       },
       {
@@ -74,7 +74,7 @@ export default function Home() {
         name: "Can I download other people's videos?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Technically possible for public videos, but we strongly recommend only downloading content you own or have permission to use. Respect creators' rights.",
+          text: "Use public posts you own or have permission to save. Check download settings and reuse rights before sharing.",
         },
       },
       {
@@ -120,14 +120,14 @@ export default function Home() {
           <div className="flex flex-wrap justify-between w-full sm:w-auto sm:gap-4">
             <a href="/download" className="text-red-400 font-semibold py-3">Download</a>
             <a href="/blog" className="text-gray-400 hover:text-white transition-colors px-1 sm:px-3 py-2 min-h-[48px] flex items-center">Guides</a>
-            <a 
-              href="/how-to-download-tiktok-videos" 
+            <a
+              href="/how-to-download-tiktok-videos"
               className="text-gray-400 hover:text-white transition-colors px-1 sm:px-3 py-2 min-h-[48px] flex items-center"
             >
               How-To
             </a>
-            <a 
-              href="/faq" 
+            <a
+              href="/faq"
               className="text-gray-400 hover:text-white transition-colors px-1 sm:px-3 py-2 min-h-[48px] flex items-center"
             >
               FAQ
@@ -157,8 +157,8 @@ export default function Home() {
         <section className="max-w-4xl mx-auto mt-12 rounded-xl border border-gray-800 bg-gray-900/50 p-5 sm:p-8">
           <h2 className="text-2xl font-bold">Back up your TikTok library with downloadxAI</h2>
           <p className="mt-3 text-gray-300">
-            Add a batch of links on desktop and search completed files before editing.
-            On Android, track the queue and retry failed tasks. Group videos by author to keep projects organized.
+            On Windows and Mac, use Batch Add for a list of public links. Choose from available qualities and check Completed.
+            On Android, paste one permitted link, follow its queue status and check Library or History. Retry a failed task after checking the link.
           </p>
           <div className="grid sm:grid-cols-3 gap-3 mt-5">
             {platforms.map(client => (
@@ -180,8 +180,8 @@ export default function Home() {
           <div className="flex flex-wrap justify-center gap-x-6 gap-y-2 text-gray-500 text-sm">
             <span className="flex items-center gap-1">✓ No signup</span>
             <span className="flex items-center gap-1">✓ No browser extension</span>
-            <span className="flex items-center gap-1">✓ HTTPS secure</span>
-            <span className="flex items-center gap-1">✓ No permanent file storage</span>
+            <span className="flex items-center gap-1">✓ HTTPS connection</span>
+            <span className="flex items-center gap-1">✓ No TikTok login</span>
           </div>
           <p className="text-gray-600 text-xs mt-4 max-w-xl mx-auto">
             For personal use only. Respect creators' rights. Not affiliated with TikTok or ByteDance.
@@ -200,7 +200,7 @@ export default function Home() {
             <div className="bg-gray-900/50 border border-gray-800 rounded-xl p-6 text-center">
               <div className="text-4xl mb-4">🎬</div>
               <h3 className="font-semibold text-lg mb-2">Available formats</h3>
-              <p className="text-gray-400 text-sm">Compare the quality label, estimated size and file type for each option.</p>
+              <p className="text-gray-400 text-sm">Compare the quality and size estimates in Video. Check Audio for a separate track and Other for unconfirmed types.</p>
             </div>
             <div className="bg-gray-900/50 border border-gray-800 rounded-xl p-6 text-center">
               <div className="text-4xl mb-4">⚡</div>
@@ -232,7 +232,7 @@ export default function Home() {
             <div className="flex flex-col items-center">
               <div className="w-16 h-16 bg-red-600 rounded-full flex items-center justify-center text-2xl font-bold mb-4">3</div>
               <h3 className="font-semibold mb-2">Download</h3>
-              <p className="text-gray-400 text-sm">Select a listed option and press Start Backup. Check browser downloads. If you see Ready!, click Download.</p>
+              <p className="text-gray-400 text-sm">In Select Format, choose a Video row and press Start Backup. Check browser downloads. If Ready! appears, click Download.</p>
             </div>
           </div>
         </div>
@@ -244,9 +244,9 @@ export default function Home() {
             <div className="bg-green-900/10 border border-green-800/30 rounded-xl p-5">
               <h4 className="font-semibold text-green-400 mb-3">✅ Supported</h4>
               <ul className="space-y-2 text-gray-400 text-sm">
-                <li>• Individual public TikTok posts you have permission to save</li>
+                <li>Supported public TikTok video links you have permission to save</li>
                 <li>• A choice of formats when the link returns multiple options</li>
-                <li>• iPhone (Safari), Android (Chrome), Windows, Mac</li>
+                <li>• Desktop and mobile browsers with file saving enabled</li>
                 <li>• No account, no signup, no app install</li>
               </ul>
             </div>
@@ -261,7 +261,7 @@ export default function Home() {
             </div>
           </div>
           <p className="text-gray-500 text-sm mt-4 text-center">
-            Last verified: August 2026 on iPhone Safari, Android Chrome, and Windows Chrome. We re-test core functionality weekly.
+            Save a sample before removing your master. See <a className="underline" href="/blog/how-we-test">How we test</a>.
           </p>
         </div>
 
@@ -271,7 +271,7 @@ export default function Home() {
           <div className="space-y-4">
             <details className="bg-gray-900/50 border border-gray-800 rounded-lg p-4">
               <summary className="font-semibold cursor-pointer">Is this tool completely free?</summary>
-              <p className="text-gray-400 mt-2 text-sm">Yes, 100% free. No hidden fees, no premium tiers.</p>
+              <p className="text-gray-400 mt-2 text-sm">The web form has no payment step or signup requirement.</p>
             </details>
             <details className="bg-gray-900/50 border border-gray-800 rounded-lg p-4">
               <summary className="font-semibold cursor-pointer">Does it really remove the watermark?</summary>
@@ -279,11 +279,11 @@ export default function Home() {
             </details>
             <details className="bg-gray-900/50 border border-gray-800 rounded-lg p-4">
               <summary className="font-semibold cursor-pointer">Is it safe to use?</summary>
-              <p className="text-gray-400 mt-2 text-sm">No signup is required and we never ask for your TikTok account. The connection is HTTPS encrypted. Videos are processed on our server and are not permanently stored.</p>
+              <p className="text-gray-400 mt-2 text-sm">The browser sends your link to our service for analysis. A download may pass through the server or open a direct link. Recent backup details can remain in this browser. Avoid sensitive links.</p>
             </details>
             <details className="bg-gray-900/50 border border-gray-800 rounded-lg p-4">
               <summary className="font-semibold cursor-pointer">Can I download other people's videos?</summary>
-              <p className="text-gray-400 mt-2 text-sm">Technically possible for public videos, but we strongly recommend only downloading content you own or have permission to use. Respect creators' rights.</p>
+              <p className="text-gray-400 mt-2 text-sm">Use public posts you own or have permission to save. Check download settings and reuse rights before sharing.</p>
             </details>
             <details className="bg-gray-900/50 border border-gray-800 rounded-lg p-4">
               <summary className="font-semibold cursor-pointer">Why can't I download a specific video?</summary>
@@ -305,28 +305,28 @@ export default function Home() {
           <h2 className="text-2xl font-bold mb-6 text-center">Recommended Reading</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             <a href="/blog/how-to-download-tiktok-without-watermark" className="bg-gray-900/50 border border-gray-800 rounded-xl p-6 hover:border-red-500 transition-colors block">
-              <h3 className="font-semibold mb-2">How to Download TikTok Videos Without Watermark</h3>
-              <p className="text-gray-400 text-sm">Step-by-step guide for iPhone, Android, and desktop. Updated 2026.</p>
+              <h3 className="font-semibold mb-2">How to check for a copy without a watermark</h3>
+              <p className="text-gray-400 text-sm">Compare the copies available on your phone or computer.</p>
             </a>
             <a href="/blog/remove-tiktok-watermark" className="bg-gray-900/50 border border-gray-800 rounded-xl p-6 hover:border-red-500 transition-colors block">
-              <h3 className="font-semibold mb-2">How to Remove TikTok Watermark: 3 Free Methods</h3>
-              <p className="text-gray-400 text-sm">Compare cropping, online tools, and editing software.</p>
+              <h3 className="font-semibold mb-2">How to Remove a TikTok Watermark: Compare Five Methods</h3>
+              <p className="text-gray-400 text-sm">Review original exports, saved copies and cropping before editing.</p>
             </a>
             <a href="/blog/how-to-download-tiktok-videos-on-pc" className="bg-gray-900/50 border border-gray-800 rounded-xl p-6 hover:border-red-500 transition-colors block">
               <h3 className="font-semibold mb-2">How to Download on PC (Windows & Mac)</h3>
-              <p className="text-gray-400 text-sm">Step-by-step for desktop users. No software needed.</p>
+              <p className="text-gray-400 text-sm">Choose the browser or Windows and Mac app workflow.</p>
             </a>
             <a href="/blog/why-cant-i-download-my-tiktok-video" className="bg-gray-900/50 border border-gray-800 rounded-xl p-6 hover:border-red-500 transition-colors block">
               <h3 className="font-semibold mb-2">Why Can't I Download My TikTok Video?</h3>
               <p className="text-gray-400 text-sm">Check a missing Save video option, a failed save or a draft.</p>
             </a>
             <a href="/blog/download-all-tiktok-videos" className="bg-gray-900/50 border border-gray-800 rounded-xl p-6 hover:border-red-500 transition-colors block">
-              <h3 className="font-semibold mb-2">How to Download All Your TikTok Videos</h3>
-              <p className="text-gray-400 text-sm">The fastest workflow to back up your whole account, one link at a time.</p>
+              <h3 className="font-semibold mb-2">Back up your own TikTok videos</h3>
+              <p className="text-gray-400 text-sm">Track individual links and verify your archive as you go.</p>
             </a>
             <a href="/blog/how-to-download-tiktok-videos-complete-guide" className="bg-gray-900/50 border border-gray-800 rounded-xl p-6 hover:border-red-500 transition-colors block">
               <h3 className="font-semibold mb-2">Complete Guide: All Platforms</h3>
-              <p className="text-gray-400 text-sm">iPhone, Android, PC, Mac — one guide for every device.</p>
+              <p className="text-gray-400 text-sm">Find your file on iPhone, Android, Windows or Mac.</p>
             </a>
           </div>
         </div>
@@ -335,15 +335,15 @@ export default function Home() {
         <div className="mt-20 text-center">
           <p className="text-gray-400 mb-4">Need more help?</p>
           <div className="flex justify-center gap-4 items-center">
-            <a 
-              href="/how-to-download-tiktok-videos" 
+            <a
+              href="/how-to-download-tiktok-videos"
               className="text-red-500 hover:text-red-400 underline px-4 py-3 min-h-[48px] flex items-center"
             >
               Step-by-Step Guide
             </a>
             <span className="text-gray-600">|</span>
-            <a 
-              href="/faq" 
+            <a
+              href="/faq"
               className="text-red-500 hover:text-red-400 underline px-4 py-3 min-h-[48px] flex items-center"
             >
               Full FAQ
@@ -354,7 +354,7 @@ export default function Home() {
 
       {/* Footer */}
       <footer className="mt-20 pt-8 border-t border-gray-800 text-center text-gray-400 text-sm">
-        <p>short.videodownloaderai.com — Free TikTok Video Downloader</p>
+                <p>VideoDownloaderAI | Check available TikTok formats</p>
         <p className="mt-2">Not affiliated with TikTok. For personal use only. Respect creators' rights.</p>
         <div className="mt-4 flex justify-center gap-4 text-xs">
           <a href="/about" className="hover:text-white transition-colors">About</a>

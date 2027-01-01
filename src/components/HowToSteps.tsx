@@ -2,7 +2,7 @@ import { Link2, Settings, Download } from "lucide-react";
 
 const steps = [
   { icon: Link2, title: "Paste Link", description: "Paste a public video link you have permission to save and choose Download Video." },
-  { icon: Settings, title: "Select Format", description: "Compare the available options for this link. Check the file type and estimated size." },
+  { icon: Settings, title: "Select Format", description: "Use Video for clips, Audio for separate sound when listed, or Other for uncertain types. Compare size estimates." },
   { icon: Download, title: "Save and Check", description: "Choose Start Backup. Check browser downloads. If you see Ready!, choose Download. Test picture and sound." },
 ];
 

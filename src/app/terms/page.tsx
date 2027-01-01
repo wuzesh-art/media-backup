@@ -2,8 +2,16 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://short.videodownloaderai.com/terms" },
-  title: "Terms of Service - VideoDownloderAI",
-  description: "Terms of service for VideoDownloderAI TikTok video downloader.",
+  title: "Terms of Service - VideoDownloaderAI",
+  description: "Terms of service for VideoDownloaderAI TikTok video downloader.",
+  openGraph: {
+    title: "Terms of Service - VideoDownloaderAI",
+    description: "Terms of service for VideoDownloaderAI TikTok video downloader.",
+    url: "https://short.videodownloaderai.com/terms",
+    type: "website",
+    images: ["/og-image.png"],
+  },
+  twitter: { card: "summary_large_image", title: "Terms of Service - VideoDownloaderAI", description: "Terms of service for VideoDownloaderAI TikTok video downloader.", images: ["/og-image.png"] },
   robots: {
     index: false,
     follow: false,

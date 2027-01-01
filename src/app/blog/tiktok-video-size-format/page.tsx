@@ -1,6 +1,7 @@
 import { DownloadGuide, downloadMetadata } from "../DownloadGuide";
 
 const guide = {
+  updated: "2027-01-01",
   title: "TikTok to MP4: Video Size, Resolution and Playback Compatibility",
   description: "Choose a TikTok video for your phone or computer. Compare MP4 codecs, portrait dimensions and estimated file size, then check the saved file before editing.",
   url: "https://short.videodownloaderai.com/blog/tiktok-video-size-format",
@@ -34,12 +35,12 @@ export default function BlogPost() {
         <h2>How to save a TikTok as MP4 when the option appears</h2>
         <ol className="list-decimal pl-5 space-y-3">
           <li>Start with a public video you own or have permission to download. Respect creator settings. Paste its link into the <a href="/">online tool</a> and click <strong>Download Video</strong>.</li>
-          <li>In <strong>Select Format</strong>, compare the estimated sizes and media types. If you see <code>video/mp4</code>, the label describes the container. Check the saved file for the actual video codec and any audio track. If MP4 is missing, the selector cannot force that output.</li>
+          <li>In Select Format, open Video and compare estimated sizes and media types. A video/mp4 label identifies a container. Check the saved file for codecs and an audio track. If MP4 is missing, changing tabs will not create it.</li>
           <li>Choose one row and press <strong>Start Backup</strong>. Check your browser downloads, or click <strong>Download</strong> if the tool shows <strong>Ready!</strong></li>
           <li>Play the saved copy on the target device. Check speech, motion and the last few seconds before you rely on it.</li>
         </ol>
         <p>
-          The tool requests the selected format for that link. It cannot guarantee a particular codec.
+          The tool requests the chosen format. A Video row may have sound. Audio lists separate files, and Other marks uncertain types. See <a className="underline" href="https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Containers">MDN on media containers</a>.
           An MP4 may have no audio track. Test the file in your player or editor before
           importing a whole project.
         </p>

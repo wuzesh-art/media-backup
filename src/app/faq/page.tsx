@@ -30,8 +30,8 @@ export default function FAQPage() {
   const faqs = [
     {
       q: "Is this tool completely free?",
-      short: "Yes, 100% free. No hidden fees, no premium tiers, no credit card required.",
-      a: "We don't charge for core downloads. We may add optional Pro features in the future (batch download, higher resolution), but the core service will always remain free."
+      short: "The browser tool has no payment step.",
+      a: "Paste one permitted public link and review the options before saving."
     },
     {
       q: "Does it really remove the TikTok watermark?",
@@ -40,8 +40,8 @@ export default function FAQPage() {
     },
     {
       q: "Is it safe to use? Will my data be stolen?",
-      short: "Completely safe. No signup means we don't collect emails, passwords, or personal info.",
-      a: "We don't store your downloaded videos — they're processed server-side and deleted immediately after transfer. We don't share data with third parties. HTTPS encrypted connection."
+      short: "Use only a link you have permission to share.",
+      a: "The browser sends your link to our service for analysis. A download may pass through the server or open a direct link. Recent backup details can remain in this browser. Avoid sensitive links."
     },
     {
       q: "What video quality can I download?",
@@ -50,13 +50,13 @@ export default function FAQPage() {
     },
     {
       q: "Can I use it on my phone?",
-      short: "Absolutely. Fully responsive on iPhone Safari, Android Chrome, and Samsung Internet.",
+      short: "You can try the web tool in your phone browser.",
       a: "Check the browser download list. On iPhone, open the file and see whether the share menu offers Save Video. On Android, look in Downloads in your file manager."
     },
     {
       q: "Is there a download limit?",
-      short: "No hard limit, but 5 downloads per minute per IP to prevent abuse.",
-      a: "You can download as many TikTok videos as you want. The rate limit ensures server stability for all users. Source: Our server capacity planning, 2026."
+      short: "The browser checks one link at a time.",
+      a: "Transfer limits and availability can vary. If a request fails, check the message before retrying. For several permitted URLs, the Windows and Mac clients offer Batch Add."
     },
     {
       q: "Which links can I use here?",
@@ -65,8 +65,8 @@ export default function FAQPage() {
     },
     {
       q: "Do I need to install an app?",
-      short: "No app needed. Works in any modern browser.",
-      a: "No App Store restrictions, no storage space used on your phone, no sketchy APK files. Just open your browser and go."
+      short: "The website runs in your browser.",
+      a: "Allow enough local storage for the file. The installers on the download page are optional."
     },
     {
       q: "Why is my download slow?",
@@ -75,18 +75,18 @@ export default function FAQPage() {
     },
     {
       q: "Can I download private videos?",
-      short: "No. Only public TikTok videos can be downloaded.",
-      a: "Private videos, friends-only posts, and deleted content are inaccessible — this is a technical limitation, not a policy choice. TikTok's API does not expose private content."
+      short: "Use only permitted public posts.",
+      a: "This website cannot grant access to a private or deleted post. For your own work, check the camera library or your account’s save options first."
     },
     {
       q: "Is this legal? Am I violating copyright?",
-      short: "Downloading for personal use is generally legal in most jurisdictions.",
-      a: "Reposting others' content without permission may violate copyright or TikTok's Terms of Service. We recommend respecting creators' rights and using downloads for personal use only. Source: US Copyright Office fair use guidelines."
+      short: "Check permission for both saving and reuse.",
+      a: "Use your own work or get permission from the rights holder. Check applicable platform rules before publishing a copy."
     },
     {
       q: "How do I report a bug or request a feature?",
-      short: "Email support@videodownloaderai.com or DM @VideoDownAI on Twitter.",
-      a: "We read every message and typically respond within 24 hours. Popular requests: batch download, browser extension, Android app."
+      short: "Email support@videodownloaderai.com.",
+      a: "Include the device, browser and exact message. Remove account details and private links."
     },
   ];
 
@@ -120,7 +120,7 @@ export default function FAQPage() {
         <h1 className="text-4xl md:text-5xl font-bold mb-6">
           {title}
         </h1>
-        
+
         <p className="text-xl text-gray-400 mb-12">
           Check available formats and learn where to find a saved copy. Can't find your question? Email us at support@videodownloaderai.com
         </p>
@@ -145,11 +145,11 @@ export default function FAQPage() {
         <div className="mt-12 bg-gray-900/30 border border-gray-800 rounded-xl p-6">
           <h3 className="font-bold mb-4">Related Guides</h3>
           <div className="space-y-2">
-            <a href="/blog/tiktok-watermark-remover" className="block text-red-500 hover:text-red-400">TikTok Watermark Remover (Free Tool) →</a>
+            <a href="/blog/tiktok-watermark-remover" className="block text-red-500 hover:text-red-400">Compare available copies for watermarks →</a>
             <a href="/how-to-download-tiktok-videos" className="block text-red-500 hover:text-red-400">Step-by-Step Download Guide →</a>
             <a href="/blog/how-to-download-tiktok-videos-on-pc" className="block text-red-500 hover:text-red-400">PC Download Tutorial →</a>
             <a href="/blog/does-tiktok-notify-when-you-download" className="block text-red-500 hover:text-red-400">Privacy & Safety FAQ →</a>
-            <a href="/blog/tiktok-downloader-statistics-2026" className="block text-red-500 hover:text-red-400">2026 Usage Statistics →</a>
+            <a href="/blog/tiktok-downloader-statistics-2026" className="block text-red-500 hover:text-red-400">Backup statistics: check your own files →</a>
           </div>
         </div>
 

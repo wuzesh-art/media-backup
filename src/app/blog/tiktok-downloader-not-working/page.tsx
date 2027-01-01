@@ -2,6 +2,7 @@ import { DownloadGuide, downloadMetadata } from "../DownloadGuide";
 import Troubleshooter from "./Troubleshooter";
 
 const guide = {
+  updated: "2027-01-01",
   title: "TikTok Downloader Not Working? Troubleshoot Download Errors",
   description: "Use the TikTok Download Troubleshooter to check a rejected link, missing formats, a failed download or a file you can’t find on your phone or computer.",
   url: "https://short.videodownloaderai.com/blog/tiktok-downloader-not-working",
@@ -43,13 +44,13 @@ export default function BlogPost() {
         <p>
           <strong>Before format selection.</strong> After <strong>Download Video</strong>, the site
           shows <strong>Analyzing...</strong> while it requests video details.
-          “Analysis failed” and “No video formats available” describe different outcomes.
-          In the second case, the format list is empty. If you see a lower resolution than
+          “Analysis failed” and “No video formats available.” describe different outcomes.
+          An empty Video tab can coexist with separate audio or uncertain types. If you see a lower resolution than
           expected, check <a href="/blog/tiktok-download-only-576p">why the available quality varies</a>.
         </p>
         <p>
           <strong>After format selection.</strong> In <strong>Select Format</strong>, pick an available
-          video quality and press <strong>Start Backup</strong>. While you see <strong>Processing</strong>,
+          video option and press <strong>Start Backup</strong>. When the progress indicator appears,
           wait before starting a second task. A file response starts a browser download directly.
           A link response shows <strong>Ready!</strong> and a separate <strong>Download</strong> button.
         </p>

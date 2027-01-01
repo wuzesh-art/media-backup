@@ -168,7 +168,7 @@ export default function WatermarkRemoverPage() {
           <div className="space-y-4">
             <details className="bg-gray-900/50 border border-gray-800 rounded-lg p-4">
               <summary className="font-semibold cursor-pointer">Is this really free?</summary>
-              <p className="text-gray-400 mt-2 text-sm">Yes. No hidden fees, no credit card, no premium tier. We may add optional Pro features in the future, but core downloads remain free.</p>
+              <p className="text-gray-400 mt-2 text-sm">The browser form has no payment step. Check the options returned for your link before you start.</p>
             </details>
             <details className="bg-gray-900/50 border border-gray-800 rounded-lg p-4">
               <summary className="font-semibold cursor-pointer">Does TikTok alert the creator when I use a third-party downloader?</summary>
