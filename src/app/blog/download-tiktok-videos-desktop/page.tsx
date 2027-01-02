@@ -1,203 +1,138 @@
-/* eslint-disable react/no-unescaped-entities */
+import { DownloadGuide, downloadMetadata } from "../DownloadGuide";
 
-import type { Metadata } from "next";
-
-export const metadata: Metadata = {
-  alternates: { canonical: "https://short.videodownloaderai.com/blog/download-tiktok-videos-desktop" },
-  title: "How to Download TikTok Videos on Desktop: PC & Mac Guide (2026)",
-  description: "Save an authorized TikTok copy on Windows or Mac. Compare the desktop app queue with a single browser link, then find the file and check playback.",
-  keywords: [
-    "how to download tiktok videos on desktop",
-    "how to download tiktok videos on laptop",
-    "download tiktok video on pc",
-    "tiktok downloader for pc",
-    "download tiktok on mac",
+const guide = {
+  title: "Bulk TikTok Video Downloader: How to Batch Add Links on Desktop",
+  description: "Use downloadxAI on Windows or Mac to test one TikTok link, add a permitted batch, retry failed tasks and match completed files to a client list.",
+  url: "https://short.videodownloaderai.com/blog/download-tiktok-videos-desktop",
+  published: "2026-07-22",
+  updated: "2027-01-01",
+  faq: [
+    {
+      question: "Can I run a TikTok batch download from a username?",
+      answer: "Batch Add works with the post links you supply. Collect the authorized public URLs before you start. If a client sends a profile name, ask for a list of approved posts.",
+    },
+    {
+      question: "Can I choose 1080p for every link in a batch?",
+      answer: "A quality option on one post may be missing on the next. If you need 1080p for an edit, check the options for that link and inspect the saved dimensions. Ask for the master if the available copies fall short.",
+    },
+    {
+      question: "How many links should I add at once?",
+      answer: "Choose a group small enough to check against your list. Try one clip first and measure its saved size. A long interview may take more space than several short clips.",
+    },
+    {
+      question: "What if a task says Completed but the file is missing?",
+      answer: "Search Completed for the title and open its folder. Check whether you renamed the file or disconnected the destination drive. Find any existing copy before starting a new task.",
+    },
   ],
-  openGraph: {
-    title: "How to Download TikTok Videos on Desktop: PC & Mac Guide",
-    description: "Save an authorized TikTok copy on Windows or Mac. Compare the desktop app queue with a single browser link, then find the file and check playback.",
-    type: "article",
-    url: "https://short.videodownloaderai.com/blog/download-tiktok-videos-desktop",
-    publishedTime: "2026-07-22",
-      modifiedTime: "2027-01-01",
-  },
 };
 
+export const metadata = downloadMetadata(guide);
+
 export default function BlogPost() {
-  const articleSchema = {
-    "@context": "https://schema.org",
-    "@type": "Article",
-    headline: "How to Download TikTok Videos on Desktop: PC & Mac Guide (2026)",
-    author: { "@type": "Organization", name: "VideoDownloaderAI" },
-    publisher: {
-      "@type": "Organization",
-      name: "VideoDownloaderAI",
-      logo: { "@type": "ImageObject", url: "https://short.videodownloaderai.com/og-image.png" },
-    },
-    datePublished: "2026-07-22",
-    dateModified: "2027-01-01",
-  };
-
   return (
-    <main className="min-h-screen bg-black text-white">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}
-      />
+    <DownloadGuide guide={guide}>
+      <p className="text-lg text-white">
+        To download multiple TikTok videos on Windows or Mac, test one permitted public link with
+        <strong> Paste Link</strong> in downloadxAI v1.6.12. If the saved clip plays correctly,
+        use <strong>Batch Add</strong> for the remaining links. Keep a list beside the queue so
+        you can tell which posts still need attention.
+      </p>
 
-      <div className="container mx-auto px-4 py-16 [overflow-wrap:anywhere] max-w-3xl">
-        <nav className="text-sm text-gray-500 mb-8">
-          <a href="/" className="hover:text-white">Home</a>
-          <span className="mx-2">/</span>
-          <a href="/blog" className="hover:text-white">Blog</a>
-          <span className="mx-2">/</span>
-          <span className="text-white">Desktop Guide</span>
-        </nav>
+      <section className="space-y-4">
+        <h2>One browser download or a desktop queue?</h2>
+        <table className="w-full table-fixed text-left text-sm leading-6 [&_th]:p-2 [&_td]:p-2 [&_tr]:border-b [&_tr]:border-gray-800 [&_tr]:align-top">
+          <caption className="pb-3 text-left text-gray-400">How to handle a single post and a recurring project</caption>
+          <thead className="text-white">
+            <tr><th scope="col">Task</th><th scope="col">Web tool</th><th scope="col">Desktop app</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Add posts</th><td>Paste one link into the form.</td><td>Use Paste Link or Batch Add.</td></tr>
+            <tr><th scope="row">Choose a copy</th><td>Check Video for the formats listed for one post.</td><td>Review available quality choices for each task.</td></tr>
+            <tr><th scope="row">Track work</th><td>Check the current transfer and browser downloads.</td><td>Follow the queue and retry a failed task.</td></tr>
+            <tr><th scope="row">Find the file</th><td>Open the browser download list.</td><td>Search Completed and open the containing folder.</td></tr>
+          </tbody>
+        </table>
+        <p>
+          Just checking a clip? <a href="/">Try one post in the browser</a>. To review several
+          posts for a client, get downloadxAI for <a href="/download#Windows">Windows</a> or{" "}
+          <a href="/download#macOS">macOS</a>. The{" "}
+          <a href="/blog/how-to-download-tiktok-videos-on-pc">PC and Mac guide</a> explains
+          which installer to choose.
+        </p>
+      </section>
 
-        <article>
-          <header className="mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold mb-6">
-              How to Download TikTok Videos on Desktop
-            </h1>
-            <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-gray-400 text-sm">
-              <span>Jul 22, 2026</span>
-              <span>•</span>
-              <span>2 min read</span>
-              <span>Updated <time dateTime="2027-01-01">Jan 1, 2027</time></span>
-            </div>
-          </header>
+      <section className="space-y-4">
+        <h2>How to batch download TikTok videos with downloadxAI</h2>
+        <ol className="list-decimal space-y-4 pl-5">
+          <li>
+            <strong>Prepare a link list.</strong> Copy the post URL from the browser address bar
+            or use Share → Copy Link. Put one authorized URL on each line in a local note. Keep
+            the client name and approval details in your own records. Remove duplicate links yourself.
+          </li>
+          <li>
+            <strong>Check the destination.</strong> Pick a project folder you can write to.
+            Check the free space on that drive. Keep your original exports in a different folder.
+          </li>
+          <li>
+            <strong>Run one link through Paste Link.</strong> Wait for the app to read the post.
+            Compare the returned title with your list and choose a quality that is available.
+            Start the task and watch its status. If no options appear, resolve that link first.
+          </li>
+          <li>
+            <strong>Inspect the sample in Completed.</strong> Open its folder. Confirm the path,
+            size and duration, then play a moving scene with speech. Try importing the file into
+            your editor before committing disk space to a full campaign.
+          </li>
+          <li>
+            <strong>Open Batch Add.</strong> Paste the remaining public links for this project.
+            Check the entries against your list before starting the tasks. A title can resolve
+            even when the requested quality is unavailable. Review each choice the app offers.
+          </li>
+          <li>
+            <strong>Reconcile the queue.</strong> Check for tasks still waiting, running or
+            failed. Look up each successful entry in Completed and play the saved file. Record
+            the filename next to its link. Leave a failed row open for follow-up.
+          </li>
+        </ol>
+      </section>
 
-          <div className="bg-green-900/20 border border-green-800/50 rounded-xl p-6 mb-8">
-            <p className="text-lg text-green-400 font-semibold">
-              For one post, use the browser on your computer. For a project with several permitted links, see the desktop queue below. Keep the original files in a separate folder.
-            </p>
-          </div>
+      <section className="space-y-3">
+        <h2>What to do when one link in a batch fails</h2>
+        <p>
+          Suppose you submitted eight approved links and found seven playable clips. First
+          match the seven files to their URLs. Two posts can share the same caption. Use the
+          opening frame and duration to identify the missing one.
+        </p>
+        <ul className="list-disc space-y-2 pl-5">
+          <li><strong>No title or options:</strong> check that the URL opens the intended public post.
+            If it requires restricted access, stop and request an authorized file from the owner.</li>
+          <li><strong>Transfer stopped:</strong> check the connection, free space and destination drive.
+            Once you fix the cause, choose <strong>Retry</strong> on that failed task.</li>
+          <li><strong>The retry fails:</strong> record the error and the stage where it appeared.
+            Use the <a href="/blog/tiktok-downloader-not-working#troubleshooter">download troubleshooter</a>{" "}
+            before resubmitting the group.</li>
+        </ul>
+        <p>
+          A <a href="https://github.com/yt-dlp/yt-dlp/issues/17372">public yt-dlp issue</a> documents
+          intermittent file requests in another downloader. It illustrates why it helps to record
+          the failing step. It cannot tell you the cause or success rate for downloadxAI.
+        </p>
+      </section>
 
-          <section className="mb-12 space-y-4 text-gray-300">
-            <h2 className="text-2xl font-bold text-red-500">Build a searchable creator archive</h2>
-            <p><a className="underline" href="/download">Install downloadxAI for Windows or Mac</a> for a project with several permitted links. In v1.6.12 use Paste Link for one post or Batch Add for a list. Compare the available quality options and check one result in Completed before starting a larger group.</p>
-            <p>Check free space and use Retry if a task fails. In Completed, locate the file and open its folder. Keep a second copy with your project and compare it with your list.</p>
-          </section>
-
-          <section className="mb-12">
-            <h2 className="text-2xl font-bold mb-4 text-red-500">Desktop folders and queues</h2>
-            <p className="text-gray-300 mb-4">
-              A desktop folder lets you compare one campaign at a time. The web form and the desktop app handle different workloads.
-            </p>
-            <ul className="space-y-2 text-gray-400 list-disc list-inside">
-              <li><strong>Copy and paste:</strong> use keyboard shortcuts and check each URL before submission.</li>
-              <li><strong>Better file management:</strong> Drag and drop to folders, rename in bulk</li>
-              <li><strong>Separate workspaces:</strong> keep your link list beside the destination folder.</li>
-              <li><strong>Editing:</strong> test one saved file in your editor before importing the rest.</li>
-            </ul>
-          </section>
-
-          <section className="mb-12">
-            <h2 className="text-2xl font-bold mb-6 text-red-500">Step-by-step: Windows browser</h2>
-
-            <div className="space-y-6">
-              <div className="bg-gray-900/50 border border-gray-800 rounded-xl p-6">
-                <div className="flex items-start gap-4">
-                  <div className="w-10 h-10 bg-red-600 rounded-full flex items-center justify-center font-bold shrink-0">1</div>
-                  <div>
-                    <h3 className="font-semibold text-lg mb-2">Check browser settings</h3>
-                    <p className="text-gray-400">Check the default folder and available space. Allow a download only when you expect a file.</p>
-                  </div>
-                </div>
-              </div>
-
-              <div className="bg-gray-900/50 border border-gray-800 rounded-xl p-6">
-                <div className="flex items-start gap-4">
-                  <div className="w-10 h-10 bg-red-600 rounded-full flex items-center justify-center font-bold shrink-0">2</div>
-                  <div>
-                    <h3 className="font-semibold text-lg mb-2">Get the Link</h3>
-                    <p className="text-gray-400 mb-3">Two ways:</p>
-                    <ul className="space-y-2 text-gray-400 text-sm list-disc list-inside">
-                      <li><strong>From TikTok.com:</strong> Open the video, copy the URL from the address bar</li>
-                      <li><strong>From the app:</strong> Share → Copy Link, then paste into a browser tab</li>
-                    </ul>
-                  </div>
-                </div>
-              </div>
-
-              <div className="bg-gray-900/50 border border-gray-800 rounded-xl p-6">
-                <div className="flex items-start gap-4">
-                  <div className="w-10 h-10 bg-red-600 rounded-full flex items-center justify-center font-bold shrink-0">3</div>
-                  <div>
-                    <h3 className="font-semibold text-lg mb-2">Download and Organize</h3>
-                    <p className="text-gray-400">Open <a className="underline" href="/">VideoDownloaderAI</a> in your desktop browser. Paste a permitted public post link and choose Download Video. Compare the listed Video options and choose one. Press Start Backup. Check browser downloads or choose Download if Ready! appears. Save to a dedicated folder:</p>
-                    <div className="bg-gray-900/50 border border-gray-800 rounded-lg p-3 mt-3 font-mono text-sm text-gray-400">
-                      C:\Users\YourName\Documents\TikTok_Downloads\<br/>
-                      ├── 2026-07_Campaign\<br/>
-                      ├── Competitor_Analysis\<br/>
-                      └── UGC_Content\
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </section>
-
-          <section className="mb-12">
-            <h2 className="text-2xl font-bold mb-6 text-red-500">Step-by-step: Mac browser</h2>
-
-            <div className="space-y-6">
-              <div className="bg-gray-900/50 border border-gray-800 rounded-xl p-6">
-                <div className="flex items-start gap-4">
-                  <div className="w-10 h-10 bg-red-600 rounded-full flex items-center justify-center font-bold shrink-0">1</div>
-                  <div>
-                    <h3 className="font-semibold text-lg mb-2">Check the Mac save location</h3>
-                    <p className="text-gray-400">In Safari or Chrome, open the download list and use the folder icon to locate your copy.</p>
-                  </div>
-                </div>
-              </div>
-
-              <div className="bg-gray-900/50 border border-gray-800 rounded-xl p-6">
-                <div className="flex items-start gap-4">
-                  <div className="w-10 h-10 bg-red-600 rounded-full flex items-center justify-center font-bold shrink-0">2</div>
-                  <div>
-                    <h3 className="font-semibold text-lg mb-2">Find your saved copy</h3>
-                    <p className="text-gray-400">Use the browser download list to reveal the file in Finder. Test a short import in your editor before moving the rest.</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </section>
-
-          <section className="mb-12">
-            <h2 className="text-2xl font-bold mb-4 text-red-500">Desktop Workflow for Social Media Managers</h2>
-            <p className="text-gray-300 mb-4">
-              For a client archive, use the desktop queue if you have multiple permitted URLs. Here is a checklist:
-            </p>
-            <ol className="space-y-3 text-gray-300 list-decimal list-inside">
-              <li>List each post and who approved it.</li>
-              <li>Copy a permitted public link for each entry.</li>
-              <li>Use Batch Add in the desktop client or check one link at a time online.</li>
-              <li>While downloading, create folders by campaign or client</li>
-              <li>Rename files consistently, keeping each real extension.</li>
-              <li>Test playback before importing into your editor.</li>
-            </ol>
-          </section>
-
-          <div className="mt-12 bg-gray-900/30 border border-gray-800 rounded-xl p-6">
-            <h3 className="font-bold mb-4">Related Guides</h3>
-            <div className="space-y-3">
-              <a href="/blog/download-all-tiktok-videos" className="block text-red-500 hover:text-red-400">Bulk Download Guide →</a>
-              <a href="/blog/how-to-download-tiktok-videos-on-pc" className="block text-red-500 hover:text-red-400">PC Download Tutorial →</a>
-              <a href="/blog/remove-tiktok-watermark" className="block text-red-500 hover:text-red-400">Compare five watermark options →</a>
-              <a href="/faq" className="block text-red-500 hover:text-red-400">Full FAQ →</a>
-            </div>
-          </div>
-
-          <div className="bg-red-900/20 border border-red-800/50 rounded-xl p-8 text-center mt-12">
-            <h2 className="text-2xl font-bold mb-4">Download on Desktop Now</h2>
-            <p className="text-gray-400 mb-6">Organize your posts by project and compare the available copies.</p>
-            <a href="/" className="inline-block bg-red-600 hover:bg-red-500 text-white font-semibold px-8 py-4 rounded-lg transition-colors">
-              Start Desktop Download →
-            </a>
-          </div>
-        </article>
-      </div>
-    </main>
+      <section className="space-y-3">
+        <h2>Hand off a checked folder to your editor</h2>
+        <p>
+          In Completed, search by name and open the folder. In File Explorer or Finder, make a
+          directory such as <code>Client_A/Launch/2026-07/</code>. Name each copy by date and subject,
+          preserving the actual file extension. Keep an approval note and a list of unresolved links
+          beside the folder so another editor can pick up where you stopped.
+        </p>
+        <p>
+          For a full series, copy the <a href="/blog/download-all-tiktok-videos">creator backup log</a>.
+          Before using a post in a new edit, <a href="/blog/remove-tiktok-watermark">compare it with your own export</a>.
+          The <a href="/faq">web FAQ</a> covers single-link limits.
+        </p>
+      </section>
+    </DownloadGuide>
   );
 }
