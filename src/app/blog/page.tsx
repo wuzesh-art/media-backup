@@ -39,7 +39,7 @@ const groups = [
       },
       {
         "slug": "download-all-tiktok-videos",
-        "title": "How to Download All Your TikTok Videos: A Backup Checklist"
+        "title": "How to Download All My TikTok Videos: A Creator Backup Checklist"
       }
     ]
   },
@@ -64,11 +64,11 @@ const groups = [
       },
       {
         "slug": "how-to-download-tiktok-videos-on-pc",
-        "title": "How to Download TikTok Videos on PC and Mac: Check for Watermarks"
+        "title": "How to Download TikTok Videos on PC or Mac: Browser or App?"
       },
       {
         "slug": "download-tiktok-videos-desktop",
-        "title": "How to Download TikTok Videos on Desktop: PC & Mac Guide (2026)"
+        "title": "Bulk TikTok Video Downloader: How to Batch Add Links on Desktop"
       },
       {
         "slug": "best-tiktok-downloaders",
